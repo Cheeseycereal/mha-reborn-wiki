@@ -1,0 +1,62 @@
+name: Deploy REBORN wiki
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: reborn-pages
+  cancel-in-progress: false
+jobs:
+  import-source:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Import public source archive once
+        run: |
+          if [ ! -f reborn-public-source.zip ]; then exit 0; fi
+          unzip -tq reborn-public-source.zip
+          unzip -oq reborn-public-source.zip
+          git add -- src public scripts schemas templates README.md astro.config.ts package.json package-lock.json tsconfig.json .nvmrc .gitignore
+          git rm reborn-public-source.zip
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Import verified public REBORN S3E17 source'
+          git push origin HEAD:main
+  build:
+    needs: import-source
+    runs-on: ubuntu-latest
+    env:
+      SITE_URL: https://cheeseycereal.github.io
+      BASE_PATH: /mha-reborn-wiki
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
