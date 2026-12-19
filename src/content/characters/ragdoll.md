@@ -3,10 +3,11 @@ name: "Ragdoll"
 roles: ["other"]
 generation: "original"
 summary: "Remains a member after losing Search, working behind the scenes rather than on active field duty."
-eras: [{"id": "current", "current": true, "type": "reborn", "label": "REBORN era", "status": "active", "occupation": ["Administration and mission coordination"], "affiliations": ["agency:wild-wild-pussycats"], "quirks": [], "sources": [{"source": "src-roster-development-branch", "lines": ["31765-31943"], "note": "Development approval or roster claim; no unverified screen appearance assumed."}], "heroName": "Ragdoll"}]
-canon: {"classification": "creator-confirmed"}
-sources: [{"source": "src-roster-development-branch", "lines": ["31765-31943"], "note": "Development approval or roster claim; no unverified screen appearance assumed."}]
+eras: [{"id":"original-series","type":"original-series","label":"Original MHA — historical","current":false,"status":"active","heroName":"Ragdoll","occupation":["Pro Hero"],"affiliations":[],"quirks":["search"],"sources":[{"source":"src-mha-pussycats"}]},{"id":"current","current":true,"type":"reborn","label":"REBORN era","status":"active","occupation":["Administration and mission coordination"],"affiliations":["agency:wild-wild-pussycats"],"quirks":[],"sources":[{"source":"src-roster-development-branch","lines":["31765-31943"],"note":"Development approval or roster claim; no unverified screen appearance assumed."}],"heroName":"Ragdoll"}]
+canon: {"classification":"creator-confirmed"}
+sources: [{"source":"src-roster-development-branch","lines":["31765-31943"],"note":"Development approval or roster claim; no unverified screen appearance assumed."},{"source":"src-mha-pussycats"}]
 updated: "2026-12-18"
+aliases: ["Tomoko Shiretoko"]
 ---
 
 Remains a member after losing Search, working behind the scenes rather than on active field duty.
@@ -14,3 +15,7 @@ Remains a member after losing Search, working behind the scenes rather than on a
 ## Professional role
 
 Administration and mission coordination
+
+## Original MHA background
+
+In original MHA, Ragdoll's Search was stolen by All For One. She remains associated with the team despite losing her field capability.

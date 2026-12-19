@@ -1,0 +1,32 @@
+[
+  {
+    "id": "src-mha-original-character-guide",
+    "title": "Original MHA anime character directory",
+    "kind": "other",
+    "description": "Official franchise character guide (https://heroaca.com/character/). Cross-checked with https://www.aclib.us/blog/manga-unmasked-my-hero-academia and public character references. Use for original-series identity, Quirk and historical relationships only."
+  },
+  {
+    "id": "src-mha-epilogue",
+    "title": "Original MHA final chapters and epilogue",
+    "kind": "other",
+    "description": "Final season episode 170 (https://www.heroaca.com/episodes/final/ep170/); special More (https://www.heroaca.com/episodes/more/ep170plus1/index.html); published chapter 431 (https://shonenjumpplus.com/episode/17106567262036326804). Additional context: https://comicbook.com/anime/news/my-hero-academia-class-1-hero-rankings-timeskip-deku-bakugo/. Original ending is not automatically REBORN current canon."
+  },
+  {
+    "id": "src-mha-eri-special",
+    "title": "Eri — original MHA character profile and I am a hero too",
+    "kind": "other",
+    "description": "Official Eri profile https://www.heroaca.com/character/chara_group12/12-01/ and official short synopsis https://www.heroaca.com/episodes/hero/iamaherotoo/. Separate original-series details from REBORN's confirmed household and story scenes."
+  },
+  {
+    "id": "src-mha-pussycats",
+    "title": "Wild Wild Pussycats — original MHA character profiles",
+    "kind": "other",
+    "description": "Official Mandalay https://www.heroaca.com/character/chara_group05/05-14/, Pixie-Bob https://heroaca.com/character/chara_group05/05-17/, Ragdoll https://heroaca.com/character/chara_group05/05-15/ and team introduction https://heroaca.com/news/6691/. Names and Quirk terminology cross-checked with public character reference https://daddyjim.com/my-hero-academia/group/Wild-Wild-Pussycats."
+  },
+  {
+    "id": "src-mha-nagant-postwar",
+    "title": "Lady Nagant — profile and post-war status",
+    "kind": "other",
+    "description": "Official character profile https://heroaca.com/character/chara_group06/17-2/ and chapter 426 recap https://comicbook.com/anime/news/my-hero-academia-manga-ending-lady-nagant/. Original epilogue status only; current REBORN whereabouts not fixed."
+  }
+]
