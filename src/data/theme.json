@@ -1,0 +1,13 @@
+{
+  "$comment": "Default theme. Readers can also switch light/dark and pick an accent colour in the header; their choice is stored in their own browser. Add presets here; colours are plain CSS values.",
+  "defaultMode": "auto",
+  "defaultAccent": "vermilion",
+  "accents": [
+    { "id": "vermilion", "label": "Vermilion", "light": "#d6361b", "dark": "#ff6a4d" },
+    { "id": "cyan", "label": "Cyan ink", "light": "#087f8c", "dark": "#35d0e0" },
+    { "id": "violet", "label": "Violet", "light": "#6a3fd1", "dark": "#a58bff" },
+    { "id": "emerald", "label": "Emerald", "light": "#0b8a55", "dark": "#3fd391" },
+    { "id": "gold", "label": "Signal gold", "light": "#b97800", "dark": "#ffc233" },
+    { "id": "rose", "label": "Rose", "light": "#c5246b", "dark": "#ff6fa8" }
+  ]
+}

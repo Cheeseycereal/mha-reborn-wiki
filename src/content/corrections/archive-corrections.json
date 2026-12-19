@@ -1,0 +1,99 @@
+[
+  {
+    "id": "corr-calendar-year",
+    "title": "Fixed calendar year removed",
+    "type": "supersession",
+    "oldInfo": "Older draft references assigned a specific calendar year.",
+    "newInfo": "No fixed in-world year is established. Retain relative timing, seasons and confirmed calendar-day details.",
+    "classification": "creator-confirmed",
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "corr-star-odelle",
+    "title": "Star Odelle identity",
+    "type": "clarification",
+    "oldInfo": "Similar names may cause confusion with Star and Stripe.",
+    "newInfo": "Star Odelle Arceneaux is a separate character, U.A. nurse, aunt of the twins and Mina’s partner.",
+    "affects": [
+      "char:star-odelle-arceneaux"
+    ],
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "corr-aaliyah-summer",
+    "title": "Summer vacation continuity",
+    "type": "retcon",
+    "oldInfo": "An earlier S2E25 reference called Aaliyah’s absence maternity leave.",
+    "newInfo": "She is on ordinary summer vacation; Nami is four.",
+    "affects": [
+      "char:aaliyah-moreau"
+    ],
+    "episode": "S2E25",
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "corr-episode-17-ending",
+    "title": "Restored S3E17 ending",
+    "type": "correction",
+    "oldInfo": "The transcript stops during Scene 42.",
+    "newInfo": "Scenes 42 and 43 were restored from the Creator outline; the episode is complete.",
+    "episode": "S3E17",
+    "sources": [
+      {
+        "source": "src-restored-ending"
+      }
+    ]
+  },
+  {
+    "id": "corr-uncanny",
+    "title": "Uncanny is visual distortion",
+    "type": "clarification",
+    "oldInfo": "Earlier interpretation treated Uncanny as physical transformation of objects.",
+    "newInfo": "Uncanny visually distorts nonliving objects; no physical transformation.",
+    "affects": [
+      "char:masquerade",
+      "quirk:uncanny"
+    ],
+    "episode": "S3E14",
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "corr-heart-punch-working-name",
+    "title": "Heart Punch official alias",
+    "type": "correction",
+    "oldInfo": "The planning branch used Heartful☆Punch.",
+    "newInfo": "The established alias is Heart☆Punch; age 16.",
+    "affects": [
+      "char:kobushi-aijo"
+    ],
+    "classification": "creator-confirmed",
+    "sources": [
+      {
+        "source": "src-roster-development-branch",
+        "lines": [
+          "27576-27664"
+        ]
+      },
+      {
+        "source": "src-continuity-index",
+        "note": "Latest corrected checkpoint takes precedence."
+      }
+    ]
+  }
+]

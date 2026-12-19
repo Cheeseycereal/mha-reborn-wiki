@@ -1,0 +1,18 @@
+{
+  "$comment": "Series status shown on the homepage and save-point page. Everything else (latest completed episode, counts, recent articles) is derived from content files.",
+  "currentSeason": 3,
+  "nextEpisode": 18,
+  "currentArc": "give-me-strength",
+  "featuredCharacter": "haruki-sobu",
+  "featuredArtwork": null,
+  "savePoint": {
+    "note": "S3E17 — More Than a Quirk, complete through Scene 43 (Tomorrow). Resume S3E18 only on Creator direction; title pending. Practicum day two is the next ordinary chronological morning.",
+    "openThreads": [
+      "Haruki and Junichi are still friends; trust repair is ongoing.",
+      "PATCHKIT is preliminary and faces accessibility, compatibility and manufacturing questions.",
+      "Umiko and Suiya’s prospective arrangement remains unsettled.",
+      "The Quirk-loss and historic financial investigations remain unresolved.",
+      "Alternative licensing and General Studies transfer routes continue."
+    ]
+  }
+}

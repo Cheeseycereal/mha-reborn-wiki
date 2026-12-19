@@ -1,0 +1,26 @@
+---
+canon: {"classification": "creator-confirmed"}
+name: "Teshima Yotsuha"
+nicknames: []
+roles: ["support-student"]
+generation: "reborn"
+birthday: "05-04"
+summary: "Teshima Yotsuha is a support student at U.A.."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "support-course", "class": "ua-support-1-h", "schoolYear": 1, "studentNumber": 11, "internship": "Kurogane Dynamics", "licenseStatus": "Passed — confirmed", "practicum": "Precision Manufacturing and Mechanical Assembly", "examStatus": "Approved placement; practicum ongoing"}, "quirks": ["extra-hands"], "sources": [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 12"}]}]
+sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 12"}]
+updated: "2026-12-18"
+---
+
+Teshima Yotsuha is a support student at U.A..
+
+## Education and placements
+
+- **Licensing:** Passed — confirmed
+- **Practicum pathway:** Precision Manufacturing and Mechanical Assembly
+- **Current placement status:** Approved placement; practicum ongoing
+- **Internship:** Kurogane Dynamics
+
+
+## Quirk
+
+Four natural arms with coordinated fine motor control, useful for precision multitasking.

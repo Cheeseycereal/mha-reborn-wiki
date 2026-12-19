@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/article/Breadcrumbs.astro';
+import Notice from '../../components/ui/Notice.astro';
+import EpChip from '../../components/ui/EpChip.astro';
+import EntityLink from '../../components/ui/EntityLink.astro';
+import Markdown from '../../components/ui/Markdown.astro';
+import SpoilerGate from '../../components/ui/SpoilerGate.astro';
+import { getWorld } from '../../lib/world';
+import { url } from '../../lib/url';
+
+const world = await getWorld();
+const eps = world.episodeList.filter((e) => e.data.libraryReactions?.length);
+---
+
+<BaseLayout title="Audience reactions">
+  <Breadcrumbs items={[{ label: "Liora's Library", href: '/library/' }, { label: 'Audience reactions' }]} />
+  <header class="page-head"><h1>Audience reactions</h1></header>
+  <Notice tone="library" title="Library layer"><p>Reactions here come from the Library audience. They are commentary on the story, not events inside it.</p></Notice>
+  {
+    eps.length === 0 ? <p class="empty">No audience reactions recorded yet.</p> : eps.map((e) => (
+      <section class="record">
+        <h2><EpChip ref={e.data.kind === 'episode' ? `S${e.data.season}E${e.data.episode}` : e.id} /> <a href={url(e.path)}>{e.title}</a></h2>
+        <SpoilerGate data={e.data}>
+          <ul class="rowlist">
+            {e.data.libraryReactions.map((r: any) => <li><span class="rowlist__lead">{world.char(r.speaker) ? <EntityLink collection="characters" id={r.speaker} /> : r.speaker}</span><div><Markdown text={r.text} inline /></div></li>)}
+          </ul>
+        </SpoilerGate>
+      </section>
+    ))
+  }
+</BaseLayout>

@@ -1,0 +1,38 @@
+---
+import tax from '../../data/taxonomies.json';
+
+interface Props {
+  canon?: string;
+  visibility?: string;
+  spoilerLabel?: string;
+  placeholder?: boolean;
+  stub?: boolean;
+  extra?: { label: string; tone?: string }[];
+}
+const { canon, visibility, spoilerLabel, placeholder, stub, extra = [] } = Astro.props;
+const canonInfo = canon ? (tax.canon as any[]).find((c) => c.id === canon) : undefined;
+---
+
+{
+  (canonInfo || visibility === 'spoiler' || spoilerLabel || placeholder || stub || extra.length > 0) && (
+    <div class="badges">
+      {canonInfo && (
+        <span class="badge" data-tone={canonInfo.tone} title={canonInfo.description}>
+          {canonInfo.label}
+        </span>
+      )}
+      {(visibility === 'spoiler' || spoilerLabel) && <span class="badge badge--spoiler">Spoiler{spoilerLabel ? ` · ${spoilerLabel}` : ''}</span>}
+      {placeholder && (
+        <span class="badge badge--placeholder" title="Demonstration data. Remove with: npm run placeholders:remove">
+          Placeholder data
+        </span>
+      )}
+      {stub && <span class="badge badge--plain">Stub</span>}
+      {extra.map((b) => (
+        <span class="badge badge--plain" data-tone={b.tone}>
+          {b.label}
+        </span>
+      ))}
+    </div>
+  )
+}

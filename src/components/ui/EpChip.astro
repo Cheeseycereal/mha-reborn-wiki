@@ -1,0 +1,14 @@
+---
+import { getWorld } from '../../lib/world';
+import { url } from '../../lib/url';
+
+interface Props {
+  ref?: string;
+}
+const { ref } = Astro.props;
+const world = await getWorld();
+const ep = ref ? world.resolveEpisode(ref) : undefined;
+const label = ref ? (ep ? world.epLabel(ep) : world.epRefLabel(ref)) : '';
+---
+
+{ref && (ep ? <a class="ep-chip" href={url(ep.path)} title={ep.title}>{label}</a> : <span class="ep-chip" title="Episode article not created yet">{label}</span>)}

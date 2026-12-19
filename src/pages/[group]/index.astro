@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/article/Breadcrumbs.astro';
+import FilterBar from '../../components/ui/FilterBar.astro';
+import Badges from '../../components/ui/Badges.astro';
+import { getWorld, SECTIONS } from '../../lib/world';
+import { COLLECTIONS, GROUP_COLLECTIONS, type CollName } from '../../lib/collections';
+import { buildFilter } from '../../lib/filters';
+import { kindLabel } from '../../lib/cards';
+import { labelFor } from '../../lib/format';
+import { url } from '../../lib/url';
+import tax from '../../data/taxonomies.json';
+
+export function getStaticPaths() {
+  return GROUP_COLLECTIONS.map((g) => ({ params: { group: COLLECTIONS[g].route }, props: { collection: g } }));
+}
+
+const { collection } = Astro.props as { collection: CollName };
+const world = await getWorld();
+const meta = COLLECTIONS[collection];
+const section = SECTIONS.find((s) => s.slug === meta.section);
+const sectionHome = section && section.home === `/${meta.route}/`;
+const list = [...world.entries[collection]].sort((a, b) => a.title.localeCompare(b.title));
+const filters = [
+  buildFilter('kind', 'Type', list.map((e) => kindLabel(world, e))),
+  buildFilter('canon', 'Canon status', list.map((e) => world.canon(e)), (v) => labelFor(tax.canon, v)),
+];
+---
+
+<BaseLayout title={meta.plural} description={section?.description}>
+  <Breadcrumbs items={[...(section && !sectionHome ? [{ label: section.label, href: section.home }] : []), { label: meta.plural }]} />
+  <header class="page-head">
+    <h1>{sectionHome ? section!.label : meta.plural}</h1>
+    {sectionHome && <p>{section!.description}</p>}
+    <p class="muted">{list.length} {list.length === 1 ? 'article' : 'articles'}.</p>
+  </header>
+
+  {
+    sectionHome && (
+      <ul class="chips" style="margin-bottom:1.2rem">
+        {section!.categories.map((cat) => (
+          <li><a class="chip" href={world.categoryHref(section!, cat)}>{cat.label} <span class="muted mono" style="font-size:.7rem">{world.categoryCount(cat)}</span></a></li>
+        ))}
+      </ul>
+    )
+  }
+
+  {
+    list.length === 0 ? (
+      <p class="empty">No {meta.plural.toLowerCase()} have been added yet. Add a file under <code>src/content/{collection}/</code> (see templates/).</p>
+    ) : (
+      <div data-filter-table>
+        <FilterBar filters={filters} />
+        <div class="table-wrap">
+          <table class="dtable">
+            <thead><tr><th data-sort="name"><button class="sort-btn" type="button">Name</button></th><th data-sort="kind"><button class="sort-btn" type="button">Type</button></th><th>Summary</th></tr></thead>
+            <tbody>
+              {list.map((e) => (
+                <tr data-row data-q={[e.title, ...(e.data.aliases ?? [])].join(' ').toLowerCase()} data-f-kind={kindLabel(world, e)} data-f-canon={world.canon(e)}>
+                  <td data-sort-value={e.title}><a class="cell-name" href={url(e.path)}>{e.title}</a><Badges canon={world.canon(e) && world.canon(e) !== 'story-canon' ? world.canon(e) : undefined} placeholder={e.data.placeholder} stub={e.data.stub} /></td>
+                  <td data-sort-value={kindLabel(world, e)}>{kindLabel(world, e)}</td>
+                  <td class="muted">{e.data.summary ?? ''}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="empty" data-filter-empty hidden>Nothing matches these filters.</p>
+      </div>
+    )
+  }
+</BaseLayout>

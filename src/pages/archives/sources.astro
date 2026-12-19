@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/article/Breadcrumbs.astro';
+import Badges from '../../components/ui/Badges.astro';
+import { getWorld } from '../../lib/world';
+import { labelFor } from '../../lib/format';
+import tax from '../../data/taxonomies.json';
+
+const world = await getWorld();
+const list = [...world.entries.sources].sort((a, b) => a.title.localeCompare(b.title));
+const total = list.reduce((n, s) => n + (s.data.lineCount ?? 0), 0);
+---
+
+<BaseLayout title="Source directory">
+  <Breadcrumbs items={[{ label: 'Archives and Continuity', href: '/archives/' }, { label: 'Source directory' }]} />
+  <header class="page-head"><h1>Source directory</h1><p>Every transcript, document or other source that facts and articles can cite by id and line range. {list.length} sources registered{total ? `, ${total.toLocaleString('en-US')} lines in total` : ''}.</p></header>
+  {
+    list.length === 0 ? <p class="empty">No sources registered yet.</p> : (
+      <div class="table-wrap">
+        <table class="dtable">
+          <thead><tr><th>Id</th><th>Title</th><th>Type</th><th>Lines</th><th>Covers</th></tr></thead>
+          <tbody>
+            {list.map((s) => (
+              <tr id={s.id}><td class="mono">{s.id}</td><td>{s.title}<Badges placeholder={s.data.placeholder} /></td><td>{labelFor(tax.sourceKinds, s.data.kind)}</td><td>{s.data.lineCount?.toLocaleString('en-US') ?? '—'}</td><td class="muted">{s.data.covers ?? s.data.description ?? ''}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )
+  }
+</BaseLayout>

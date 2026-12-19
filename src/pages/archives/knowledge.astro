@@ -1,0 +1,55 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/article/Breadcrumbs.astro';
+import FilterBar from '../../components/ui/FilterBar.astro';
+import Badges from '../../components/ui/Badges.astro';
+import EpChip from '../../components/ui/EpChip.astro';
+import EntityLink from '../../components/ui/EntityLink.astro';
+import SpoilerGate from '../../components/ui/SpoilerGate.astro';
+import { getWorld } from '../../lib/world';
+import { buildFilter } from '../../lib/filters';
+import { labelFor } from '../../lib/format';
+import { url } from '../../lib/url';
+import tax from '../../data/taxonomies.json';
+
+const world = await getWorld();
+const list = [...world.entries.knowledge].sort((a, b) => world.charName(a.data.character).localeCompare(world.charName(b.data.character)) || a.data.topic.localeCompare(b.data.topic));
+const filters = [buildFilter('character', 'Character', list.map((k) => k.data.character), (v) => world.charName(v)), buildFilter('audience', "Library audience knows", list.map((k) => k.data.libraryAudienceKnows), (v) => labelFor(tax.yesNo, v))];
+const name = (id: string) => world.charName(id);
+---
+
+<BaseLayout title="Character knowledge">
+  <Breadcrumbs items={[{ label: 'Archives and Continuity', href: '/archives/' }, { label: 'Character knowledge' }]} />
+  <header class="page-head"><h1>Character knowledge</h1><p>What each character knows, when and how they learned it, and who they told. This is tracked separately from what the encyclopedia knows, and from what the Library audience knows.</p></header>
+  {
+    list.length === 0 ? <p class="empty">No knowledge records yet.</p> : (
+      <div data-filter-table>
+        <FilterBar filters={filters} searchLabel="Search topics" />
+        <div class="table-wrap">
+          <table class="dtable">
+            <thead><tr><th>Character</th><th>Topic</th><th>Learned</th><th>Shared with</th><th>Library audience</th></tr></thead>
+            <tbody>
+              {list.map((k) => (
+                <tr data-row id={k.id} data-q={(name(k.data.character) + ' ' + k.data.topic).toLowerCase()} data-f-character={k.data.character} data-f-audience={k.data.libraryAudienceKnows}>
+                  <td><EntityLink collection="characters" id={k.data.character} /></td>
+                  <td>
+                    <SpoilerGate data={k.data}>
+                      <strong>{k.data.topic}</strong><Badges placeholder={k.data.placeholder} />
+                      {k.data.knows?.length > 0 && <div>Knows: {k.data.knows.join('; ')}</div>}
+                      {k.data.doesNotKnow?.length > 0 && <div class="muted">Does not know: {k.data.doesNotKnow.join('; ')}</div>}
+                      {k.data.fact && <div><a class="muted" href={url(`/archives/canon/${k.data.fact}/`)}>{k.data.fact}</a></div>}
+                    </SpoilerGate>
+                  </td>
+                  <td>{k.data.learned?.episode ? <EpChip ref={k.data.learned.episode} /> : <span class="muted">—</span>}{k.data.learned?.how && <div class="muted">{k.data.learned.how}</div>}{k.data.learned?.from && <div class="muted">from {name(k.data.learned.from)}</div>}</td>
+                  <td>{labelFor(tax.yesNo, k.data.hasShared)}{k.data.sharedWith?.length > 0 && <>: {k.data.sharedWith.map(name).join(', ')}</>}</td>
+                  <td>{labelFor(tax.yesNo, k.data.libraryAudienceKnows)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="empty" data-filter-empty hidden>No records match.</p>
+      </div>
+    )
+  }
+</BaseLayout>

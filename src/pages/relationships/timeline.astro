@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/article/Breadcrumbs.astro';
+import EpChip from '../../components/ui/EpChip.astro';
+import Markdown from '../../components/ui/Markdown.astro';
+import SpoilerGate from '../../components/ui/SpoilerGate.astro';
+import { getWorld } from '../../lib/world';
+import { labelFor } from '../../lib/format';
+import { url } from '../../lib/url';
+import tax from '../../data/taxonomies.json';
+
+const world = await getWorld();
+const events = world.entries.relationships
+  .flatMap((r) => (r.data.history ?? []).map((h: any, i: number) => ({ rel: r, h, i, ord: world.epOrdinal(h.episode) })))
+  .sort((a, b) => (a.ord === b.ord ? a.i - b.i : a.ord < 0 ? 1 : b.ord < 0 ? -1 : a.ord - b.ord));
+---
+
+<BaseLayout title="Relationship timelines">
+  <Breadcrumbs items={[{ label: 'Relationships', href: '/relationships/' }, { label: 'Timelines' }]} />
+  <header class="page-head"><h1>Relationship timelines</h1><p>Every recorded relationship development, ordered by episode. Entries without an episode reference are listed last.</p></header>
+  {
+    events.length === 0 ? (
+      <p class="empty">No relationship developments have been recorded yet.</p>
+    ) : (
+      <ol class="timeline">
+        {events.map(({ rel, h }) => (
+          <li>
+            <span class="timeline__when">{h.episode ? <EpChip ref={h.episode} /> : <span class="muted">unplaced</span>}</span>
+            <div>
+              <a class="rowlist__title" href={url(rel.path)}>{rel.title}</a>
+              <SpoilerGate data={{ spoilerFrom: h.spoilerFrom }}>
+                <Markdown text={h.text} />
+                {h.status && <span class="muted">{labelFor(tax.relationshipStatuses, h.status)}</span>}
+              </SpoilerGate>
+            </div>
+          </li>
+        ))}
+      </ol>
+    )
+  }
+</BaseLayout>

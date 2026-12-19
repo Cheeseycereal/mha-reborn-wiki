@@ -1,0 +1,100 @@
+---
+import '@fontsource/barlow-condensed/latin-500.css';
+import '@fontsource/barlow-condensed/latin-600.css';
+import '@fontsource/barlow-condensed/latin-700.css';
+import '@fontsource/source-sans-3/latin-400.css';
+import '@fontsource/source-sans-3/latin-400-italic.css';
+import '@fontsource/source-sans-3/latin-600.css';
+import '@fontsource/source-sans-3/latin-700.css';
+import '@fontsource/ibm-plex-mono/latin-400.css';
+import '@fontsource/ibm-plex-mono/latin-500.css';
+import '../styles/tokens.css';
+import '../styles/base.css';
+import '../styles/layout.css';
+import '../styles/article.css';
+import '../styles/components.css';
+import '../styles/home.css';
+import '../styles/search.css';
+
+import Header from '../components/layout/Header.astro';
+import Sidebar from '../components/layout/Sidebar.astro';
+import Footer from '../components/layout/Footer.astro';
+import site from '../data/site.json';
+import theme from '../data/theme.json';
+import { url } from '../lib/url';
+
+interface Props {
+  title: string;
+  description?: string;
+  noindex?: boolean;
+}
+const { title, description = site.tagline, noindex = false } = Astro.props;
+const isPrivateBuild = process.env.INCLUDE_PRIVATE === 'true';
+
+const base = import.meta.env.BASE_URL;
+const pathname = Astro.url.pathname;
+const relPath = base !== '/' && pathname.startsWith(base) ? '/' + pathname.slice(base.length) : pathname;
+const fullTitle = title === site.title ? title : `${title} · ${site.shortTitle}`;
+const canonical = Astro.site ? new URL(pathname, Astro.site).href : undefined;
+const themeBoot = JSON.stringify({ accents: theme.accents, defaultAccent: theme.defaultAccent, defaultMode: theme.defaultMode });
+---
+
+<!doctype html>
+<html lang={site.language} data-base={base} data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {canonical && <link rel="canonical" href={canonical} />}
+    {(noindex || isPrivateBuild) && <meta name="robots" content="noindex, nofollow" />}
+    <meta name="generator" content="Astro" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:site_name" content={site.title} />
+    <link rel="icon" href={url('/favicon.svg')} type="image/svg+xml" />
+    <link rel="alternate" type="text/plain" href={url('/llms.txt')} title="llms.txt" />
+    <!-- Applies saved theme before first paint to avoid a flash -->
+    <script is:inline define:vars={{ themeBoot }}>
+      (function () {
+        var cfg = JSON.parse(themeBoot);
+        var d = document.documentElement;
+        d.classList.add('js');
+        try {
+          var mode = localStorage.getItem('reborn:mode') || cfg.defaultMode;
+          var dark = mode === 'dark' || (mode === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
+          d.dataset.theme = dark ? 'dark' : 'light';
+          d.dataset.mode = mode;
+          var acc = localStorage.getItem('reborn:accent') || cfg.defaultAccent;
+          var preset = cfg.accents.filter(function (a) { return a.id === acc; })[0];
+          if (preset) {
+            d.style.setProperty('--accent-l', preset.light);
+            d.style.setProperty('--accent-d', preset.dark);
+          } else if (/^#[0-9a-f]{6}$/i.test(acc)) {
+            d.style.setProperty('--accent-l', acc);
+            d.style.setProperty('--accent-d', 'color-mix(in srgb, ' + acc + ' 70%, #ffffff)');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class:list={{ 'is-private-build': isPrivateBuild }}>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    {isPrivateBuild && <div class="notice notice--warn" style="margin:0;border-radius:0"><strong>Private build</strong> includes creator-only content. Never deploy this output.</div>}
+    <Header />
+    <div class="site-header__strip"></div>
+    <div class="shell">
+      <Sidebar path={relPath} />
+      <div class="content">
+        <main id="main" class="page">
+          <slot />
+        </main>
+        <Footer />
+      </div>
+    </div>
+    <div class="scrim"></div>
+    <script>
+      import '../scripts/main.ts';
+    </script>
+  </body>
+</html>

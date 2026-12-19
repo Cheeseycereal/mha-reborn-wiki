@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/article/Breadcrumbs.astro';
+import { getWorld } from '../../lib/world';
+import { EXPORT_FILES } from '../../lib/exports';
+import { url } from '../../lib/url';
+
+const world = await getWorld();
+---
+
+<BaseLayout title="Machine-readable exports">
+  <Breadcrumbs items={[{ label: 'Machine-readable exports' }]} />
+  <header class="page-head">
+    <h1>Machine-readable exports</h1>
+    <p>Plain Markdown and JSON generated from the same content as the website. Nothing here requires JavaScript. Private creator-only material is never included.</p>
+  </header>
+  <div class="table-wrap">
+    <table class="dtable">
+      <thead><tr><th>File</th><th>Contents</th></tr></thead>
+      <tbody>
+        {EXPORT_FILES.map((f) => <tr><td class="mono"><a href={url(`/exports/${f.file}`)}>{f.file}</a></td><td>{f.description}</td></tr>)}
+        <tr><td class="mono"><a href={url('/llms.txt')}>llms.txt</a></td><td>Guide for AI assistants: what exists, where, and the conventions used.</td></tr>
+        <tr><td class="mono"><a href={url('/sitemap.xml')}>sitemap.xml</a></td><td>Sitemap of every page.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h2>Per-article Markdown</h2>
+  <p>Each character and episode has its own Markdown file at <code>/exports/characters/&lt;id&gt;.md</code> and <code>/exports/episodes/&lt;id&gt;.md</code>.</p>
+  <details>
+    <summary>{world.entries.characters.length} characters · {world.entries.episodes.length} episodes</summary>
+    <ul class="rowlist">
+      {world.entries.characters.map((c) => <li><div><a href={url(`/exports/characters/${c.id}.md`)}>{c.id}.md</a></div></li>)}
+      {world.entries.episodes.map((e) => <li><div><a href={url(`/exports/episodes/${e.id}.md`)}>{e.id}.md</a></div></li>)}
+    </ul>
+  </details>
+</BaseLayout>

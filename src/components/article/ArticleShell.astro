@@ -1,0 +1,74 @@
+---
+/**
+ * The frame shared by every article: breadcrumbs, title block, badges, table of contents,
+ * body, and an infobox column. Page templates only fill the slots.
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs, { type Crumb } from './Breadcrumbs.astro';
+import TableOfContents, { type TocItem } from './TableOfContents.astro';
+import PagefindMeta from './PagefindMeta.astro';
+import Badges from '../ui/Badges.astro';
+import SpoilerGate from '../ui/SpoilerGate.astro';
+import Notice from '../ui/Notice.astro';
+
+interface Props {
+  title: string;
+  kicker?: string;
+  alt?: string;
+  altLang?: string;
+  lead?: string;
+  crumbs: Crumb[];
+  toc?: TocItem[];
+  type: string;
+  section?: string;
+  filters?: Record<string, (string | number | undefined | null | false)[]>;
+  canon?: string;
+  visibility?: string;
+  spoilerFrom?: string;
+  placeholder?: boolean;
+  stub?: boolean;
+  extraBadges?: { label: string; tone?: string }[];
+  description?: string;
+  libraryLayer?: boolean;
+}
+const { title, kicker, alt, altLang, lead, crumbs, toc = [], type, section, filters, canon, visibility, spoilerFrom, placeholder, stub, extraBadges, description, libraryLayer } = Astro.props;
+const gate = !!spoilerFrom || visibility === 'spoiler';
+---
+
+<BaseLayout title={title} description={description ?? lead}>
+  <Breadcrumbs items={crumbs} />
+  <article class="article" data-pagefind-body>
+    <PagefindMeta type={type} section={section} filters={filters} />
+    <header class="article__head">
+      {kicker && <p class="kicker mono" data-pagefind-ignore>{kicker}</p>}
+      <h1 class="article__title" data-pagefind-meta="title">{title}</h1>
+      {alt && <p class="article__alt" lang={altLang}>{alt}</p>}
+      <Badges canon={canon} visibility={visibility} spoilerLabel={spoilerFrom} placeholder={placeholder} stub={stub} extra={extraBadges} />
+      {lead && <p class="article__lead">{lead}</p>}
+    </header>
+    {
+      libraryLayer && (
+        <Notice tone="library" title="Library layer">
+          <p>This page belongs to Liora's Library, a meta-narrative setting. Reactions and commentary here are <em>not</em> events inside REBORN's main storyline unless an episode article says otherwise.</p>
+        </Notice>
+      )
+    }
+    <div class="article__layout">
+      <div class="article__main">
+        <TableOfContents items={toc} />
+        {
+          gate ? (
+            <SpoilerGate data={{ spoilerFrom, visibility }}>
+              <slot />
+            </SpoilerGate>
+          ) : (
+            <slot />
+          )
+        }
+      </div>
+      <aside class="article__aside" aria-label="At a glance">
+        <slot name="aside" />
+      </aside>
+    </div>
+  </article>
+</BaseLayout>

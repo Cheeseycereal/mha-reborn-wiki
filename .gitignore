@@ -1,0 +1,15 @@
+# dependencies and build output
+node_modules/
+dist/
+dist-private/
+.astro/
+
+# PRIVATE creator-only content: never commit this to a public repository.
+# Keep it in a separate private repository or on a local disk. See docs/PRIVACY_AND_SPOILERS.md
+private/
+
+# misc
+.env
+.env.*
+.DS_Store
+*.log

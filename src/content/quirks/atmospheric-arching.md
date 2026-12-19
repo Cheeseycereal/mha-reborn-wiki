@@ -1,0 +1,15 @@
+---
+canon: {"classification": "creator-confirmed"}
+name: "Atmospheric Arching"
+kind: "quirk"
+classification: "emitter"
+summary: "Solidifies surrounding air into invisible stationary platforms and barriers."
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 18"}]
+updated: "2026-12-18"
+mechanics: "Solidifies surrounding air into invisible stationary platforms and barriers."
+limitations: ["Limited total surface area; constructs cannot move after placement."]
+---
+
+Solidifies surrounding air into invisible stationary platforms and barriers.
+
+**Limits:** Limited total surface area; constructs cannot move after placement.

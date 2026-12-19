@@ -1,0 +1,725 @@
+{
+  "$ref": "#/definitions/characters",
+  "definitions": {
+    "characters": {
+      "type": "object",
+      "properties": {
+        "summary": {
+          "type": "string",
+          "description": "One or two sentences. Used for cards, search excerpts and exports."
+        },
+        "visibility": {
+          "type": "string",
+          "enum": [
+            "public",
+            "spoiler",
+            "creator-only"
+          ],
+          "default": "public"
+        },
+        "spoilerFrom": {
+          "type": "string",
+          "pattern": "^(?:[sS]\\d{1,2}[eE]\\d{1,3}|[a-z0-9]+(?:-[a-z0-9]+)*)$",
+          "description": "Reader spoiler filter hides this until the reader has reached this episode"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "description": "id of a record in the \"sources\" collection"
+              },
+              "lines": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "string",
+                    "number"
+                  ]
+                },
+                "description": "Original source line ranges, e.g. [\"1204-1260\", \"1302\"]"
+              },
+              "episode": {
+                "type": "string",
+                "pattern": "^(?:[sS]\\d{1,2}[eE]\\d{1,3}|[a-z0-9]+(?:-[a-z0-9]+)*)$"
+              },
+              "note": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "source"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": []
+        },
+        "created": {
+          "type": "string"
+        },
+        "updated": {
+          "type": "string"
+        },
+        "placeholder": {
+          "type": "boolean",
+          "default": false,
+          "description": "TRUE for demonstration data. `npm run placeholders:remove` deletes every placeholder record."
+        },
+        "stub": {
+          "type": "boolean",
+          "default": false,
+          "description": "Marks an article that exists structurally but has no real content yet"
+        },
+        "canon": {
+          "type": "object",
+          "properties": {
+            "classification": {
+              "type": "string",
+              "enum": [
+                "story-canon",
+                "creator-confirmed",
+                "future-canon",
+                "planned",
+                "hypothetical",
+                "unconfirmed",
+                "in-universe-rumor",
+                "retconned"
+              ]
+            },
+            "era": {
+              "type": "string",
+              "description": "Applicable story era id"
+            },
+            "episode": {
+              "type": "string",
+              "pattern": "^(?:[sS]\\d{1,2}[eE]\\d{1,3}|[a-z0-9]+(?:-[a-z0-9]+)*)$",
+              "description": "Episode the information applies to / was established in"
+            },
+            "confirmedAt": {
+              "type": "string",
+              "pattern": "^(?:[sS]\\d{1,2}[eE]\\d{1,3}|[a-z0-9]+(?:-[a-z0-9]+)*)$",
+              "description": "Episode of latest confirmation"
+            },
+            "supersededBy": {
+              "type": "string",
+              "description": "Id of the fact or correction that replaces this"
+            },
+            "note": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "classification"
+          ],
+          "additionalProperties": false
+        },
+        "image": {
+          "type": "object",
+          "properties": {
+            "src": {
+              "type": "string",
+              "description": "Path under /public, e.g. \"/images/characters/haruki-sobu.webp\". Leave out to show the placeholder."
+            },
+            "alt": {
+              "type": "string",
+              "default": ""
+            },
+            "caption": {
+              "type": "string"
+            },
+            "credit": {
+              "type": "string"
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "official",
+                "concept",
+                "costume",
+                "screenshot",
+                "fan-art",
+                "reference",
+                "other"
+              ]
+            },
+            "era": {
+              "type": "string",
+              "description": "Era id this image belongs to"
+            },
+            "episode": {
+              "type": "string",
+              "pattern": "^(?:[sS]\\d{1,2}[eE]\\d{1,3}|[a-z0-9]+(?:-[a-z0-9]+)*)$"
+            },
+            "pending": {
+              "type": "boolean",
+              "description": "True while the artwork has not been supplied yet"
+            }
+          },
+          "required": [
+            "src"
+          ],
+          "additionalProperties": false
+        },
+        "gallery": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "src": {
+                "type": "string",
+                "description": "Path under /public, e.g. \"/images/characters/haruki-sobu.webp\". Leave out to show the placeholder."
+              },
+              "alt": {
+                "type": "string",
+                "default": ""
+              },
+              "caption": {
+                "type": "string"
+              },
+              "credit": {
+                "type": "string"
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "official",
+                  "concept",
+                  "costume",
+                  "screenshot",
+                  "fan-art",
+                  "reference",
+                  "other"
+                ]
+              },
+              "era": {
+                "type": "string",
+                "description": "Era id this image belongs to"
+              },
+              "episode": {
+                "type": "string",
+                "pattern": "^(?:[sS]\\d{1,2}[eE]\\d{1,3}|[a-z0-9]+(?:-[a-z0-9]+)*)$"
+              },
+              "pending": {
+                "type": "boolean",
+                "description": "True while the artwork has not been supplied yet"
+              }
+            },
+            "required": [
+              "src"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "related": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z]+:[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "default": [],
+          "description": "Manually chosen related articles, \"prefix:id\""
+        },
+        "titleJa": {
+          "type": "string",
+          "description": "Japanese title/name. Only fill this in when the spelling is confirmed."
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "Other names this article is known by (used by search)"
+        },
+        "previousIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "default": [],
+          "description": "Former ids of this record, kept for traceability after a rename"
+        },
+        "name": {
+          "type": "string",
+          "description": "Full name as established"
+        },
+        "nameJa": {
+          "type": "string"
+        },
+        "nameReading": {
+          "type": "string",
+          "description": "Romanized reading, only if confirmed"
+        },
+        "nicknames": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": []
+        },
+        "generation": {
+          "type": "string",
+          "enum": [
+            "original",
+            "reborn",
+            "future"
+          ]
+        },
+        "roles": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "hero-student",
+              "support-student",
+              "general-studies-student",
+              "business-student",
+              "pro-hero",
+              "faculty",
+              "civilian",
+              "antagonist",
+              "other"
+            ]
+          },
+          "default": [],
+          "description": "Drives category pages: hero-student, pro-hero, faculty…"
+        },
+        "birthday": {
+          "type": "string",
+          "pattern": "^(?:\\d{4}-)?(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
+        },
+        "pronouns": {
+          "type": "string"
+        },
+        "nationality": {
+          "type": "string"
+        },
+        "heritage": {
+          "type": "string"
+        },
+        "narrativeRole": {
+          "type": "string",
+          "description": "e.g. \"Central protagonist and narrator\""
+        },
+        "firstAppearance": {
+          "type": "string",
+          "pattern": "^(?:[sS]\\d{1,2}[eE]\\d{1,3}|[a-z0-9]+(?:-[a-z0-9]+)*)$",
+          "description": "If omitted, derived from episode content"
+        },
+        "latestAppearance": {
+          "type": "string",
+          "pattern": "^(?:[sS]\\d{1,2}[eE]\\d{1,3}|[a-z0-9]+(?:-[a-z0-9]+)*)$",
+          "description": "If omitted, derived from episode content"
+        },
+        "eras": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "description": "Unique within this character, e.g. \"reborn\" or \"student\""
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "childhood",
+                  "student",
+                  "original-series",
+                  "early-career",
+                  "reborn",
+                  "future",
+                  "other"
+                ]
+              },
+              "label": {
+                "type": "string"
+              },
+              "current": {
+                "type": "boolean",
+                "default": false,
+                "description": "Exactly one era should be current: the default shown in the infobox and directories"
+              },
+              "summary": {
+                "type": "string"
+              },
+              "age": {
+                "type": [
+                  "number",
+                  "string"
+                ]
+              },
+              "heroName": {
+                "type": "string"
+              },
+              "villainName": {
+                "type": "string"
+              },
+              "occupation": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "default": []
+              },
+              "affiliations": {
+                "type": "array",
+                "items": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "ref": {
+                          "type": "string",
+                          "description": "\"agency:id\", \"org:id\" or \"academy:id\""
+                        },
+                        "label": {
+                          "type": "string",
+                          "description": "Display text when there is no ref"
+                        },
+                        "role": {
+                          "type": "string"
+                        },
+                        "department": {
+                          "type": "string",
+                          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+                          "description": "Department id inside the academy"
+                        },
+                        "note": {
+                          "type": "string"
+                        }
+                      },
+                      "additionalProperties": false
+                    }
+                  ]
+                },
+                "default": []
+              },
+              "education": {
+                "type": "object",
+                "properties": {
+                  "academy": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+                    "description": "id in the academies collection"
+                  },
+                  "department": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+                    "description": "id of a department in the academies collection"
+                  },
+                  "class": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+                    "description": "id in the classes collection. This is what puts the character on a class roster."
+                  },
+                  "schoolYear": {
+                    "type": [
+                      "number",
+                      "string"
+                    ]
+                  },
+                  "studentNumber": {
+                    "type": [
+                      "number",
+                      "string"
+                    ],
+                    "description": "Only when established"
+                  },
+                  "examStatus": {
+                    "type": "string"
+                  },
+                  "licenseStatus": {
+                    "type": "string"
+                  },
+                  "internship": {
+                    "type": "string",
+                    "description": "\"agency:id\" for a link, or free text"
+                  },
+                  "practicum": {
+                    "type": "string",
+                    "description": "\"agency:id\" for a link, or free text"
+                  },
+                  "workStudy": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              },
+              "quirks": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                },
+                "default": [],
+                "description": "ids in the quirks collection"
+              },
+              "quirkNotes": {
+                "type": "string",
+                "description": "Free text about the Quirk when no registry article exists yet"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "active",
+                  "retired",
+                  "deceased",
+                  "missing",
+                  "unknown"
+                ]
+              },
+              "residence": {
+                "type": "string",
+                "description": "\"loc:id\" or free text"
+              },
+              "appearance": {
+                "type": "string"
+              },
+              "abilities": {
+                "type": "string"
+              },
+              "image": {
+                "type": "object",
+                "properties": {
+                  "src": {
+                    "type": "string",
+                    "description": "Path under /public, e.g. \"/images/characters/haruki-sobu.webp\". Leave out to show the placeholder."
+                  },
+                  "alt": {
+                    "type": "string",
+                    "default": ""
+                  },
+                  "caption": {
+                    "type": "string"
+                  },
+                  "credit": {
+                    "type": "string"
+                  },
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "official",
+                      "concept",
+                      "costume",
+                      "screenshot",
+                      "fan-art",
+                      "reference",
+                      "other"
+                    ]
+                  },
+                  "era": {
+                    "type": "string",
+                    "description": "Era id this image belongs to"
+                  },
+                  "episode": {
+                    "type": "string",
+                    "pattern": "^(?:[sS]\\d{1,2}[eE]\\d{1,3}|[a-z0-9]+(?:-[a-z0-9]+)*)$"
+                  },
+                  "pending": {
+                    "type": "boolean",
+                    "description": "True while the artwork has not been supplied yet"
+                  }
+                },
+                "required": [
+                  "src"
+                ],
+                "additionalProperties": false
+              },
+              "canon": {
+                "type": "object",
+                "properties": {
+                  "classification": {
+                    "type": "string",
+                    "enum": [
+                      "story-canon",
+                      "creator-confirmed",
+                      "future-canon",
+                      "planned",
+                      "hypothetical",
+                      "unconfirmed",
+                      "in-universe-rumor",
+                      "retconned"
+                    ]
+                  },
+                  "era": {
+                    "type": "string",
+                    "description": "Applicable story era id"
+                  },
+                  "episode": {
+                    "type": "string",
+                    "pattern": "^(?:[sS]\\d{1,2}[eE]\\d{1,3}|[a-z0-9]+(?:-[a-z0-9]+)*)$",
+                    "description": "Episode the information applies to / was established in"
+                  },
+                  "confirmedAt": {
+                    "type": "string",
+                    "pattern": "^(?:[sS]\\d{1,2}[eE]\\d{1,3}|[a-z0-9]+(?:-[a-z0-9]+)*)$",
+                    "description": "Episode of latest confirmation"
+                  },
+                  "supersededBy": {
+                    "type": "string",
+                    "description": "Id of the fact or correction that replaces this"
+                  },
+                  "note": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "classification"
+                ],
+                "additionalProperties": false
+              },
+              "spoilerFrom": {
+                "type": "string",
+                "pattern": "^(?:[sS]\\d{1,2}[eE]\\d{1,3}|[a-z0-9]+(?:-[a-z0-9]+)*)$"
+              },
+              "sources": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "source": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+                      "description": "id of a record in the \"sources\" collection"
+                    },
+                    "lines": {
+                      "type": "array",
+                      "items": {
+                        "type": [
+                          "string",
+                          "number"
+                        ]
+                      },
+                      "description": "Original source line ranges, e.g. [\"1204-1260\", \"1302\"]"
+                    },
+                    "episode": {
+                      "type": "string",
+                      "pattern": "^(?:[sS]\\d{1,2}[eE]\\d{1,3}|[a-z0-9]+(?:-[a-z0-9]+)*)$"
+                    },
+                    "note": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "source"
+                  ],
+                  "additionalProperties": false
+                },
+                "default": []
+              }
+            },
+            "required": [
+              "id",
+              "type"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "unconfirmed": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "Names of fields shown with an \"unconfirmed\" tag, e.g. [\"birthday\", \"heritage\"]"
+        },
+        "notableMoments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "episode": {
+                "type": "string",
+                "pattern": "^(?:[sS]\\d{1,2}[eE]\\d{1,3}|[a-z0-9]+(?:-[a-z0-9]+)*)$"
+              },
+              "text": {
+                "type": "string"
+              },
+              "canon": {
+                "type": "object",
+                "properties": {
+                  "classification": {
+                    "type": "string",
+                    "enum": [
+                      "story-canon",
+                      "creator-confirmed",
+                      "future-canon",
+                      "planned",
+                      "hypothetical",
+                      "unconfirmed",
+                      "in-universe-rumor",
+                      "retconned"
+                    ]
+                  },
+                  "era": {
+                    "type": "string",
+                    "description": "Applicable story era id"
+                  },
+                  "episode": {
+                    "type": "string",
+                    "pattern": "^(?:[sS]\\d{1,2}[eE]\\d{1,3}|[a-z0-9]+(?:-[a-z0-9]+)*)$",
+                    "description": "Episode the information applies to / was established in"
+                  },
+                  "confirmedAt": {
+                    "type": "string",
+                    "pattern": "^(?:[sS]\\d{1,2}[eE]\\d{1,3}|[a-z0-9]+(?:-[a-z0-9]+)*)$",
+                    "description": "Episode of latest confirmation"
+                  },
+                  "supersededBy": {
+                    "type": "string",
+                    "description": "Id of the fact or correction that replaces this"
+                  },
+                  "note": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "classification"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "title"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "trivia": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": []
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

@@ -1,0 +1,23 @@
+---
+/** Renders a Markdown string from content frontmatter (summaries, scene text…) with [[wikilinks]] resolved. */
+import { getWorld } from '../../lib/world';
+import { mdToHtml, renderWikilinks } from '../../lib/format';
+import { url } from '../../lib/url';
+
+interface Props {
+  text?: string;
+  inline?: boolean;
+  class?: string;
+}
+const { text, inline = false, class: cls } = Astro.props;
+const world = await getWorld();
+const html = text
+  ? renderWikilinks(mdToHtml(text, inline), (collection, id) => {
+      const key = collection as any;
+      const hit = world.get(key, id) ?? (collection === 'episodes' ? world.resolveEpisode(id) : undefined);
+      return hit ? { url: url(hit.path), title: hit.title } : undefined;
+    })
+  : '';
+---
+
+{text && (inline ? <span class={cls} set:html={html} /> : <div class:list={['md', cls]} set:html={html} />)}

@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/article/Breadcrumbs.astro';
+import EpChip from '../../components/ui/EpChip.astro';
+import { getWorld } from '../../lib/world';
+import { url } from '../../lib/url';
+import { formatDate } from '../../lib/format';
+import updateLog from '../../data/update-log.json';
+
+const world = await getWorld();
+const fromFacts = world.entries.facts.flatMap((f) => (f.data.history ?? []).map((h: any) => ({ date: h.date, episode: h.episode, summary: h.summary, label: f.id, href: f.path })));
+const fromCorr = world.entries.corrections.map((c) => ({ date: c.data.date, episode: c.data.episode, summary: `${c.title}`, label: c.id, href: `/archives/corrections/#${c.id}` }));
+const items = [...fromFacts, ...fromCorr].sort((a, b) => String(b.date ?? '').localeCompare(String(a.date ?? '')));
+---
+
+<BaseLayout title="Revision history">
+  <Breadcrumbs items={[{ label: 'Archives and Continuity', href: '/archives/' }, { label: 'Revision history' }]} />
+  <header class="page-head"><h1>Revision history</h1><p>Changes to canon facts and recorded corrections, newest first, plus the site update log.</p></header>
+  <h2>Canon revisions</h2>
+  {
+    items.length === 0 ? <p class="empty">No fact revisions recorded yet.</p> : (
+      <ul class="rowlist">
+        {items.map((i) => <li><span class="rowlist__lead">{i.date ? formatDate(i.date) : i.episode ? <EpChip ref={i.episode} /> : '—'}</span><div>{i.summary} <a class="muted mono" href={url(i.href)}>{i.label}</a></div></li>)}
+      </ul>
+    )
+  }
+  <h2>Site update log</h2>
+  <ul class="rowlist">
+    {(updateLog as any[]).map((e: any) => <li><span class="rowlist__lead">{formatDate(e.date)}</span><div><strong>{e.title}</strong>{e.summary && <p class="muted">{e.summary}</p>}</div></li>)}
+  </ul>
+</BaseLayout>

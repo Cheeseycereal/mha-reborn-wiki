@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/article/Breadcrumbs.astro';
+import FilterBar from '../../../components/ui/FilterBar.astro';
+import Badges from '../../../components/ui/Badges.astro';
+import SpoilerGate from '../../../components/ui/SpoilerGate.astro';
+import EpChip from '../../../components/ui/EpChip.astro';
+import { getWorld } from '../../../lib/world';
+import { buildFilter } from '../../../lib/filters';
+import { labelFor } from '../../../lib/format';
+import { url } from '../../../lib/url';
+import tax from '../../../data/taxonomies.json';
+
+const world = await getWorld();
+const facts = [...world.entries.facts].sort((a, b) => a.id.localeCompare(b.id));
+const filters = [
+  buildFilter('canon', 'Classification', facts.map((f) => f.data.classification), (v) => labelFor(tax.canon, v)),
+  buildFilter('era', 'Era', facts.map((f) => f.data.era), (v) => labelFor(tax.eraTypes, v)),
+];
+---
+
+<BaseLayout title="Canon reference index">
+  <Breadcrumbs items={[{ label: 'Archives and Continuity', href: '/archives/' }, { label: 'Canon reference index' }]} />
+  <header class="page-head">
+    <h1>Canon reference index</h1>
+    <p>Every recorded fact with its permanent id and classification. Facts are never deleted; corrections add a new fact and link back to the old one.</p>
+  </header>
+  <ul class="chips" style="margin-bottom:1rem">
+    {(tax.canon as any[]).map((c) => <li><span class="badge" data-tone={c.tone}>{c.label}</span> <span class="muted mono" style="font-size:.7rem">{facts.filter((f) => f.data.classification === c.id).length}</span></li>)}
+  </ul>
+  {
+    facts.length === 0 ? <p class="empty">No facts recorded yet.</p> : (
+      <div data-filter-table>
+        <FilterBar filters={filters} searchLabel="Search facts" />
+        <div class="table-wrap">
+          <table class="dtable">
+            <thead><tr><th>Id</th><th>Statement</th><th>Classification</th><th>Episode</th></tr></thead>
+            <tbody>
+              {facts.map((f) => (
+                <tr data-row data-q={(f.id + ' ' + f.data.statement).toLowerCase()} data-f-canon={f.data.classification} data-f-era={f.data.era}>
+                  <td class="mono"><a href={url(f.path)}>{f.id}</a></td>
+                  <td><SpoilerGate data={f.data}>{f.data.statement}</SpoilerGate><Badges placeholder={f.data.placeholder} /></td>
+                  <td><Badges canon={f.data.classification} /></td>
+                  <td>{f.data.episode ? <EpChip ref={f.data.episode} /> : <span class="muted">—</span>}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="empty" data-filter-empty hidden>No facts match.</p>
+      </div>
+    )
+  }
+</BaseLayout>

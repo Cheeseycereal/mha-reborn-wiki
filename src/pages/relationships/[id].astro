@@ -1,0 +1,107 @@
+---
+import { render } from 'astro:content';
+import ArticleShell from '../../components/article/ArticleShell.astro';
+import Infobox, { type InfoRow } from '../../components/article/Infobox.astro';
+import Section from '../../components/article/Section.astro';
+import References from '../../components/article/References.astro';
+import RelatedArticles from '../../components/article/RelatedArticles.astro';
+import EntityLink from '../../components/ui/EntityLink.astro';
+import EpChip from '../../components/ui/EpChip.astro';
+import Markdown from '../../components/ui/Markdown.astro';
+import SpoilerGate from '../../components/ui/SpoilerGate.astro';
+import Badges from '../../components/ui/Badges.astro';
+import Chart from '../../components/graph/Chart.astro';
+import { getWorld } from '../../lib/world';
+import { pagefindFilters } from '../../lib/pagefind';
+import { labelFor } from '../../lib/format';
+import { url } from '../../lib/url';
+import tax from '../../data/taxonomies.json';
+
+export async function getStaticPaths() {
+  const world = await getWorld();
+  return world.entries.relationships.map((e) => ({ params: { id: e.id } }));
+}
+const world = await getWorld();
+const rel = world.get('relationships', Astro.params.id!)!;
+const d = rel.data;
+const { Content, headings } = await render(rel.raw);
+const hasBody = rel.body.trim().length > 0;
+const label = (r?: string) => (r ? world.epRefLabel(r) : undefined);
+
+const rows: InfoRow[] = [
+  { label: 'Type', text: labelFor(tax.relationshipTypes, d.type) + (d.subtype ? ` · ${d.subtype}` : '') },
+  { label: 'Status', text: labelFor(tax.relationshipStatuses, d.status) },
+  { label: 'Era', text: labelFor(tax.eraTypes, d.era) },
+  { label: 'Participants', items: d.participants.map((p: any) => ({ text: world.charName(p.character), href: world.char(p.character)?.path, note: p.role })) },
+  { label: 'First established', text: label(d.firstEstablished) },
+  { label: 'Latest confirmation', text: label(d.latestConfirmation) },
+];
+const history = d.history ?? [];
+const toc = [
+  ...(d.description ? [{ depth: 2, slug: 'overview', text: 'Overview' }] : []),
+  ...headings.filter((h) => h.depth <= 3).map((h) => ({ depth: h.depth, slug: h.slug, text: h.text })),
+  { depth: 2, slug: 'participants', text: 'Participants' },
+  ...(history.length ? [{ depth: 2, slug: 'history', text: 'Development history' }] : []),
+];
+---
+
+<ArticleShell
+  title={rel.title}
+  kicker={`REB / RELATIONSHIP / ${rel.id}`}
+  lead={d.summary}
+  crumbs={[{ label: 'Relationships', href: '/relationships/' }, { label: rel.title }]}
+  toc={toc}
+  type="Relationship"
+  section="Relationships"
+  filters={pagefindFilters(world, rel)}
+  canon={d.canon?.classification}
+  visibility={d.visibility}
+  spoilerFrom={d.spoilerFrom}
+  placeholder={d.placeholder}
+  stub={d.stub}
+>
+  <Infobox slot="aside" title={rel.title} tag={labelFor(tax.relationshipTypes, d.type)} noArt rows={rows} footer={`REB / RL / ${rel.id}`} />
+
+  {d.description && <Section id="overview" title="Overview"><Markdown text={d.description} /></Section>}
+  {hasBody && <div class="prose"><Content /></div>}
+
+  <Section id="participants" title="Participants">
+    <div class="table-wrap">
+      <table class="dtable">
+        <thead><tr><th>Character</th><th>Role</th><th>Note</th></tr></thead>
+        <tbody>
+          {d.participants.map((p: any) => (
+            <tr><td><EntityLink collection="characters" id={p.character} /></td><td>{p.role ?? <span class="muted">—</span>}</td><td class="muted">{p.note ?? ''}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </Section>
+
+  {
+    history.length > 0 && (
+      <Section id="history" title="Development history">
+        <p class="muted">Oldest first. Earlier entries are never removed; later developments are added after them.</p>
+        <ol class="rowlist rowlist--numbered">
+          {history.map((h: any) => (
+            <li>
+              <span class="rowlist__lead">{h.episode && <EpChip ref={h.episode} />}</span>
+              <div>
+                <SpoilerGate data={{ spoilerFrom: h.spoilerFrom }}>
+                  <Markdown text={h.text} />
+                  <p class="muted">
+                    {[h.status && labelFor(tax.relationshipStatuses, h.status), h.era && labelFor(tax.eraTypes, h.era)].filter(Boolean).join(' · ')}
+                    <Badges canon={h.canon?.classification} />
+                  </p>
+                </SpoilerGate>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </Section>
+    )
+  }
+
+  <References sources={d.sources ?? []} />
+  <RelatedArticles entry={rel} />
+</ArticleShell>

@@ -1,0 +1,61 @@
+---
+import { getWorld, SECTIONS } from '../../lib/world';
+import { COLLECTIONS } from '../../lib/collections';
+import { url } from '../../lib/url';
+
+interface Props {
+  /** Current site-relative path, without the base prefix. */
+  path: string;
+}
+const { path } = Astro.props;
+const world = await getWorld();
+
+const sections = SECTIONS.map((s) => {
+  const cats = s.categories.map((c) => ({ ...c, href: world.categoryHref(s, c), count: world.categoryCount(c), linked: !!(c.href || c.entry) }));
+  const collectionRoutes = Object.values(COLLECTIONS).filter((c) => c.section === s.slug).map((c) => `/${c.route}/`);
+  const active =
+    path.startsWith(s.home) ||
+    path.startsWith(`/browse/${s.slug}/`) ||
+    collectionRoutes.some((r) => path.startsWith(r)) ||
+    cats.some((c) => c.href === url(path));
+  return { ...s, cats, active };
+});
+const here = url(path);
+---
+
+<aside id="sidebar" class="sidebar" aria-label="Encyclopedia navigation">
+  <nav>
+    <a class="nav-home" href={url('/')} aria-current={path === '/' ? 'page' : undefined}>Home</a>
+    {
+      sections.map((s) => (
+        <details class:list={['nav-group', { 'is-active': s.active }]} open={s.active}>
+          <summary>
+            <span class="nav-code">{s.code}</span>
+            {s.label}
+          </summary>
+          <ul class="nav-list">
+            <li>
+              <a href={url(s.home)} aria-current={here === url(s.home) ? 'page' : undefined}>
+                <span>Overview</span>
+              </a>
+            </li>
+            {s.cats.map((c) => (
+              <li>
+                <a href={c.href} aria-current={here === c.href ? 'page' : undefined} class:list={{ 'is-empty': c.count === 0 && !c.href.includes('/archives/') && !c.linked }}>
+                  <span>{c.label}</span>
+                  {(c.match || c.entry) && <span class="nav-count">{c.count}</span>}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </details>
+      ))
+    }
+  </nav>
+  <div class="sidebar__foot">
+    <a href={url('/search/')}>Advanced search</a>
+    <a href={url('/exports/')}>Data exports (JSON / Markdown)</a>
+    <a href={url('/archives/revisions/')}>Wiki update log</a>
+    <a href={url('/about/')}>About this wiki</a>
+  </div>
+</aside>

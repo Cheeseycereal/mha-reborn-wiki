@@ -1,0 +1,102 @@
+[
+  {
+    "id": "know-junichi-saisei",
+    "character": "junichi-ishikawa",
+    "topic": "Haruki’s limited disclosure",
+    "learned": {
+      "episode": "S3E17",
+      "from": "haruki-sobu",
+      "how": "Private conversation"
+    },
+    "knows": [
+      "Haruki was born Quirkless.",
+      "Saisei was acquired before U.A.",
+      "The previous late-bloomer explanation was false."
+    ],
+    "doesNotKnow": [
+      "The complete origin and mechanism of Saisei."
+    ],
+    "hasShared": "no",
+    "libraryAudienceKnows": "yes",
+    "sources": [
+      {
+        "source": "src-master-archive",
+        "lines": [
+          "869639-871520"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "know-ririka-haruki-disclosure",
+    "character": "hoshino-ririka",
+    "topic": "Haruki and Junichi’s conversation",
+    "learned": {
+      "episode": "S3E17"
+    },
+    "knows": [
+      "Haruki and Junichi spoke and remain friends; Junichi needs time."
+    ],
+    "doesNotKnow": [
+      "Haruki’s former Quirklessness.",
+      "The complete Quirk origin."
+    ],
+    "hasShared": "unknown",
+    "libraryAudienceKnows": "yes",
+    "sources": [
+      {
+        "source": "src-master-archive",
+        "lines": [
+          "885858-886368"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "know-umiko-suiya-arm",
+    "character": "umiko-shimizu",
+    "topic": "Suiya’s arm injury",
+    "learned": {
+      "episode": "S3E15",
+      "from": "suiya-harinomiya"
+    },
+    "knows": [
+      "Suiya said the injury came from a fight at school."
+    ],
+    "doesNotKnow": [
+      "The specific flashback events seen by the audience."
+    ],
+    "libraryAudienceKnows": "yes",
+    "sources": [
+      {
+        "source": "src-master-archive",
+        "lines": [
+          "883498-883960"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "know-hawks-financial-links",
+    "character": "hawks",
+    "topic": "Historic financial records",
+    "learned": {
+      "episode": "S3E17"
+    },
+    "knows": [
+      "Historic records overlap and warrant investigation."
+    ],
+    "doesNotKnow": [
+      "A confirmed donor identity or confirmed culpability based on the overlap alone."
+    ],
+    "libraryAudienceKnows": "partial",
+    "sources": [
+      {
+        "source": "src-master-archive",
+        "lines": [
+          "884325-884667"
+        ]
+      }
+    ]
+  }
+]

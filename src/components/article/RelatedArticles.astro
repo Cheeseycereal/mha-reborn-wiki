@@ -1,0 +1,35 @@
+---
+import Section from './Section.astro';
+import EntityCard from '../ui/EntityCard.astro';
+import { getWorld, type Entry } from '../../lib/world';
+
+interface Props {
+  entry: Entry;
+  limit?: number;
+}
+const { entry, limit = 8 } = Astro.props;
+const world = await getWorld();
+const related = world.related(entry, limit);
+const backlinks = world.backlinks(entry).filter((b) => !related.some((r) => r.id === b.id && r.collection === b.collection));
+---
+
+{
+  related.length > 0 && (
+    <Section id="related-articles" title="Related articles">
+      <div class="grid grid--wide">
+        {related.map((e) => <EntityCard entry={e} variant="row" showText={false} />)}
+      </div>
+    </Section>
+  )
+}
+{
+  backlinks.length > 0 && (
+    <Section id="what-links-here" title="What links here">
+      <ul class="chips">
+        {backlinks.slice(0, 40).map((b) => (
+          <li><a class="chip" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}${b.path}`}>{b.title}</a></li>
+        ))}
+      </ul>
+    </Section>
+  )
+}

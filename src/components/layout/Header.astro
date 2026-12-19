@@ -1,0 +1,74 @@
+---
+import Icon from '../ui/Icon.astro';
+import site from '../../data/site.json';
+import theme from '../../data/theme.json';
+import { url } from '../../lib/url';
+---
+
+<header class="site-header">
+  <button class="icon-btn nav-toggle" type="button" aria-label="Toggle navigation menu" aria-controls="sidebar" aria-expanded="false">
+    <Icon name="menu" />
+  </button>
+
+  <a class="brand" href={url('/')} aria-label={`${site.title} home`}>
+    <span class="brand__kicker">My Hero Academia</span>
+    <span class="brand__name">REBORN<i class="brand__slash"></i></span>
+  </a>
+
+  <form class="search-box" role="search" action={url('/search/')} method="get">
+    <svg class="search-box__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zm9 16-4.2-4.2"></path></svg>
+    <label class="visually-hidden" for="global-search">Search the encyclopedia</label>
+    <input id="global-search" type="search" name="q" placeholder={site.searchPlaceholder} autocomplete="off" spellcheck="false" />
+    <span class="search-box__kbd" aria-hidden="true">/</span>
+    <div class="search-box__results" hidden role="listbox"></div>
+  </form>
+
+  <div class="header-tools">
+    <details class="menu js-only">
+      <summary class="icon-btn" aria-label="Spoiler settings" title="Spoiler settings"><Icon name="eye" /></summary>
+      <div class="menu__panel" data-spoiler-panel>
+        <h2>Spoiler filter</h2>
+        <p>Tell the wiki how far you have watched and later material is covered until you click it. <span data-spoiler-state>Showing everything</span>.</p>
+        <div class="menu__row">
+          <label><input type="radio" name="sp-mode" data-sp-mode="all" checked /> Show everything</label>
+          <label><input type="radio" name="sp-mode" data-sp-mode="filter" /> Hide spoilers beyond:</label>
+        </div>
+        <div class="menu__row">
+          <label>I have watched through</label>
+          Season <input type="number" min="0" max="99" data-sp-season value="0" style="width:4.5rem" />
+          Episode <input type="number" min="0" max="999" data-sp-episode value="0" style="width:4.5rem" />
+        </div>
+        <p>This is a reader convenience stored in your browser. It is not a privacy feature.</p>
+      </div>
+    </details>
+
+    <details class="menu js-only">
+      <summary class="icon-btn" aria-label="Theme settings" title="Theme settings"><Icon name="palette" /></summary>
+      <div
+        class="menu__panel"
+        data-theme-panel
+        data-accents={JSON.stringify(theme.accents)}
+        data-default-accent={theme.defaultAccent}
+        data-default-mode={theme.defaultMode}
+      >
+        <h2>Appearance</h2>
+        <div class="menu__row">
+          <label>Mode</label>
+          <div class="seg" role="group" aria-label="Colour mode">
+            <button type="button" data-mode="light" aria-pressed="false">Light</button>
+            <button type="button" data-mode="dark" aria-pressed="false">Dark</button>
+            <button type="button" data-mode="auto" aria-pressed="false">Auto</button>
+          </div>
+        </div>
+        <div class="menu__row">
+          <label>Accent colour</label>
+          <div class="swatches">
+            {theme.accents.map((a) => <button type="button" class="swatch" style={`--sw:${a.light}`} data-accent={a.id} title={a.label} aria-label={a.label} aria-pressed="false" />)}
+            <input type="color" data-accent-custom value="#d6361b" aria-label="Custom accent colour" title="Custom colour" />
+          </div>
+        </div>
+        <button type="button" class="btn btn--ghost" data-theme-reset>Reset</button>
+      </div>
+    </details>
+  </div>
+</header>

@@ -1,0 +1,156 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Art from '../components/ui/Art.astro';
+import Badges from '../components/ui/Badges.astro';
+import EntityCard from '../components/ui/EntityCard.astro';
+import Notice from '../components/ui/Notice.astro';
+import { getWorld, SECTIONS } from '../lib/world';
+import { entryImage, kindLabel, sectionLabel } from '../lib/cards';
+import { formatDate, labelFor } from '../lib/format';
+import { romanNumeral } from '../lib/collections';
+import { url } from '../lib/url';
+import site from '../data/site.json';
+import status from '../data/status.json';
+import updateLog from '../data/update-log.json';
+import tax from '../data/taxonomies.json';
+
+const world = await getWorld();
+const latest = world.latestCompleted();
+const arc = world.currentArc();
+const featured = status.featuredCharacter ? world.char(status.featuredCharacter) : undefined;
+const recent = world.recentlyUpdated(8);
+const newChars = world.recentlyIntroduced(6);
+const recentEps = [...world.episodeList].filter((e) => e.data.kind === 'episode').reverse().slice(0, 3);
+const log = [...(updateLog as any[])].sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 5);
+const gens = [
+  { id: 'original', note: 'The first generation' },
+  { id: 'reborn', note: 'The new generation' },
+  { id: 'future', note: 'What comes next' },
+];
+const counts = world.counts();
+const lines = site.title.split(':');
+---
+
+<BaseLayout title={site.title} description={site.tagline}>
+  <section class="hero">
+    <div>
+      <p class="hero__kicker">Unofficial fan project · Archive</p>
+      <h1 class="hero__title">REBORN</h1>
+      <p class="hero__tag">{site.tagline}</p>
+      <form class="hero__search" action={url('/search/')} role="search">
+        <input type="search" name="q" placeholder={site.searchPlaceholder} aria-label="Search the encyclopedia" autocomplete="off" />
+        <button type="submit">Search</button>
+      </form>
+    </div>
+    <aside class="status-panel" aria-label="Series status">
+      <header><span><i></i>Now airing</span><span>Archive status</span></header>
+      <dl>
+        <div><dt>Current season</dt><dd>Season {romanNumeral(status.currentSeason)}</dd></div>
+        {latest && <div><dt>Latest completed</dt><dd><a href={url(latest.path)}>{world.epLabel(latest)}</a><small>{latest.title}</small></dd></div>}
+        {status.nextEpisode && <div><dt>In progress</dt><dd>Episode {status.nextEpisode}</dd></div>}
+        {arc && <div><dt>Current arc</dt><dd><a href={url(arc.path)}>{arc.title}</a></dd></div>}
+      </dl>
+    </aside>
+  </section>
+
+  <Notice tone="warn" title="Spoiler notice"><p>{site.spoilerNotice}</p></Notice>
+
+  <div class="home-cols" style="margin-top:1.6rem">
+    <div>
+      <h2>About</h2>
+      {site.intro.map((p) => <p>{p}</p>)}
+
+      {
+        featured && (
+          <>
+            <h2>Featured character</h2>
+            <div class="feature">
+              <a href={url(featured.path)} aria-label={featured.title}><Art image={entryImage(world, featured)} label="Artwork pending" code="FEATURED" /></a>
+              <div class="feature__body">
+                <p class="kicker mono">{kindLabel(world, featured)}</p>
+                <h3><a href={url(featured.path)}>{featured.title}</a></h3>
+                {featured.data.summary ? <p>{featured.data.summary}</p> : <p class="muted">Open the character article for their recorded details.</p>}
+                <Badges placeholder={featured.data.placeholder} />
+              </div>
+            </div>
+          </>
+        )
+      }
+
+      <h2>Character generations</h2>
+      <nav class="gen-nav" aria-label="Characters by generation">
+        {gens.map((g) => (
+          <a href={url(`/browse/characters/${g.id}-generation/`)}>
+            <b>{labelFor(tax.generations, g.id)}</b>
+            <small>{world.entries.characters.filter((c) => c.data.generation === g.id).length} characters</small>
+          </a>
+        ))}
+      </nav>
+
+      <h2>Latest episodes</h2>
+      {
+        recentEps.length === 0 ? <p class="empty">No episodes recorded yet.</p> : (
+          <ul class="rowlist">
+            {recentEps.map((e) => (
+              <li>
+                <span class="rowlist__lead ep-summary__code">{world.epLabel(e)}</span>
+                <div>
+                  <a class="rowlist__title" href={url(e.path)}>{e.title}</a>
+                  {e.data.summary ? <p class="muted">{e.data.summary}</p> : <p class="muted">No synopsis recorded yet.</p>}
+                </div>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+
+      {
+        newChars.length > 0 && (
+          <>
+            <h2>Recently introduced characters</h2>
+            <div class="grid">{newChars.map((c) => <EntityCard entry={c} />)}</div>
+          </>
+        )
+      }
+
+      <h2>Browse the archive</h2>
+      <div class="cat-grid">
+        {SECTIONS.map((s) => (
+          <a class="cat-card" href={url(s.home)}>
+            <div class="cat-card__head"><h3>{s.label}</h3><span class="cat-card__code">{s.code}</span></div>
+            <p>{s.description}</p>
+            <span class="cat-card__count">{s.categories.length} categories · {world.sectionCount(s)} articles</span>
+          </a>
+        ))}
+      </div>
+    </div>
+
+    <aside>
+      <h2>Recently updated</h2>
+      {
+        recent.length === 0 ? <p class="empty">Nothing yet.</p> : (
+          <ul class="rowlist">
+            {recent.map((e) => (
+              <li><div><a class="rowlist__title" href={url(e.path)}>{e.title}</a><p class="muted">{kindLabel(world, e)} · {sectionLabel(e)}{e.data.updated ? ` · ${formatDate(e.data.updated)}` : ''}</p></div></li>
+            ))}
+          </ul>
+        )
+      }
+      <h2>Update log</h2>
+      <ul class="log">
+        {log.map((l: any) => <li><time>{formatDate(l.date)}</time><strong>{l.title}</strong>{l.summary && <p>{l.summary}</p>}</li>)}
+      </ul>
+      <p class="muted" style="margin-top:1rem"><a href={url('/archives/revisions/')}>Full revision history</a></p>
+
+      <h2>At a glance</h2>
+      <dl class="dl-inline">
+        <dt>Characters</dt><dd>{counts.characters}</dd>
+        <dt>Episodes</dt><dd>{counts.episodes}</dd>
+        <dt>Relationships</dt><dd>{counts.relationships}</dd>
+        <dt>Canon facts</dt><dd>{counts.facts}</dd>
+      </dl>
+    </aside>
+  </div>
+
+  <Notice title="Fan project disclaimer"><p>{site.disclaimer}</p></Notice>
+</BaseLayout>

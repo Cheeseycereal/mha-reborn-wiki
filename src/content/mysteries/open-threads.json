@@ -1,0 +1,97 @@
+[
+  {
+    "id": "myst-quirk-loss",
+    "title": "Quirk-loss investigation",
+    "status": "open",
+    "question": "What explains the unresolved loss-of-Quirk case?",
+    "introducedIn": "S3E11",
+    "clues": [
+      {
+        "text": "Investigation remains unresolved after the licensing aftermath.",
+        "episode": "S3E11"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "myst-hanabusa",
+    "title": "Hanabusa and the impersonator question",
+    "status": "open",
+    "question": "What explains the apparent identity discrepancy?",
+    "relatedCharacters": [
+      "genga-hanabusa"
+    ],
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "myst-historical-finance",
+    "title": "Historical financial links",
+    "status": "open",
+    "question": "What explains the historic donor-record overlap?",
+    "relatedCharacters": [
+      "hawks",
+      "genjiro-shimizu",
+      "seiryu-harinomiya"
+    ],
+    "introducedIn": "S3E17",
+    "clues": [
+      {
+        "text": "An older record overlaps with a case archive; no verified donor identity.",
+        "episode": "S3E17"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-master-archive",
+        "lines": [
+          "884325-884667"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "myst-saisei-knowledge",
+    "title": "Saisei’s full origin",
+    "status": "partially-resolved",
+    "question": "Which parts of Haruki’s Quirk origin may eventually be disclosed?",
+    "relatedCharacters": [
+      "haruki-sobu",
+      "junichi-ishikawa"
+    ],
+    "clues": [
+      {
+        "text": "Haruki disclosed that he was born Quirkless and acquired Saisei before U.A.",
+        "episode": "S3E17"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "myst-harinomiya-arrangement",
+    "title": "The prospective family arrangement",
+    "status": "open",
+    "question": "How will Umiko and Suiya navigate family expectations and their own ambitions?",
+    "relatedCharacters": [
+      "umiko-shimizu",
+      "suiya-harinomiya"
+    ],
+    "introducedIn": "S3E15",
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  }
+]

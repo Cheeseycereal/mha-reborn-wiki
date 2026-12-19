@@ -1,0 +1,12 @@
+---
+interface Props {
+  tone?: 'library' | 'warn' | 'placeholder' | 'info' | 'default';
+  title?: string;
+}
+const { tone = 'default', title } = Astro.props;
+---
+
+<div class:list={['notice', tone !== 'default' && `notice--${tone}`]} role="note">
+  {title && <p><strong>{title}</strong></p>}
+  <slot />
+</div>

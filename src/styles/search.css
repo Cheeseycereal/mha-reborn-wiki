@@ -1,0 +1,120 @@
+.search-page {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 1.6rem;
+  align-items: start;
+}
+.search-page__bar {
+  display: flex;
+  margin-bottom: 1rem;
+}
+.search-page__bar input {
+  flex: 1;
+  height: 52px;
+  padding: 0 1rem;
+  font: inherit;
+  font-size: 1.1rem;
+  background: var(--bg-raised);
+  color: var(--ink);
+  border: 2px solid var(--rule-strong);
+  border-right: 0;
+}
+.search-page__bar input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+.facets {
+  border: 1px solid var(--rule);
+  background: var(--bg-raised);
+  position: sticky;
+  top: calc(var(--header-h) + 18px);
+  max-height: calc(100vh - var(--header-h) - 40px);
+  overflow-y: auto;
+}
+.facets > h2 {
+  font-size: 1.1rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.55rem 0.8rem;
+  background: var(--ink);
+  color: var(--bg);
+}
+.facets details {
+  border-bottom: 1px solid var(--rule);
+}
+.facets summary {
+  cursor: pointer;
+  padding: 0.4rem 0.8rem;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.facets ul {
+  list-style: none;
+  margin: 0;
+  padding: 0 0.8rem 0.5rem;
+  font-size: 0.88rem;
+}
+.facets label {
+  display: flex;
+  gap: 0.45rem;
+  align-items: baseline;
+  cursor: pointer;
+  padding: 0.1rem 0;
+}
+.facets .n {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--ink-faint);
+}
+.results {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.result {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.result h3 {
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.result h3 a {
+  text-decoration: none;
+}
+.result__meta {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.result p {
+  margin: 0.25rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.93rem;
+}
+.result mark {
+  background: color-mix(in srgb, var(--accent) 28%, transparent);
+  color: inherit;
+}
+.search-status {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  margin-bottom: 0.4rem;
+}
+@media (max-width: 860px) {
+  .search-page {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .facets {
+    position: static;
+    max-height: none;
+  }
+}

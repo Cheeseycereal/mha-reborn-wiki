@@ -1,0 +1,213 @@
+---
+import { render } from 'astro:content';
+import ArticleShell from '../../components/article/ArticleShell.astro';
+import Infobox, { type InfoRow } from '../../components/article/Infobox.astro';
+import Section from '../../components/article/Section.astro';
+import Gallery from '../../components/article/Gallery.astro';
+import References from '../../components/article/References.astro';
+import RelatedArticles from '../../components/article/RelatedArticles.astro';
+import EntityLink from '../../components/ui/EntityLink.astro';
+import EpChip from '../../components/ui/EpChip.astro';
+import Markdown from '../../components/ui/Markdown.astro';
+import SpoilerGate from '../../components/ui/SpoilerGate.astro';
+import Badges from '../../components/ui/Badges.astro';
+import { getWorld } from '../../lib/world';
+import { pagefindFilters } from '../../lib/pagefind';
+import { labelFor } from '../../lib/format';
+import { url } from '../../lib/url';
+import tax from '../../data/taxonomies.json';
+
+export async function getStaticPaths() {
+  const world = await getWorld();
+  return world.entries.episodes.map((e) => ({ params: { id: e.id } }));
+}
+const world = await getWorld();
+const ep = world.get('episodes', Astro.params.id!)!;
+const d = ep.data;
+const { Content, headings } = await render(ep.raw);
+const hasBody = ep.body.trim().length > 0;
+const { prev, next } = world.neighbours(ep);
+const arc = d.arc ? world.get('arcs', d.arc) : undefined;
+const extraArcs = (d.arcs ?? []).map((id: string) => world.get('arcs', id)).filter(Boolean);
+const label = world.epLabel(ep);
+const theme = (t: any) => [t?.title, t?.artist].filter(Boolean).join(' · ');
+const chars = (ids: string[]) => ids.map((id) => world.char(id)).filter(Boolean);
+
+const rows: InfoRow[] = [
+  { label: 'Type', text: labelFor(tax.episodeKinds, d.kind) },
+  { label: 'Season', text: d.season !== undefined ? `Season ${d.season}` : undefined },
+  { label: 'Episode', text: d.episode !== undefined ? String(d.episode) : undefined },
+  { label: 'Status', text: labelFor(tax.episodeStatuses, d.status) },
+  { label: 'Story arc', items: [arc, ...extraArcs].filter(Boolean).map((a: any) => ({ text: a.title, href: a.path })) },
+  { label: 'Opening', text: theme(d.opening) },
+  { label: 'Ending', text: theme(d.ending) },
+  { label: 'Previous', items: prev ? [{ text: `${world.epLabel(prev)}: ${prev.title}`, href: prev.path }] : [] },
+  { label: 'Next', items: next ? [{ text: `${world.epLabel(next)}: ${next.title}`, href: next.path }] : [] },
+];
+
+const hasScenes = d.scenes?.length > 0;
+const toc = [
+  ...headings.filter((h) => h.depth <= 3).map((h) => ({ depth: h.depth, slug: h.slug, text: h.text })),
+  ...(hasScenes ? [{ depth: 2, slug: 'scenes', text: 'Scene breakdown' }] : []),
+  ...(d.featuredCharacters?.length ? [{ depth: 2, slug: 'characters', text: 'Characters' }] : []),
+  ...(d.introductions?.length ? [{ depth: 2, slug: 'introductions', text: 'Introductions' }] : []),
+  ...(d.characterDevelopments?.length ? [{ depth: 2, slug: 'character-developments', text: 'Character developments' }] : []),
+  ...(d.relationshipDevelopments?.length ? [{ depth: 2, slug: 'relationship-developments', text: 'Relationship developments' }] : []),
+  ...(d.quirkDevelopments?.length ? [{ depth: 2, slug: 'quirk-developments', text: 'Quirk developments' }] : []),
+  ...(d.revelations?.length ? [{ depth: 2, slug: 'revelations', text: 'Revelations' }] : []),
+  ...(d.unresolvedQuestions?.length ? [{ depth: 2, slug: 'unresolved', text: 'Unresolved questions' }] : []),
+  ...(d.postCredit?.length ? [{ depth: 2, slug: 'post-credit', text: 'Post-credit scene' }] : []),
+  ...(d.libraryReactions?.length || d.libraryNotes ? [{ depth: 2, slug: 'library', text: "Liora's Library" }] : []),
+  ...(d.productionNotes ? [{ depth: 2, slug: 'production', text: 'Production notes' }] : []),
+];
+const refs = d.sources ?? [];
+---
+
+<ArticleShell
+  title={`${d.kind === 'episode' ? label + ': ' : ''}${ep.title}`}
+  kicker={`REB / EPISODE / ${label}`}
+  lead={d.summary}
+  crumbs={[{ label: 'Episodes and Media', href: '/episodes/' }, ...(d.season !== undefined ? [{ label: `Season ${d.season}`, href: `/episodes/season/${d.season}/` }] : []), { label: ep.title }]}
+  toc={toc}
+  type="Episode"
+  section="Episodes and Media"
+  filters={pagefindFilters(world, ep)}
+  canon={d.canon?.classification}
+  visibility={d.visibility}
+  spoilerFrom={d.spoilerFrom}
+  placeholder={d.placeholder}
+  stub={d.stub}
+>
+  <Infobox slot="aside" title={ep.title} tag={label} image={d.image} artLabel="Key art pending" artCode={label} rows={rows} footer={`REB / EP / ${label}`} />
+
+  {hasBody && <div class="prose"><Content /></div>}
+  {!hasBody && !d.summary && !hasScenes && <p class="stub-note">This episode is recorded structurally only. No synopsis has been written, and nothing is invented to fill the gap.</p>}
+
+  {
+    hasScenes && (
+      <Section id="scenes" title="Scene breakdown">
+        <ol class="rowlist rowlist--numbered">
+          {d.scenes.map((s: any) => (
+            <li>
+              <div>
+                <SpoilerGate data={{ spoilerFrom: s.spoilerFrom }}>
+                  {s.title && <span class="rowlist__title">{s.title}</span>}
+                  {s.library && <span class="badge badge--plain" style="margin-left:.5rem">Library scene</span>}
+                  <Markdown text={s.summary} />
+                  <Badges canon={s.canon?.classification} />
+                  {s.characters?.length > 0 && <p class="muted">{s.characters.map((id: string, i: number) => <>{i > 0 && ', '}<EntityLink collection="characters" id={id} /></>)}</p>}
+                </SpoilerGate>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </Section>
+    )
+  }
+
+  {
+    d.featuredCharacters?.length > 0 && (
+      <Section id="characters" title="Characters">
+        <ul class="chips">{d.featuredCharacters.map((id: string) => <li><EntityLink class="chip" collection="characters" id={id} /></li>)}</ul>
+      </Section>
+    )
+  }
+  {
+    d.introductions?.length > 0 && (
+      <Section id="introductions" title="Introductions">
+        <ul class="rowlist">{d.introductions.map((i: any) => <li><div><EntityLink collection="characters" id={i.character} />{i.note && <span class="muted"> · {i.note}</span>}</div></li>)}</ul>
+      </Section>
+    )
+  }
+  {
+    d.characterDevelopments?.length > 0 && (
+      <Section id="character-developments" title="Character developments">
+        <ul class="rowlist">{d.characterDevelopments.map((i: any) => <li><div><EntityLink collection="characters" id={i.character} /><Markdown text={i.note} /></div></li>)}</ul>
+      </Section>
+    )
+  }
+  {
+    d.relationshipDevelopments?.length > 0 && (
+      <Section id="relationship-developments" title="Relationship developments">
+        <ul class="rowlist">
+          {d.relationshipDevelopments.map((i: any) => (
+            <li>
+              <div>
+                {i.relationship && <EntityLink collection="relationships" id={i.relationship} />}
+                {!i.relationship && i.characters.map((id: string, n: number) => <>{n > 0 && ' & '}<EntityLink collection="characters" id={id} /></>)}
+                <Markdown text={i.note} />
+              </div>
+            </li>
+          ))}
+        </ul>
+      </Section>
+    )
+  }
+  {
+    d.quirkDevelopments?.length > 0 && (
+      <Section id="quirk-developments" title="Quirk developments">
+        <ul class="rowlist">{d.quirkDevelopments.map((i: any) => <li><div>{i.quirk && <EntityLink collection="quirks" id={i.quirk} />}{i.character && <> · <EntityLink collection="characters" id={i.character} /></>}<Markdown text={i.note} /></div></li>)}</ul>
+      </Section>
+    )
+  }
+  {
+    d.revelations?.length > 0 && (
+      <Section id="revelations" title="Revelations">
+        <ul class="rowlist">
+          {d.revelations.map((r: any) => (
+            <li>
+              <div>
+                <SpoilerGate data={{ spoilerFrom: r.spoilerFrom }}>
+                  <Markdown text={r.text} inline />
+                  <Badges canon={r.canon} />
+                  {r.fact && <> <a class="muted" href={url(`/archives/canon/${r.fact}/`)}>fact record</a></>}
+                </SpoilerGate>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </Section>
+    )
+  }
+  {
+    d.unresolvedQuestions?.length > 0 && (
+      <Section id="unresolved" title="Unresolved questions">
+        <ul>{d.unresolvedQuestions.map((q: any) => <li><Markdown text={q.text} inline />{q.mystery && <> <a class="muted" href={url('/archives/mysteries/') + '#' + q.mystery}>mystery record</a></>}</li>)}</ul>
+      </Section>
+    )
+  }
+  {
+    d.postCredit?.length > 0 && (
+      <Section id="post-credit" title="Post-credit scene">
+        {d.postCredit.map((s: any) => (
+          <div>
+            {s.title && <h3>{s.title}</h3>}
+            <Markdown text={s.summary} />
+            <Badges canon={s.canon?.classification} />
+          </div>
+        ))}
+      </Section>
+    )
+  }
+  {
+    (d.libraryReactions?.length > 0 || d.libraryNotes) && (
+      <Section id="library" title="Liora's Library">
+        <p class="muted">Commentary from the Library audience. These are not events inside the story.</p>
+        {d.libraryNotes && <Markdown text={d.libraryNotes} />}
+        <ul class="rowlist">
+          {(d.libraryReactions ?? []).map((r: any) => (
+            <li>
+              <span class="rowlist__lead">{world.char(r.speaker) ? <EntityLink collection="characters" id={r.speaker} /> : r.speaker}</span>
+              <div><Markdown text={r.text} inline />{r.note && <span class="muted"> · {r.note}</span>}</div>
+            </li>
+          ))}
+        </ul>
+      </Section>
+    )
+  }
+  {d.productionNotes && <Section id="production" title="Production notes"><Markdown text={d.productionNotes} /></Section>}
+
+  {(d.gallery ?? []).length > 0 && <Section id="gallery" title="Gallery"><Gallery images={d.gallery} showEmpty={false} /></Section>}
+  <References sources={refs} />
+  <RelatedArticles entry={ep} />
+</ArticleShell>

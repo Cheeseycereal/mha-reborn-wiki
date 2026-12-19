@@ -1,0 +1,11 @@
+{
+  "id": "{{id}}",
+  "title": "{{title}}",
+  "type": "correction",
+  "date": "{{date}}",
+  "oldInfo": "What was previously recorded (kept as history).",
+  "newInfo": "The corrected information.",
+  "reason": "",
+  "supersedesFacts": [],
+  "newFacts": []
+}

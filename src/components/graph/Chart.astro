@@ -1,0 +1,50 @@
+---
+/** Draws a Graph (see src/lib/graph.ts) as accessible SVG. Always place the equivalent table next to it. */
+import type { Graph } from '../../lib/graph';
+import { url } from '../../lib/url';
+
+interface Props {
+  graph: Graph;
+  title: string;
+  legend?: ('double' | 'solid' | 'dashed' | 'dotted')[];
+}
+const { graph, title, legend = ['solid', 'double', 'dashed', 'dotted'] } = Astro.props;
+const legendText: Record<string, string> = {
+  solid: 'professional, mentorship, romantic, other',
+  double: 'family / spouses',
+  dashed: 'friendship, former, relatives',
+  dotted: 'rivalry, siblings',
+};
+---
+
+<figure class="graph" data-pagefind-ignore>
+  <svg viewBox={`0 0 ${graph.width} ${graph.height}`} style={`width:100%;max-width:${graph.width}px`} role="img" aria-label={title}>
+    <title>{title}</title>
+    <g>
+      {graph.edges.map((e) => <path class:list={['g-edge', `g-edge--${e.style}`]} d={e.path} />)}
+    </g>
+    <g>
+      {graph.edges.filter((e) => e.label).map((e) => <text class="g-label" x={e.lx} y={e.ly} text-anchor="middle">{e.label}</text>)}
+    </g>
+    <g>
+      {
+        graph.nodes.map((n) => {
+          const inner = (
+            <>
+              <rect x={n.x} y={n.y} width={n.w} height={n.h} rx="2" />
+              <text x={n.x + n.w / 2} y={n.y + n.h / 2 + 6} text-anchor="middle" font-size="19" font-weight="600">{n.label}</text>
+            </>
+          );
+          return n.href ? (
+            <a class:list={['g-node', { 'is-focus': n.focus }]} href={url(n.href)}>{inner}</a>
+          ) : (
+            <g class:list={['g-node', { 'is-focus': n.focus }]}>{inner}</g>
+          );
+        })
+      }
+    </g>
+  </svg>
+  <figcaption class="graph-legend">
+    {legend.map((l) => <span><i class={l}></i>{legendText[l]}</span>)}
+  </figcaption>
+</figure>

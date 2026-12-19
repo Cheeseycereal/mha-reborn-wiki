@@ -1,0 +1,34 @@
+---
+import Section from './Section.astro';
+import EpChip from '../ui/EpChip.astro';
+import { getWorld } from '../../lib/world';
+import { url } from '../../lib/url';
+
+interface Props {
+  sources?: { source: string; lines?: string[]; episode?: string; note?: string }[];
+  title?: string;
+  id?: string;
+}
+const { sources = [], title = 'References', id = 'references' } = Astro.props;
+const world = await getWorld();
+---
+
+{
+  sources.length > 0 && (
+    <Section id={id} title={title}>
+      <ol class="refs">
+        {sources.map((s) => {
+          const src = world.get('sources', s.source);
+          return (
+            <li>
+              <a href={`${url('/archives/sources/')}#${s.source}`}>{src?.title ?? s.source}</a>
+              {s.lines && s.lines.length > 0 && <span class="mono"> · lines {s.lines.join(', ')}</span>}
+              {s.episode && <> · <EpChip ref={s.episode} /></>}
+              {s.note && <span> · {s.note}</span>}
+            </li>
+          );
+        })}
+      </ol>
+    </Section>
+  )
+}

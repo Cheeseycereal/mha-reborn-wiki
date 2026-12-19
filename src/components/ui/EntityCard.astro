@@ -1,0 +1,34 @@
+---
+import Art from './Art.astro';
+import Badges from './Badges.astro';
+import { getWorld, type Entry } from '../../lib/world';
+import { entryImage, kindLabel, subtitleFor } from '../../lib/cards';
+import { spoilerOrd } from '../../lib/spoiler';
+import { url } from '../../lib/url';
+
+interface Props {
+  entry: Entry;
+  variant?: 'card' | 'row';
+  showText?: boolean;
+}
+const { entry, variant, showText = true } = Astro.props;
+const world = await getWorld();
+const image = entryImage(world, entry);
+const kind = kindLabel(world, entry);
+const sub = subtitleFor(world, entry);
+const canon = world.canon(entry);
+const isChar = entry.collection === 'characters';
+const v = variant ?? (isChar || image ? 'card' : 'row');
+const ord = spoilerOrd(world, entry.data);
+const text = entry.data.summary ?? sub;
+---
+
+<a class:list={['card', { 'card--row': v === 'row' }]} href={url(entry.path)} data-spoiler-ord={ord} data-covered={ord !== undefined ? 'false' : undefined}>
+  {(v === 'card' || image) && <div class="card__art"><Art image={image} label="Artwork pending" code={entry.collection === 'characters' ? 'CHARACTER' : kind.toUpperCase().slice(0, 14)} /></div>}
+  <div class="card__body">
+    <span class="card__kicker">{kind}</span>
+    <span class="card__title">{entry.title}</span>
+    {showText && text && <p class="card__text">{text}</p>}
+    {(canon && canon !== 'story-canon') || entry.data.placeholder ? <Badges canon={canon !== 'story-canon' ? canon : undefined} placeholder={entry.data.placeholder} /> : null}
+  </div>
+</a>

@@ -1,0 +1,128 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/article/Breadcrumbs.astro';
+import FilterBar from '../../components/ui/FilterBar.astro';
+import Art from '../../components/ui/Art.astro';
+import Badges from '../../components/ui/Badges.astro';
+import { getWorld, SECTIONS } from '../../lib/world';
+import { buildFilter, tokens } from '../../lib/filters';
+import { labelFor } from '../../lib/format';
+import { slugify as slug } from '../../lib/collections';
+import { entryImage } from '../../lib/cards';
+import { url } from '../../lib/url';
+import tax from '../../data/taxonomies.json';
+
+const world = await getWorld();
+const section = SECTIONS.find((s) => s.slug === 'characters')!;
+const chars = [...world.entries.characters].sort((a, b) => a.title.localeCompare(b.title));
+
+const rows = chars.map((c) => {
+  const d = c.data;
+  const eras: any[] = d.eras ?? [];
+  const p = world.profile(c);
+  const profiles = eras.map((e) => world.profile(c, e.id));
+  return {
+    c,
+    p,
+    generation: d.generation,
+    roles: d.roles ?? [],
+    eraTypes: eras.map((e) => e.type),
+    academies: profiles.map((x) => x.academy?.id).filter(Boolean) as string[],
+    departments: profiles.map((x) => x.department?.id).filter(Boolean) as string[],
+    classes: profiles.map((x) => x.classEntry?.id).filter(Boolean) as string[],
+    affiliations: profiles.flatMap((x) => x.affiliations.map((a) => (a.entry ? `${a.entry.collection}:${a.entry.id}` : `text:${slug(a.label)}`))),
+    quirkClasses: profiles.flatMap((x) => x.quirks.map((q) => q.classification)).filter(Boolean) as string[],
+    statuses: eras.map((e) => e.status).filter(Boolean) as string[],
+    canon: world.canon(c),
+  };
+});
+
+const affLabels = new Map<string, string>();
+for (const r of rows) for (const pr of [r.p]) for (const a of pr.affiliations) affLabels.set(a.entry ? `${a.entry.collection}:${a.entry.id}` : `text:${slug(a.label)}`, a.label);
+for (const c of chars) for (const e of c.data.eras ?? []) for (const a of world.profile(c, e.id).affiliations) affLabels.set(a.entry ? `${a.entry.collection}:${a.entry.id}` : `text:${slug(a.label)}`, a.label);
+
+const filters = [
+  buildFilter('generation', 'Generation', rows.map((r) => r.generation), (v) => labelFor(tax.generations, v)),
+  buildFilter('role', 'Role', rows.flatMap((r) => r.roles), (v) => labelFor(tax.roles, v)),
+  buildFilter('era', 'Era', rows.flatMap((r) => r.eraTypes), (v) => labelFor(tax.eraTypes, v)),
+  buildFilter('academy', 'Academy', rows.flatMap((r) => r.academies), (v) => world.get('academies', v)?.title ?? v),
+  buildFilter('department', 'Department', rows.flatMap((r) => r.departments), (v) => world.get('academies', v)?.title ?? v),
+  buildFilter('class', 'Class', rows.flatMap((r) => r.classes), (v) => world.get('classes', v)?.title ?? v),
+  buildFilter('affiliation', 'Affiliation', rows.flatMap((r) => r.affiliations), (v) => affLabels.get(v) ?? v),
+  buildFilter('quirk-class', 'Quirk classification', rows.flatMap((r) => r.quirkClasses), (v) => labelFor(tax.quirkClassifications, v)),
+  buildFilter('status', 'Status', rows.flatMap((r) => r.statuses), (v) => labelFor(tax.characterStatuses, v)),
+  buildFilter('canon', 'Canon status', rows.map((r) => r.canon), (v) => labelFor(tax.canon, v)),
+];
+---
+
+<BaseLayout title="Character directory" description="Searchable directory of every character in the REBORN universe.">
+  <Breadcrumbs items={[{ label: 'Characters' }]} />
+  <header class="page-head">
+    <h1>Characters</h1>
+    <p>{section.description} {chars.length} {chars.length === 1 ? 'character' : 'characters'} documented. Everything below is generated from the character database.</p>
+  </header>
+
+  <ul class="chips" style="margin-bottom:1.2rem">
+    {
+      section.categories.map((cat) => (
+        <li><a class="chip" href={world.categoryHref(section, cat)}>{cat.label} <span class="muted mono" style="font-size:.7rem">{world.categoryCount(cat)}</span></a></li>
+      ))
+    }
+  </ul>
+
+  <div data-filter-table>
+    <FilterBar filters={filters} searchLabel="Search names" />
+    <div class="table-wrap">
+      <table class="dtable">
+        <thead>
+          <tr>
+            <th data-sort="name"><button class="sort-btn" type="button">Character</button></th>
+            <th data-sort="hero"><button class="sort-btn" type="button">Hero name</button></th>
+            <th data-sort="gen"><button class="sort-btn" type="button">Generation</button></th>
+            <th>Roles</th>
+            <th>School · Department · Class</th>
+            <th>Quirk</th>
+            <th data-sort="status"><button class="sort-btn" type="button">Status</button></th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            rows.map(({ c, p, generation, roles, eraTypes, academies, departments, classes, affiliations, quirkClasses, statuses, canon }) => (
+              <tr
+                data-row
+                data-q={[c.title, c.data.nameJa, ...(c.data.nicknames ?? []), ...(c.data.aliases ?? []), p.heroName, p.villainName].filter(Boolean).join(' ').toLowerCase()}
+                data-f-generation={generation}
+                data-f-role={tokens(roles)}
+                data-f-era={tokens(eraTypes)}
+                data-f-academy={tokens(academies)}
+                data-f-department={tokens(departments)}
+                data-f-class={tokens(classes)}
+                data-f-affiliation={tokens(affiliations)}
+                data-f-quirk-class={tokens(quirkClasses)}
+                data-f-status={tokens(statuses)}
+                data-f-canon={canon}
+              >
+                <td data-sort-value={c.title}>
+                  <a class="cell-name" href={url(c.path)}>
+                    <span class="thumb-wrap"><Art class="thumb" image={entryImage(world, c)} label="" code="" /></span>
+                    {c.title}
+                  </a>
+                  <Badges canon={canon && canon !== 'story-canon' ? canon : undefined} placeholder={c.data.placeholder} />
+                </td>
+                <td data-sort-value={p.heroName ?? ''}>{p.heroName ?? <span class="muted">—</span>}</td>
+                <td data-sort-value={generation ?? ''}>{generation ? labelFor(tax.generations, generation) : <span class="muted">—</span>}</td>
+                <td>{roles.length ? roles.map((r: string) => labelFor(tax.roles, r)).join(', ') : <span class="muted">—</span>}</td>
+                <td>
+                  {[p.academy?.title, p.department?.title, p.classEntry?.title].filter(Boolean).join(' · ') || <span class="muted">—</span>}
+                </td>
+                <td>{p.quirks.length ? p.quirks.map((q) => q.name).join(', ') : (p.quirkNotes ?? <span class="muted">—</span>)}</td>
+                <td data-sort-value={p.status ?? ''}>{p.status ? labelFor(tax.characterStatuses, p.status) : <span class="muted">—</span>}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+    <p class="empty" data-filter-empty hidden>No characters match these filters.</p>
+  </div>
+</BaseLayout>

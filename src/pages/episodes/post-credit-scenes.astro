@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/article/Breadcrumbs.astro';
+import EpChip from '../../components/ui/EpChip.astro';
+import Markdown from '../../components/ui/Markdown.astro';
+import Badges from '../../components/ui/Badges.astro';
+import SpoilerGate from '../../components/ui/SpoilerGate.astro';
+import EntityLink from '../../components/ui/EntityLink.astro';
+import { getWorld } from '../../lib/world';
+import { url } from '../../lib/url';
+
+const world = await getWorld();
+const eps = world.episodeList.filter((e) => e.data.postCredit?.length);
+---
+
+<BaseLayout title="Post-credit scenes">
+  <Breadcrumbs items={[{ label: 'Episodes and Media', href: '/episodes/' }, { label: 'Post-credit scenes' }]} />
+  <header class="page-head"><h1>Post-credit scenes</h1><p>Every post-credit scene recorded in an episode article.</p></header>
+  {
+    eps.length === 0 ? (
+      <p class="empty">No post-credit scenes recorded yet. Add them under <code>postCredit</code> in an episode record.</p>
+    ) : (
+      eps.map((e) => (
+        <section class="record">
+          <h2><EpChip ref={e.data.kind === 'episode' ? `S${e.data.season}E${e.data.episode}` : e.id} /> <a href={url(e.path)}>{e.title}</a></h2>
+          {e.data.postCredit.map((s: any) => (
+            <SpoilerGate data={e.data}>
+              <div>
+                {s.title && <h3>{s.title}</h3>}
+                <Markdown text={s.summary} />
+                <Badges canon={s.canon?.classification} />
+                {s.characters?.length > 0 && <p class="muted">Characters: {s.characters.map((id: string, i: number) => <>{i > 0 && ', '}<EntityLink collection="characters" id={id} /></>)}</p>}
+              </div>
+            </SpoilerGate>
+          ))}
+        </section>
+      ))
+    )
+  }
+</BaseLayout>

@@ -1,0 +1,37 @@
+---
+/**
+ * Wraps content that the reader's spoiler filter can cover. Pass the record's `data` (uses spoilerFrom /
+ * visibility) or an explicit `from` episode reference. Renders its children untouched when nothing applies.
+ */
+import { getWorld } from '../../lib/world';
+import { spoilerOrd } from '../../lib/spoiler';
+
+interface Props {
+  data?: { spoilerFrom?: string; visibility?: string };
+  from?: string;
+  inline?: boolean;
+}
+const { data, from, inline = false } = Astro.props;
+const world = await getWorld();
+const ord = spoilerOrd(world, from ? { spoilerFrom: from } : data);
+const label = from ?? data?.spoilerFrom ? world.epRefLabel(from ?? data?.spoilerFrom) : '';
+---
+
+{
+  ord === undefined ? (
+    <slot />
+  ) : inline ? (
+    <span class="spoiler-inline" data-spoiler-ord={ord} data-covered="false" title="Spoiler">
+      <slot />
+    </span>
+  ) : (
+    <div class="spoiler-gate" data-spoiler-ord={ord} data-covered="false">
+      <div class="spoiler-gate__body">
+        <slot />
+      </div>
+      <div class="spoiler-gate__cover" role="button" tabindex="0" data-pagefind-ignore>
+        <span>Spoiler{label ? ` · ${label}+` : ''} · click to reveal</span>
+      </div>
+    </div>
+  )
+}

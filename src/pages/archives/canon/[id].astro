@@ -1,0 +1,77 @@
+---
+import ArticleShell from '../../../components/article/ArticleShell.astro';
+import Infobox, { type InfoRow } from '../../../components/article/Infobox.astro';
+import Section from '../../../components/article/Section.astro';
+import References from '../../../components/article/References.astro';
+import EntityLink from '../../../components/ui/EntityLink.astro';
+import EpChip from '../../../components/ui/EpChip.astro';
+import Markdown from '../../../components/ui/Markdown.astro';
+import { getWorld } from '../../../lib/world';
+import { pagefindFilters } from '../../../lib/pagefind';
+import { labelFor } from '../../../lib/format';
+import { url } from '../../../lib/url';
+import tax from '../../../data/taxonomies.json';
+
+export async function getStaticPaths() {
+  const world = await getWorld();
+  return world.entries.facts.map((e) => ({ params: { id: e.id } }));
+}
+const world = await getWorld();
+const fact = world.get('facts', Astro.params.id!)!;
+const d = fact.data;
+const { older, newer } = world.factChain(fact);
+const knowledge = world.knowledgeAbout(fact.id);
+const rows: InfoRow[] = [
+  { label: 'Fact id', text: fact.id },
+  { label: 'Classification', text: labelFor(tax.canon, d.classification) },
+  { label: 'Era', text: labelFor(tax.eraTypes, d.era) || d.era },
+  { label: 'Episode', text: d.episode ? world.epRefLabel(d.episode) : undefined },
+  { label: 'Latest confirmation', text: d.confirmedAt ? world.epRefLabel(d.confirmedAt) : d.confirmedDate },
+  { label: 'Subjects', items: (d.subjects ?? []).map((s: string) => { const e = world.resolvePoly(s); return { text: e?.title ?? s, href: e?.path }; }) },
+];
+---
+
+<ArticleShell
+  title={`Fact ${fact.id}`}
+  kicker="REB / CANON FACT"
+  lead={d.statement}
+  crumbs={[{ label: 'Archives and Continuity', href: '/archives/' }, { label: 'Canon reference index', href: '/archives/canon/' }, { label: fact.id }]}
+  toc={[]}
+  type="Canon fact"
+  section="Archives and Continuity"
+  filters={pagefindFilters(world, fact)}
+  canon={d.classification}
+  visibility={d.visibility}
+  spoilerFrom={d.spoilerFrom}
+  placeholder={d.placeholder}
+>
+  <Infobox slot="aside" title={fact.id} tag="Canon fact" noArt rows={rows} />
+
+  {
+    (older.length > 0 || newer) && (
+      <Section id="chain" title="Revision chain">
+        <ul class="rowlist">
+          {older.map((o) => <li><span class="rowlist__lead">Replaces</span><div><a href={url(o.path)}>{o.id}</a> · {o.data.statement}</div></li>)}
+          {newer && <li><span class="rowlist__lead">Replaced by</span><div><a href={url(newer.path)}>{newer.id}</a> · {newer.data.statement}</div></li>}
+        </ul>
+      </Section>
+    )
+  }
+  {
+    d.history?.length > 0 && (
+      <Section id="history" title="Revision history">
+        <ol class="rowlist rowlist--numbered">
+          {d.history.map((h: any) => <li><span class="rowlist__lead">{h.episode ? <EpChip ref={h.episode} /> : h.date}</span><div><Markdown text={h.summary} inline />{h.by && <span class="muted"> · {h.by}</span>}</div></li>)}
+        </ol>
+      </Section>
+    )
+  }
+  {
+    knowledge.length > 0 && (
+      <Section id="knowledge" title="Who knows this">
+        <ul class="rowlist">{knowledge.map((k) => <li><div><EntityLink collection="characters" id={k.data.character} /> <span class="muted">· {k.data.topic}</span></div></li>)}</ul>
+      </Section>
+    )
+  }
+  <References sources={d.sources ?? []} />
+</ArticleShell>

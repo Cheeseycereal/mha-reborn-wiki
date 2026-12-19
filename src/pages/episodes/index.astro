@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/article/Breadcrumbs.astro';
+import FilterBar from '../../components/ui/FilterBar.astro';
+import Badges from '../../components/ui/Badges.astro';
+import EpChip from '../../components/ui/EpChip.astro';
+import { getWorld, SECTIONS } from '../../lib/world';
+import { buildFilter } from '../../lib/filters';
+import { labelFor } from '../../lib/format';
+import { url } from '../../lib/url';
+import tax from '../../data/taxonomies.json';
+
+const world = await getWorld();
+const section = SECTIONS.find((s) => s.slug === 'episodes')!;
+const eps = world.episodeList;
+const arcTitle = (id?: string) => (id ? world.get('arcs', id)?.title : undefined);
+const filters = [
+  buildFilter('season', 'Season', eps.map((e) => (e.data.season !== undefined ? String(e.data.season) : undefined)), (v) => `Season ${v}`),
+  buildFilter('kind', 'Type', eps.map((e) => e.data.kind), (v) => labelFor(tax.episodeKinds, v)),
+  buildFilter('arc', 'Arc', eps.flatMap((e) => [e.data.arc, ...(e.data.arcs ?? [])]), (v) => arcTitle(v) ?? v),
+  buildFilter('status', 'Status', eps.map((e) => e.data.status), (v) => labelFor(tax.episodeStatuses, v)),
+];
+const latest = world.latestCompleted();
+---
+
+<BaseLayout title="Episodes and Media" description={section.description}>
+  <Breadcrumbs items={[{ label: 'Episodes and Media' }]} />
+  <header class="page-head">
+    <h1>Episodes and Media</h1>
+    <p>{section.description}</p>
+    {latest && <p class="muted">Latest completed: <a href={url(latest.path)}>{world.epLabel(latest)} · {latest.title}</a></p>}
+  </header>
+  <ul class="chips" style="margin-bottom:1.2rem">
+    {section.categories.map((cat) => <li><a class="chip" href={world.categoryHref(section, cat)}>{cat.label} <span class="muted mono" style="font-size:.7rem">{world.categoryCount(cat) || ''}</span></a></li>)}
+  </ul>
+
+  {
+    eps.length === 0 ? (
+      <p class="empty">No episodes recorded yet.</p>
+    ) : (
+      <div data-filter-table>
+        <FilterBar filters={filters} searchLabel="Search titles" />
+        <div class="table-wrap">
+          <table class="dtable">
+            <thead><tr><th data-sort="ord"><button class="sort-btn" type="button">Episode</button></th><th>Title</th><th>Arc</th><th>Status</th></tr></thead>
+            <tbody>
+              {eps.map((e) => (
+                <tr data-row data-q={e.title.toLowerCase()} data-f-season={e.data.season} data-f-kind={e.data.kind} data-f-arc={[e.data.arc, ...(e.data.arcs ?? [])].filter(Boolean).join(' ')} data-f-status={e.data.status}>
+                  <td data-sort-value={world.epOrdinal(e.data.kind === 'episode' ? `S${e.data.season}E${e.data.episode}` : e.id)}><EpChip ref={e.data.kind === 'episode' ? `S${e.data.season}E${e.data.episode}` : e.id} /></td>
+                  <td><a class="cell-name" href={url(e.path)}>{e.title}</a><Badges canon={world.canon(e) && world.canon(e) !== 'story-canon' ? world.canon(e) : undefined} placeholder={e.data.placeholder} stub={e.data.stub} /></td>
+                  <td>{e.data.arc ? <a href={url(`/arcs/${e.data.arc}/`)}>{arcTitle(e.data.arc) ?? e.data.arc}</a> : <span class="muted">—</span>}</td>
+                  <td>{e.data.status ? labelFor(tax.episodeStatuses, e.data.status) : <span class="muted">—</span>}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="empty" data-filter-empty hidden>No episodes match these filters.</p>
+      </div>
+    )
+  }
+</BaseLayout>

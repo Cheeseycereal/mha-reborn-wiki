@@ -1,0 +1,31 @@
+---
+/**
+ * Artwork slot. Shows the supplied image, or a neutral "artwork pending" placeholder.
+ * The placeholder is deliberately abstract: no silhouettes or invented designs.
+ */
+import { url } from '../../lib/url';
+
+interface Props {
+  image?: { src?: string; alt?: string; pending?: boolean; caption?: string } | null;
+  label?: string;
+  code?: string;
+  ratio?: string;
+  class?: string;
+  eager?: boolean;
+}
+const { image, label = 'Artwork pending', code, ratio, class: cls = '', eager = false } = Astro.props;
+const real = image?.src && !image.pending;
+---
+
+{
+  real ? (
+    <img class={cls} src={url(image!.src!)} alt={image!.alt ?? ''} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+  ) : (
+    <div class:list={['placeholder-art', cls]} style={ratio ? `--ratio:${ratio}` : undefined} role="img" aria-label={label}>
+      <div class="placeholder-art__label">
+        <b>{code ?? 'REBORN'}</b>
+        {label}
+      </div>
+    </div>
+  )
+}

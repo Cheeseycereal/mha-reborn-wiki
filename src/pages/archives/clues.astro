@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/article/Breadcrumbs.astro';
+import EpChip from '../../components/ui/EpChip.astro';
+import Markdown from '../../components/ui/Markdown.astro';
+import SpoilerGate from '../../components/ui/SpoilerGate.astro';
+import Badges from '../../components/ui/Badges.astro';
+import { getWorld } from '../../lib/world';
+import { url } from '../../lib/url';
+
+const world = await getWorld();
+const clues = world.entries.mysteries
+  .flatMap((m) => (m.data.clues ?? []).map((c: any, i: number) => ({ m, c, i, ord: world.epOrdinal(c.episode) })))
+  .sort((a, b) => (a.ord < 0 ? 1 : b.ord < 0 ? -1 : a.ord - b.ord) || a.i - b.i);
+---
+
+<BaseLayout title="Established clues">
+  <Breadcrumbs items={[{ label: 'Archives and Continuity', href: '/archives/' }, { label: 'Established clues' }]} />
+  <header class="page-head"><h1>Established clues</h1><p>Every clue recorded against a mystery, in episode order.</p></header>
+  {
+    clues.length === 0 ? <p class="empty">No clues recorded yet.</p> : (
+      <ul class="rowlist">
+        {clues.map(({ m, c }) => (
+          <li>
+            <span class="rowlist__lead">{c.episode ? <EpChip ref={c.episode} /> : <span class="muted">—</span>}</span>
+            <div>
+              <SpoilerGate data={{ spoilerFrom: c.spoilerFrom ?? m.data.spoilerFrom, visibility: c.visibility }}>
+                <Markdown text={c.text} inline /> <Badges canon={c.classification} placeholder={m.data.placeholder} />
+                <p class="muted">Mystery: <a href={`${url('/archives/mysteries/')}#${m.id}`}>{m.title}</a></p>
+              </SpoilerGate>
+            </div>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+</BaseLayout>

@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/article/Breadcrumbs.astro';
+import { getWorld } from '../../lib/world';
+import { buildSavePoint } from '../../lib/exports';
+import { mdToHtml } from '../../lib/format';
+
+const world = await getWorld();
+const md = buildSavePoint(world);
+---
+
+<BaseLayout title="Current save point">
+  <Breadcrumbs items={[{ label: 'Archives and Continuity', href: '/archives/' }, { label: 'Current save point' }]} />
+  <header class="page-head"><h1>Current save point</h1><p>Where the archive stands right now. Generated from the content files; the same text is published at <a href="../../exports/save-point.md">/exports/save-point.md</a> for AI assistants.</p></header>
+  <div class="prose" set:html={mdToHtml(md.replace(/^# .*\n/, ''))} />
+</BaseLayout>

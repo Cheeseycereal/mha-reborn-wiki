@@ -1,0 +1,20 @@
+{
+  "$comment": "Site-wide settings. Safe to edit; no code changes needed. SITE_URL / BASE_PATH env vars override url/base at build time.",
+  "title": "My Hero Academia: REBORN",
+  "shortTitle": "REBORN Wiki",
+  "tagline": "The unofficial encyclopedia of a next-generation My Hero Academia fan universe",
+  "creator": "MirrorNymph",
+  "url": "https://example.github.io",
+  "base": "/",
+  "language": "en",
+  "logo": null,
+  "intro": [
+    "My Hero Academia: REBORN is an ongoing, unofficial, anime-style fan series set in a next-generation My Hero Academia universe. It follows a new generation of hero and support students alongside the adult lives of the original generation, with its own original characters, institutions, mysteries and continuity.",
+    "This encyclopedia documents that universe: characters, episodes, story arcs, Quirks, schools, relationships, worldbuilding, production history and the canon status of every established fact. Every article is generated from structured content files, so the wiki grows as the series does."
+  ],
+  "spoilerNotice": "This wiki contains spoilers for every released episode of REBORN. Use the spoiler filter in the header to hide material beyond the point you have watched. Spoiler filtering is a convenience for readers, not a privacy feature.",
+  "disclaimer": "MY HERO ACADEMIA: REBORN is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by, or sponsored by Kohei Horikoshi, Shueisha, Bones, or any rights holder of the original My Hero Academia. All original My Hero Academia names and concepts belong to their respective owners; REBORN's original characters, story and continuity belong to its creator.",
+  "footerNote": "Content on this site is generated from the REBORN archive. See the Archives section for canon policy and the revision history.",
+  "repositoryUrl": null,
+  "searchPlaceholder": "Search characters, episodes, Quirks, places, canon facts…"
+}

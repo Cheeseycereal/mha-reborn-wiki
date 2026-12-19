@@ -1,0 +1,186 @@
+[
+  {
+    "id": "fact-haruki-former-quirklessness",
+    "statement": "Haruki was born Quirkless and acquired Saisei before enrolling at U.A.",
+    "classification": "story-canon",
+    "subjects": [
+      "char:haruki-sobu",
+      "quirk:saisei"
+    ],
+    "episode": "S3E17",
+    "sources": [
+      {
+        "source": "src-continuity-index",
+        "episode": "S3E17"
+      }
+    ]
+  },
+  {
+    "id": "fact-junichi-limited-disclosure",
+    "statement": "Junichi knows Haruki was born Quirkless; he has not learned the full mechanism of Saisei.",
+    "classification": "story-canon",
+    "subjects": [
+      "char:junichi-ishikawa",
+      "char:haruki-sobu"
+    ],
+    "episode": "S3E17",
+    "sources": [
+      {
+        "source": "src-continuity-index",
+        "episode": "S3E17"
+      }
+    ]
+  },
+  {
+    "id": "fact-ririka-patchkit",
+    "statement": "PATCHKIT is a preliminary concept for accessible, repairable civilian equipment, not a finished product.",
+    "classification": "story-canon",
+    "subjects": [
+      "char:hoshino-ririka"
+    ],
+    "episode": "S3E17",
+    "sources": [
+      {
+        "source": "src-continuity-index",
+        "episode": "S3E17"
+      }
+    ]
+  },
+  {
+    "id": "fact-reina-phase-three",
+    "statement": "Reina Shindō failed Support licensing Phase III; the other 19 Class 1-H students passed.",
+    "classification": "story-canon",
+    "subjects": [
+      "char:shindo-reina"
+    ],
+    "episode": "S3E11",
+    "sources": [
+      {
+        "source": "src-continuity-index",
+        "episode": "S3E11"
+      }
+    ]
+  },
+  {
+    "id": "fact-koharu-naoya-remedial",
+    "statement": "Koharu Hasumi and Naoya Fujisaki failed their overall Hero license examination and have alternative licensing routes.",
+    "classification": "story-canon",
+    "subjects": [
+      "char:koharu-hasumi",
+      "char:naoya-fujisaki"
+    ],
+    "episode": "S3E17",
+    "sources": [
+      {
+        "source": "src-continuity-index",
+        "episode": "S3E17"
+      }
+    ]
+  },
+  {
+    "id": "fact-practicum-60",
+    "statement": "The approved U.A. placement directory contains sixty students across Hero 1-A, Hero 1-B, and Support 1-H.",
+    "classification": "story-canon",
+    "subjects": [
+      "academy:hero-society-practicum"
+    ],
+    "episode": "S3E17",
+    "sources": [
+      {
+        "source": "src-practicum-directory"
+      }
+    ]
+  },
+  {
+    "id": "fact-umiko-suiya-no-finalized-marriage",
+    "statement": "Umiko and Suiya have a prospective family arrangement; no marriage or confirmed love has been established.",
+    "classification": "story-canon",
+    "subjects": [
+      "char:umiko-shimizu",
+      "char:suiya-harinomiya"
+    ],
+    "episode": "S3E17",
+    "sources": [
+      {
+        "source": "src-continuity-index",
+        "episode": "S3E17"
+      }
+    ]
+  },
+  {
+    "id": "fact-haruki-ships-unresolved",
+    "statement": "No Haruki romantic endgame has been established.",
+    "classification": "creator-confirmed",
+    "subjects": [
+      "char:haruki-sobu"
+    ],
+    "episode": "S3E17",
+    "sources": [
+      {
+        "source": "src-continuity-index",
+        "episode": "S3E17"
+      }
+    ]
+  },
+  {
+    "id": "fact-star-odelle-not-star-and-stripe",
+    "statement": "Star Odelle Arceneaux is the U.A. nurse, aunt to the Arceneaux twins, and not Star and Stripe.",
+    "classification": "creator-confirmed",
+    "subjects": [
+      "char:star-odelle-arceneaux"
+    ],
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "fact-no-calendar-year",
+    "statement": "There is no fixed in-world calendar year; older draft years are superseded.",
+    "classification": "creator-confirmed",
+    "subjects": [],
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "fact-library-separate",
+    "statement": "Library audience knowledge and in-story knowledge are separate; the original generation is the audience, not future students and children.",
+    "classification": "creator-confirmed",
+    "subjects": [],
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "fact-financial-links-ambiguous",
+    "statement": "The historical financial connection in S3E17 is unresolved; no donor identity or wrongdoing is confirmed through mere association.",
+    "classification": "story-canon",
+    "subjects": [
+      "char:hawks"
+    ],
+    "episode": "S3E17",
+    "sources": [
+      {
+        "source": "src-continuity-index",
+        "episode": "S3E17"
+      }
+    ]
+  },
+  {
+    "id": "fact-next-episode-pending",
+    "statement": "S3E18 has not started and its title is pending.",
+    "classification": "creator-confirmed",
+    "subjects": [],
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  }
+]

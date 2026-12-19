@@ -1,0 +1,24 @@
+---
+/**
+ * A link to any record. Give it { collection, id }, a polymorphic ref ("agency:some-id"), or an entry.
+ * Falls back to plain text (never an error) when the target does not exist yet.
+ */
+import { getWorld, type Entry } from '../../lib/world';
+import type { CollName } from '../../lib/collections';
+import { url } from '../../lib/url';
+
+interface Props {
+  collection?: CollName;
+  id?: string;
+  ref?: string;
+  entry?: Entry;
+  label?: string;
+  class?: string;
+}
+const { collection, id, ref, entry, label, class: cls } = Astro.props;
+const world = await getWorld();
+const target = entry ?? (ref ? world.resolvePoly(ref) : collection && id ? world.get(collection, id) : undefined);
+const text = label ?? target?.title ?? (ref ? ref.replace(/^[a-z]+:/, '') : id) ?? '';
+---
+
+{target ? <a href={url(target.path)} class={cls}>{text}</a> : <span class:list={['muted', cls]} title="No article yet">{text}</span>}

@@ -1,0 +1,696 @@
+{
+  "_readme": "Controlled vocabularies used by the content schemas, filters, badges and validation. To add a new value (a new class type, generation, relationship type…) add an entry here; no code change is needed. Never rename or delete an id that content files already use.",
+  "canon": [
+    {
+      "id": "story-canon",
+      "label": "Confirmed story canon",
+      "tone": "confirmed",
+      "description": "Established on screen in a completed REBORN episode."
+    },
+    {
+      "id": "creator-confirmed",
+      "label": "Creator-confirmed canon",
+      "tone": "creator",
+      "description": "Confirmed by the creator outside an episode (commentary, notes, direct statement)."
+    },
+    {
+      "id": "future-canon",
+      "label": "Future canon",
+      "tone": "future",
+      "description": "Decided to happen, but not yet shown in a completed episode."
+    },
+    {
+      "id": "planned",
+      "label": "Planned material",
+      "tone": "planned",
+      "description": "Intended for a future episode; may still change."
+    },
+    {
+      "id": "hypothetical",
+      "label": "Hypothetical material",
+      "tone": "hypothetical",
+      "description": "Discussed as a what-if or alternative. Not part of the story."
+    },
+    {
+      "id": "unconfirmed",
+      "label": "Unconfirmed information",
+      "tone": "unconfirmed",
+      "description": "Not yet verified against the story or the creator."
+    },
+    {
+      "id": "in-universe-rumor",
+      "label": "In-universe rumor",
+      "tone": "rumor",
+      "description": "Something characters believe or say, which may be false."
+    },
+    {
+      "id": "retconned",
+      "label": "Retconned information",
+      "tone": "retconned",
+      "description": "Previously established, since replaced. Kept as historical context."
+    }
+  ],
+  "visibility": [
+    {
+      "id": "public",
+      "label": "Public",
+      "description": "Published normally."
+    },
+    {
+      "id": "spoiler",
+      "label": "Spoiler-sensitive",
+      "description": "Published, but covered by the reader spoiler filter."
+    },
+    {
+      "id": "creator-only",
+      "label": "Creator-only",
+      "description": "NEVER published. Only allowed in the private content directory, never in src/content."
+    }
+  ],
+  "generations": [
+    {
+      "id": "original",
+      "label": "Original generation"
+    },
+    {
+      "id": "reborn",
+      "label": "REBORN generation"
+    },
+    {
+      "id": "future",
+      "label": "Future generation"
+    }
+  ],
+  "roles": [
+    {
+      "id": "hero-student",
+      "label": "Hero student"
+    },
+    {
+      "id": "support-student",
+      "label": "Support student"
+    },
+    {
+      "id": "general-studies-student",
+      "label": "General Studies student"
+    },
+    {
+      "id": "business-student",
+      "label": "Business and Management student"
+    },
+    {
+      "id": "pro-hero",
+      "label": "Pro Hero"
+    },
+    {
+      "id": "faculty",
+      "label": "Faculty"
+    },
+    {
+      "id": "civilian",
+      "label": "Civilian"
+    },
+    {
+      "id": "antagonist",
+      "label": "Antagonist"
+    },
+    {
+      "id": "other",
+      "label": "Other"
+    }
+  ],
+  "eraTypes": [
+    {
+      "id": "childhood",
+      "label": "Childhood"
+    },
+    {
+      "id": "student",
+      "label": "Student era"
+    },
+    {
+      "id": "original-series",
+      "label": "Original series era"
+    },
+    {
+      "id": "early-career",
+      "label": "Early professional career"
+    },
+    {
+      "id": "reborn",
+      "label": "REBORN era"
+    },
+    {
+      "id": "future",
+      "label": "Future era"
+    },
+    {
+      "id": "other",
+      "label": "Other era"
+    }
+  ],
+  "characterStatuses": [
+    {
+      "id": "active",
+      "label": "Active"
+    },
+    {
+      "id": "retired",
+      "label": "Retired"
+    },
+    {
+      "id": "deceased",
+      "label": "Deceased"
+    },
+    {
+      "id": "missing",
+      "label": "Missing"
+    },
+    {
+      "id": "unknown",
+      "label": "Unknown"
+    }
+  ],
+  "relationshipTypes": [
+    {
+      "id": "romantic",
+      "label": "Romantic"
+    },
+    {
+      "id": "friendship",
+      "label": "Friendship"
+    },
+    {
+      "id": "family",
+      "label": "Family"
+    },
+    {
+      "id": "rivalry",
+      "label": "Rivalry"
+    },
+    {
+      "id": "mentorship",
+      "label": "Mentorship"
+    },
+    {
+      "id": "professional",
+      "label": "Professional"
+    },
+    {
+      "id": "former",
+      "label": "Former relationship"
+    },
+    {
+      "id": "complicated",
+      "label": "Complicated or undefined"
+    }
+  ],
+  "relationshipStatuses": [
+    {
+      "id": "current",
+      "label": "Current"
+    },
+    {
+      "id": "developing",
+      "label": "Developing"
+    },
+    {
+      "id": "former",
+      "label": "Former"
+    },
+    {
+      "id": "strained",
+      "label": "Strained"
+    },
+    {
+      "id": "complicated",
+      "label": "Complicated"
+    },
+    {
+      "id": "undefined",
+      "label": "Undefined"
+    },
+    {
+      "id": "unknown",
+      "label": "Unknown"
+    }
+  ],
+  "familyRoles": [
+    {
+      "id": "parent",
+      "label": "Parent"
+    },
+    {
+      "id": "child",
+      "label": "Child"
+    },
+    {
+      "id": "spouse",
+      "label": "Spouse or partner"
+    },
+    {
+      "id": "sibling",
+      "label": "Sibling"
+    },
+    {
+      "id": "guardian",
+      "label": "Guardian"
+    },
+    {
+      "id": "ward",
+      "label": "Ward"
+    },
+    {
+      "id": "grandparent",
+      "label": "Grandparent"
+    },
+    {
+      "id": "grandchild",
+      "label": "Grandchild"
+    },
+    {
+      "id": "relative",
+      "label": "Other relative"
+    }
+  ],
+  "episodeKinds": [
+    {
+      "id": "episode",
+      "label": "Episode"
+    },
+    {
+      "id": "movie",
+      "label": "Movie"
+    },
+    {
+      "id": "special",
+      "label": "Special"
+    },
+    {
+      "id": "intermission",
+      "label": "Intermission"
+    }
+  ],
+  "episodeStatuses": [
+    {
+      "id": "complete",
+      "label": "Complete"
+    },
+    {
+      "id": "in-production",
+      "label": "In production"
+    },
+    {
+      "id": "planned",
+      "label": "Planned"
+    },
+    {
+      "id": "unreleased",
+      "label": "Unreleased"
+    }
+  ],
+  "arcKinds": [
+    {
+      "id": "major",
+      "label": "Major story arc"
+    },
+    {
+      "id": "mini",
+      "label": "Mini-arc"
+    }
+  ],
+  "arcStatuses": [
+    {
+      "id": "ongoing",
+      "label": "Ongoing"
+    },
+    {
+      "id": "completed",
+      "label": "Completed"
+    },
+    {
+      "id": "planned",
+      "label": "Planned"
+    },
+    {
+      "id": "paused",
+      "label": "Paused"
+    }
+  ],
+  "quirkKinds": [
+    {
+      "id": "quirk",
+      "label": "Quirk"
+    },
+    {
+      "id": "mechanic",
+      "label": "Quirk mechanic"
+    },
+    {
+      "id": "limitation",
+      "label": "Limitation or drawback"
+    },
+    {
+      "id": "development",
+      "label": "Quirk development"
+    },
+    {
+      "id": "awakening",
+      "label": "Quirk awakening"
+    },
+    {
+      "id": "inheritance",
+      "label": "Quirk inheritance"
+    },
+    {
+      "id": "quirklessness",
+      "label": "Quirklessness"
+    },
+    {
+      "id": "support-equipment",
+      "label": "Support equipment"
+    },
+    {
+      "id": "hero-costume",
+      "label": "Hero costume"
+    }
+  ],
+  "quirkClassifications": [
+    {
+      "id": "unclassified",
+      "label": "Unclassified",
+      "description": "Classification is missing or unresolved."
+    },
+    {
+      "id": "emitter",
+      "label": "Emitter",
+      "description": "Emitter classification recorded in the roster."
+    },
+    {
+      "id": "transformation",
+      "label": "Transformation",
+      "description": "Transformation classification recorded in the roster."
+    },
+    {
+      "id": "heteromorph",
+      "label": "Mutant / Heteromorph",
+      "description": "Mutant or heteromorph classification in the roster."
+    },
+    {
+      "id": "hybrid",
+      "label": "Hybrid",
+      "description": "Multiple classifications indicated by the roster."
+    },
+    {
+      "id": "none",
+      "label": "Quirkless",
+      "description": "No Quirk."
+    }
+  ],
+  "academyKinds": [
+    {
+      "id": "academy",
+      "label": "Academy"
+    },
+    {
+      "id": "other-institution",
+      "label": "Other educational institution"
+    },
+    {
+      "id": "department",
+      "label": "Course or department"
+    },
+    {
+      "id": "school-event",
+      "label": "School event"
+    },
+    {
+      "id": "examination",
+      "label": "Examination"
+    },
+    {
+      "id": "internship",
+      "label": "Internship"
+    },
+    {
+      "id": "work-study",
+      "label": "Work study"
+    },
+    {
+      "id": "practicum",
+      "label": "Hero Society Practicum"
+    }
+  ],
+  "organizationKinds": [
+    {
+      "id": "organization",
+      "label": "Organization"
+    },
+    {
+      "id": "corporation",
+      "label": "Corporation"
+    },
+    {
+      "id": "government",
+      "label": "Government institution"
+    },
+    {
+      "id": "political-institution",
+      "label": "Political institution"
+    },
+    {
+      "id": "villain-group",
+      "label": "Antagonist group"
+    }
+  ],
+  "agencyKinds": [
+    {
+      "id": "agency",
+      "label": "Hero agency"
+    }
+  ],
+  "locationKinds": [
+    {
+      "id": "location",
+      "label": "Location"
+    },
+    {
+      "id": "city",
+      "label": "City"
+    },
+    {
+      "id": "region",
+      "label": "Region"
+    },
+    {
+      "id": "residence",
+      "label": "Residence"
+    },
+    {
+      "id": "building",
+      "label": "Building or facility"
+    }
+  ],
+  "worldbuildingCategories": [
+    {
+      "id": "hero-rankings",
+      "label": "Hero rankings"
+    },
+    {
+      "id": "hero-licensing",
+      "label": "Hero licensing"
+    },
+    {
+      "id": "laws-and-regulations",
+      "label": "Laws and regulations"
+    },
+    {
+      "id": "support-industry",
+      "label": "Support industry"
+    },
+    {
+      "id": "hero-education",
+      "label": "Hero education"
+    },
+    {
+      "id": "professional-placements",
+      "label": "Professional placements"
+    },
+    {
+      "id": "cultural-practices",
+      "label": "Cultural practices"
+    },
+    {
+      "id": "societal-issues",
+      "label": "Societal issues"
+    },
+    {
+      "id": "technology",
+      "label": "Technology"
+    },
+    {
+      "id": "economics",
+      "label": "Economics"
+    },
+    {
+      "id": "historical-events",
+      "label": "Historical events"
+    },
+    {
+      "id": "general",
+      "label": "General"
+    }
+  ],
+  "productionKinds": [
+    {
+      "id": "character-design",
+      "label": "Character design"
+    },
+    {
+      "id": "concept-artwork",
+      "label": "Concept artwork"
+    },
+    {
+      "id": "costume-design",
+      "label": "Costume design"
+    },
+    {
+      "id": "soundtrack",
+      "label": "Soundtrack"
+    },
+    {
+      "id": "theme-song",
+      "label": "Opening or ending theme"
+    },
+    {
+      "id": "animation-concept",
+      "label": "Animation concept"
+    },
+    {
+      "id": "creator-commentary",
+      "label": "Creator commentary"
+    },
+    {
+      "id": "development-history",
+      "label": "Development history"
+    },
+    {
+      "id": "retconned-concept",
+      "label": "Retconned concept"
+    }
+  ],
+  "libraryTypes": [
+    {
+      "id": "setting",
+      "label": "Library setting"
+    },
+    {
+      "id": "audience-member",
+      "label": "Audience roster"
+    },
+    {
+      "id": "screening-rules",
+      "label": "Screening rules"
+    },
+    {
+      "id": "audience-knowledge",
+      "label": "Audience knowledge"
+    },
+    {
+      "id": "creator-commentary",
+      "label": "Creator commentary"
+    },
+    {
+      "id": "reaction",
+      "label": "Reactions"
+    },
+    {
+      "id": "intermission",
+      "label": "Special intermissions"
+    }
+  ],
+  "sourceKinds": [
+    {
+      "id": "transcript",
+      "label": "Episode transcript"
+    },
+    {
+      "id": "spreadsheet",
+      "label": "Character spreadsheet"
+    },
+    {
+      "id": "lorebook",
+      "label": "Lorebook"
+    },
+    {
+      "id": "continuity-index",
+      "label": "Continuity index"
+    },
+    {
+      "id": "relationship-record",
+      "label": "Relationship record"
+    },
+    {
+      "id": "production-note",
+      "label": "Production note"
+    },
+    {
+      "id": "creator-statement",
+      "label": "Creator statement"
+    },
+    {
+      "id": "other",
+      "label": "Other"
+    }
+  ],
+  "correctionTypes": [
+    {
+      "id": "retcon",
+      "label": "Retcon"
+    },
+    {
+      "id": "correction",
+      "label": "Correction"
+    },
+    {
+      "id": "clarification",
+      "label": "Clarification"
+    },
+    {
+      "id": "supersession",
+      "label": "Supersession"
+    }
+  ],
+  "mysteryStatuses": [
+    {
+      "id": "open",
+      "label": "Open"
+    },
+    {
+      "id": "partially-resolved",
+      "label": "Partially resolved"
+    },
+    {
+      "id": "resolved",
+      "label": "Resolved"
+    }
+  ],
+  "yesNo": [
+    {
+      "id": "yes",
+      "label": "Yes"
+    },
+    {
+      "id": "partial",
+      "label": "Partially"
+    },
+    {
+      "id": "no",
+      "label": "No"
+    },
+    {
+      "id": "unknown",
+      "label": "Unknown"
+    }
+  ]
+}

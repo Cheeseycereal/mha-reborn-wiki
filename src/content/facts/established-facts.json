@@ -1,0 +1,39 @@
+[
+  {
+    "id": "fact-haruki-sobu-central-protagonist",
+    "statement": "Haruki Sobu is the central protagonist and narrator of REBORN.",
+    "classification": "creator-confirmed",
+    "subjects": ["char:haruki-sobu"]
+  },
+  {
+    "id": "fact-haruki-sobu-hero-course",
+    "statement": "Haruki Sobu is a student in U.A.'s Hero Course.",
+    "classification": "creator-confirmed",
+    "subjects": ["char:haruki-sobu", "academy:hero-course"]
+  },
+  {
+    "id": "fact-hoshino-ririka-support-course",
+    "statement": "Hoshino Ririka is the second central protagonist and a student in U.A.'s Support Course.",
+    "classification": "creator-confirmed",
+    "subjects": ["char:hoshino-ririka", "academy:support-course"]
+  },
+  {
+    "id": "fact-aaliyah-moreau-patchwork",
+    "statement": "Aaliyah Moreau is the Pro Hero Patchwork and a teacher in U.A.'s Support Course.",
+    "classification": "creator-confirmed",
+    "subjects": ["char:aaliyah-moreau", "academy:support-course"]
+  },
+  {
+    "id": "fact-current-arc-give-me-strength",
+    "statement": "The current arc is GIVE ME STRENGTH.",
+    "classification": "creator-confirmed",
+    "subjects": ["arc:give-me-strength"]
+  },
+  {
+    "id": "fact-s3e17-latest-completed",
+    "statement": "Season III, Episode 17, \"More Than a Quirk\", is the latest completed episode.",
+    "classification": "creator-confirmed",
+    "episode": "S3E17",
+    "subjects": ["ep:s03e17-more-than-a-quirk"]
+  }
+]

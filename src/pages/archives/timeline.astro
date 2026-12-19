@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/article/Breadcrumbs.astro';
+import Badges from '../../components/ui/Badges.astro';
+import EpChip from '../../components/ui/EpChip.astro';
+import EntityLink from '../../components/ui/EntityLink.astro';
+import Markdown from '../../components/ui/Markdown.astro';
+import SpoilerGate from '../../components/ui/SpoilerGate.astro';
+import { getWorld } from '../../lib/world';
+import { labelFor } from '../../lib/format';
+import tax from '../../data/taxonomies.json';
+
+const world = await getWorld();
+const events = [...world.entries.timeline].sort((a, b) => a.data.order - b.data.order);
+---
+
+<BaseLayout title="Chronological timeline">
+  <Breadcrumbs items={[{ label: 'Archives and Continuity', href: '/archives/' }, { label: 'Chronological timeline' }]} />
+  <header class="page-head"><h1>Chronological timeline</h1><p>In-story events in order. Positions are relative; no calendar years are shown unless the story establishes one.</p></header>
+  {
+    events.length === 0 ? <p class="empty">No timeline events recorded yet.</p> : (
+      <ol class="timeline">
+        {events.map((t) => (
+          <li id={t.id}>
+            <span class="timeline__when">{t.data.when?.date ?? t.data.when?.label ?? (t.data.when?.era ? labelFor(tax.eraTypes, t.data.when.era) : '')}{t.data.when?.episode && <> <EpChip ref={t.data.when.episode} /></>}</span>
+            <div>
+              <SpoilerGate data={t.data}>
+                <span class="rowlist__title">{t.title}</span> <Badges canon={t.data.classification !== 'story-canon' ? t.data.classification : undefined} placeholder={t.data.placeholder} />
+                {t.data.description && <Markdown text={t.data.description} />}
+                {t.data.characters?.length > 0 && <p class="muted">{t.data.characters.map((id: string, i: number) => <>{i > 0 && ', '}<EntityLink collection="characters" id={id} /></>)}</p>}
+              </SpoilerGate>
+            </div>
+          </li>
+        ))}
+      </ol>
+    )
+  }
+</BaseLayout>

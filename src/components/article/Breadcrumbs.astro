@@ -1,0 +1,25 @@
+---
+import { url } from '../../lib/url';
+
+export interface Crumb {
+  label: string;
+  href?: string;
+}
+interface Props {
+  items: Crumb[];
+}
+const { items } = Astro.props;
+const all: Crumb[] = [{ label: 'Home', href: '/' }, ...items];
+---
+
+<nav class="crumbs" aria-label="Breadcrumb" data-pagefind-ignore>
+  <ol>
+    {
+      all.map((c, i) => (
+        <li>
+          {i < all.length - 1 && c.href ? <a href={url(c.href)}>{c.label}</a> : <span aria-current={i === all.length - 1 ? 'page' : undefined}>{c.label}</span>}
+        </li>
+      ))
+    }
+  </ol>
+</nav>

@@ -1,0 +1,19 @@
+---
+import site from '../../data/site.json';
+import { url } from '../../lib/url';
+---
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <strong>{site.title} · Unofficial fan project</strong>
+    <p>{site.disclaimer}</p>
+    <p class="muted">{site.footerNote}</p>
+    <nav class="footer-links" aria-label="Footer">
+      <a href={url('/about/')}>About &amp; canon policy</a>
+      <a href={url('/exports/')}>Machine-readable exports</a>
+      <a href={url('/llms.txt')}>llms.txt</a>
+      <a href={url('/sitemap.xml')}>Sitemap</a>
+      {site.repositoryUrl && <a href={site.repositoryUrl}>Source repository</a>}
+    </nav>
+  </div>
+</footer>

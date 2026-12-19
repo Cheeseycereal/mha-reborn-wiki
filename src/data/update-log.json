@@ -1,0 +1,50 @@
+[
+  {
+    "date": "2026-12-18",
+    "type": "system",
+    "title": "Encyclopedia infrastructure created",
+    "summary": "Website, schemas, validation and export pipeline built. Demonstration entries added from the five established minimal project facts; all other demo content is flagged as placeholder data.",
+    "affected": [
+      "characters:haruki-sobu",
+      "characters:hoshino-ririka",
+      "characters:aaliyah-moreau",
+      "arcs:give-me-strength",
+      "episodes:s03e17-more-than-a-quirk"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "type": "content",
+    "title": "S3E17 archive and roster import",
+    "summary": "Replaced demonstration records with the live roster, episode catalogue, latest scene map, relationship graph, source registry, knowledge boundaries, and verified checkpoint. Working entries remain labeled.",
+    "affected": [
+      "characters:haruki-sobu",
+      "characters:hoshino-ririka",
+      "arcs:give-me-strength",
+      "episodes:s03e17-more-than-a-quirk"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "type": "content",
+    "title": "S3E17 archive and roster import",
+    "summary": "Replaced demonstration records with the live roster, episode catalogue, latest scene map, relationship graph, source registry, knowledge boundaries, and verified checkpoint. Working entries remain labeled.",
+    "affected": [
+      "characters:haruki-sobu",
+      "characters:hoshino-ririka",
+      "arcs:give-me-strength",
+      "episodes:s03e17-more-than-a-quirk"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "type": "content",
+    "title": "Supplemental roster development import",
+    "summary": "Added extended character/design profiles, Class 1-B Quirk mechanics, approved Patchwork staff, Support businesses, Pussycats team, PATCHKIT specifications, and source navigation.",
+    "affected": [
+      "characters:hoshino-ririka",
+      "characters:kagero-shishino",
+      "characters:rei-kocho"
+    ]
+  }
+]

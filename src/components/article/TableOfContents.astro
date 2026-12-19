@@ -1,0 +1,27 @@
+---
+export interface TocItem {
+  depth: number;
+  slug: string;
+  text: string;
+}
+interface Props {
+  items: TocItem[];
+  minItems?: number;
+}
+const { items, minItems = 3 } = Astro.props;
+---
+
+{
+  items.length >= minItems && (
+    <details class="toc" open data-pagefind-ignore>
+      <summary>Contents</summary>
+      <ol>
+        {items.map((h) => (
+          <li class:list={{ toc__sub: h.depth > 2 }}>
+            <a href={`#${h.slug}`}>{h.text}</a>
+          </li>
+        ))}
+      </ol>
+    </details>
+  )
+}

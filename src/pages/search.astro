@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/article/Breadcrumbs.astro';
+import site from '../data/site.json';
+---
+
+<BaseLayout title="Search" noindex>
+  <Breadcrumbs items={[{ label: 'Search' }]} />
+  <div class="search-page" data-search-page>
+    <aside class="facets" data-facets aria-label="Filters"><h2>Filters</h2></aside>
+    <div>
+      <form class="search-page__bar" role="search">
+        <input type="search" name="q" placeholder={site.searchPlaceholder} aria-label="Search" autocomplete="off" autofocus />
+      </form>
+      <p class="muted" data-status role="status">Loading search index…</p>
+      <ul class="results" data-results></ul>
+      <button class="btn" type="button" data-more hidden>Show more results</button>
+      <noscript><p class="notice">Search needs JavaScript. Every article is also reachable from the sidebar, and the machine-readable <a href="../exports/">exports</a> contain the full data.</p></noscript>
+    </div>
+
+  </div>
+</BaseLayout>

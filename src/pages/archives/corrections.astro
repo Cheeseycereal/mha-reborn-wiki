@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/article/Breadcrumbs.astro';
+import Badges from '../../components/ui/Badges.astro';
+import EpChip from '../../components/ui/EpChip.astro';
+import Markdown from '../../components/ui/Markdown.astro';
+import SpoilerGate from '../../components/ui/SpoilerGate.astro';
+import { getWorld } from '../../lib/world';
+import { labelFor } from '../../lib/format';
+import { url } from '../../lib/url';
+import tax from '../../data/taxonomies.json';
+
+const world = await getWorld();
+const list = [...world.entries.corrections].sort((a, b) => String(b.data.date ?? '').localeCompare(String(a.data.date ?? '')));
+---
+
+<BaseLayout title="Retcons and corrections">
+  <Breadcrumbs items={[{ label: 'Archives and Continuity', href: '/archives/' }, { label: 'Retcons and corrections' }]} />
+  <header class="page-head"><h1>Retcons and corrections</h1><p>Corrected information is kept as history. The old statement stays visible next to the new one.</p></header>
+  {
+    list.length === 0 ? <p class="empty">No corrections recorded yet.</p> : list.map((c) => (
+      <section class="record" id={c.id}>
+        <h2>{c.title} <Badges placeholder={c.data.placeholder} /></h2>
+        <p class="muted">{labelFor(tax.correctionTypes, c.data.type)}{c.data.date ? ` · ${c.data.date}` : ''}{c.data.episode && <> · <EpChip ref={c.data.episode} /></>}</p>
+        <SpoilerGate data={c.data}>
+          <div class="diff">
+            <div class="diff__old"><h3>Previously recorded</h3><Markdown text={c.data.oldInfo} /></div>
+            <div class="diff__new"><h3>Now</h3><Markdown text={c.data.newInfo} /></div>
+          </div>
+          {c.data.reason && <p><strong>Reason:</strong> {c.data.reason}</p>}
+          {(c.data.supersedesFacts?.length > 0 || c.data.newFacts?.length > 0) && (
+            <p class="muted">
+              {c.data.supersedesFacts?.map((f: string) => <><a href={url(`/archives/canon/${f}/`)}>{f}</a> (old) </>)}
+              {c.data.newFacts?.map((f: string) => <><a href={url(`/archives/canon/${f}/`)}>{f}</a> (new) </>)}
+            </p>
+          )}
+        </SpoilerGate>
+      </section>
+    ))
+  }
+</BaseLayout>

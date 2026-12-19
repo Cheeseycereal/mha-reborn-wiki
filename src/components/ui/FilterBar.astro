@@ -1,0 +1,29 @@
+---
+import type { FilterDef } from '../../lib/filters';
+
+interface Props {
+  filters: FilterDef[];
+  searchLabel?: string;
+}
+const { filters, searchLabel = 'Filter by name' } = Astro.props;
+---
+
+<div class="filters js-only">
+  <label>
+    {searchLabel}
+    <input type="search" data-filter-q placeholder="Type to filter…" />
+  </label>
+  {
+    filters.filter((f) => f.options.length > 0).map((f) => (
+      <label>
+        {f.label}
+        <select data-filter-key={f.key}>
+          <option value="">Any</option>
+          {f.options.map((o) => <option value={o.value}>{o.label}</option>)}
+        </select>
+      </label>
+    ))
+  }
+  <button type="button" class="btn btn--ghost" data-filter-reset>Reset</button>
+  <span class="filters__count" data-filter-count></span>
+</div>

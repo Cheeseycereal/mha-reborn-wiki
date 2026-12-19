@@ -1,0 +1,7 @@
+{
+  "id": "{{id}}",
+  "title": "{{title}}",
+  "order": 0,
+  "when": { "label": "" },
+  "characters": []
+}

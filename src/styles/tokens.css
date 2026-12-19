@@ -1,0 +1,83 @@
+/* ───────────────────────────────────────────────────────────
+   Design tokens. Everything visual is driven from here.
+   The accent colour is overridden at runtime by the theme picker
+   (see src/scripts/theme.ts and src/data/theme.json).
+   ─────────────────────────────────────────────────────────── */
+:root {
+  --font-display: 'Barlow Condensed', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  --accent-l: #d6361b;
+  --accent-d: #ff6a4d;
+  --accent: var(--accent-l);
+  --accent-ink: #ffffff;
+
+  --header-h: 60px;
+  --sidebar-w: 276px;
+  --content-max: 1240px;
+  --infobox-w: 330px;
+  --radius: 2px;
+  --notch: 10px;
+
+  --ease: cubic-bezier(0.22, 0.8, 0.28, 1);
+  --dur: 180ms;
+
+  /* canon tones (semantic, not accent) */
+  --tone-confirmed: #1d7a4a;
+  --tone-creator: #2f5fd0;
+  --tone-future: #7b45c9;
+  --tone-planned: #b0710a;
+  --tone-hypothetical: #566176;
+  --tone-unconfirmed: #6d7480;
+  --tone-rumor: #c4560c;
+  --tone-retconned: #b3261e;
+
+  color-scheme: light;
+}
+
+:root,
+[data-theme='light'] {
+  --bg: #f2f0ea;
+  --bg-raised: #fbfaf6;
+  --bg-sunken: #e8e5dc;
+  --bg-header: #15181d;
+  --ink: #14171c;
+  --ink-soft: #3f4650;
+  --ink-faint: #737a86;
+  --rule: #d3cfc3;
+  --rule-strong: #14171c;
+  --shadow: 0 1px 0 rgba(20, 23, 28, 0.06), 0 6px 18px -10px rgba(20, 23, 28, 0.25);
+  --halftone: radial-gradient(circle at 1px 1px, rgba(20, 23, 28, 0.16) 1px, transparent 1.4px);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --accent: var(--accent-d);
+  --accent-ink: #0d0f13;
+  --bg: #0d1015;
+  --bg-raised: #141922;
+  --bg-sunken: #0a0c10;
+  --bg-header: #05070a;
+  --ink: #e8eaee;
+  --ink-soft: #b4bac6;
+  --ink-faint: #7f8794;
+  --rule: #262d39;
+  --rule-strong: #e8eaee;
+  --shadow: 0 1px 0 rgba(0, 0, 0, 0.4), 0 8px 22px -10px rgba(0, 0, 0, 0.7);
+  --halftone: radial-gradient(circle at 1px 1px, rgba(232, 234, 238, 0.12) 1px, transparent 1.4px);
+  --tone-confirmed: #4cc98a;
+  --tone-creator: #7ea2ff;
+  --tone-future: #b794f0;
+  --tone-planned: #f0b14a;
+  --tone-hypothetical: #9aa6bd;
+  --tone-unconfirmed: #98a0ad;
+  --tone-rumor: #ff9b57;
+  --tone-retconned: #ff7a72;
+}
+
+:root {
+  --accent-soft: color-mix(in srgb, var(--accent) 11%, var(--bg-raised));
+  --accent-line: color-mix(in srgb, var(--accent) 55%, var(--rule));
+  --link: color-mix(in srgb, var(--accent) 78%, var(--ink));
+}

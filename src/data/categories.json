@@ -1,0 +1,1005 @@
+{
+  "$comment": "Drives the sidebar, section hubs, category pages and the homepage category grid. 'match' selects articles by collection and field values; 'entry' links straight to one article; 'href' links to a custom page. Edit freely; no code changes needed.",
+  "sections": [
+    {
+      "slug": "characters",
+      "label": "Characters",
+      "code": "CH",
+      "home": "/characters/",
+      "description": "Everyone in the REBORN universe, across every generation and era.",
+      "categories": [
+        {
+          "slug": "original-generation",
+          "label": "Original generation",
+          "description": "Returning characters from the original generation.",
+          "match": {
+            "collection": "characters",
+            "where": {
+              "generation": "original"
+            }
+          }
+        },
+        {
+          "slug": "reborn-generation",
+          "label": "REBORN generation",
+          "description": "The new generation.",
+          "match": {
+            "collection": "characters",
+            "where": {
+              "generation": "reborn"
+            }
+          }
+        },
+        {
+          "slug": "future-generation",
+          "label": "Future generation",
+          "description": "Characters from the future generation.",
+          "match": {
+            "collection": "characters",
+            "where": {
+              "generation": "future"
+            }
+          }
+        },
+        {
+          "slug": "hero-students",
+          "label": "Hero students",
+          "description": "Students in a Hero Course.",
+          "match": {
+            "collection": "characters",
+            "where": {
+              "roles": "hero-student"
+            }
+          }
+        },
+        {
+          "slug": "support-students",
+          "label": "Support students",
+          "description": "Students in a Support Course.",
+          "match": {
+            "collection": "characters",
+            "where": {
+              "roles": "support-student"
+            }
+          }
+        },
+        {
+          "slug": "general-studies-students",
+          "label": "General Studies students",
+          "description": "Students in General Studies.",
+          "match": {
+            "collection": "characters",
+            "where": {
+              "roles": "general-studies-student"
+            }
+          }
+        },
+        {
+          "slug": "pro-heroes",
+          "label": "Pro Heroes",
+          "description": "Licensed professional heroes.",
+          "match": {
+            "collection": "characters",
+            "where": {
+              "roles": "pro-hero"
+            }
+          }
+        },
+        {
+          "slug": "faculty",
+          "label": "Faculty",
+          "description": "Teachers and staff.",
+          "match": {
+            "collection": "characters",
+            "where": {
+              "roles": "faculty"
+            }
+          }
+        },
+        {
+          "slug": "civilians",
+          "label": "Civilians",
+          "description": "Characters outside the hero profession.",
+          "match": {
+            "collection": "characters",
+            "where": {
+              "roles": "civilian"
+            }
+          }
+        },
+        {
+          "slug": "antagonists",
+          "label": "Antagonists",
+          "description": "Villains and opposing forces.",
+          "match": {
+            "collection": "characters",
+            "where": {
+              "roles": "antagonist"
+            }
+          }
+        },
+        {
+          "slug": "other-characters",
+          "label": "Other characters",
+          "description": "Everyone else.",
+          "match": {
+            "collection": "characters",
+            "where": {
+              "roles": "other"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "academies",
+      "label": "Academies and Education",
+      "code": "ED",
+      "home": "/academies/",
+      "description": "Schools, courses, classes, exams and work placements.",
+      "categories": [
+        {
+          "slug": "ua-high-school",
+          "label": "U.A. High School",
+          "entry": {
+            "collection": "academies",
+            "id": "ua-high-school"
+          }
+        },
+        {
+          "slug": "shiketsu-high-school",
+          "label": "Shiketsu High School",
+          "entry": {
+            "collection": "academies",
+            "id": "shiketsu-high-school"
+          }
+        },
+        {
+          "slug": "seiai-academy",
+          "label": "Seiai Academy",
+          "entry": {
+            "collection": "academies",
+            "id": "seiai-academy"
+          }
+        },
+        {
+          "slug": "ketsubutsu-academy",
+          "label": "Ketsubutsu Academy",
+          "entry": {
+            "collection": "academies",
+            "id": "ketsubutsu-academy"
+          }
+        },
+        {
+          "slug": "other-educational-institutions",
+          "label": "Other educational institutions",
+          "match": {
+            "collection": "academies",
+            "where": {
+              "kind": "other-institution"
+            }
+          }
+        },
+        {
+          "slug": "hero-course",
+          "label": "Hero Course",
+          "entry": {
+            "collection": "academies",
+            "id": "hero-course"
+          }
+        },
+        {
+          "slug": "support-course",
+          "label": "Support Course",
+          "entry": {
+            "collection": "academies",
+            "id": "support-course"
+          }
+        },
+        {
+          "slug": "general-studies",
+          "label": "General Studies",
+          "entry": {
+            "collection": "academies",
+            "id": "general-studies"
+          }
+        },
+        {
+          "slug": "business-and-management",
+          "label": "Business and Management",
+          "entry": {
+            "collection": "academies",
+            "id": "business-and-management"
+          }
+        },
+        {
+          "slug": "class-rosters",
+          "label": "Class rosters",
+          "description": "Dynamic rosters generated from the character database.",
+          "href": "/classes/"
+        },
+        {
+          "slug": "faculty-staff",
+          "label": "Faculty",
+          "description": "Teachers and staff members.",
+          "match": {
+            "collection": "characters",
+            "where": {
+              "roles": "faculty"
+            }
+          }
+        },
+        {
+          "slug": "school-events",
+          "label": "School events",
+          "match": {
+            "collection": "academies",
+            "where": {
+              "kind": "school-event"
+            }
+          }
+        },
+        {
+          "slug": "examinations",
+          "label": "Examinations",
+          "match": {
+            "collection": "academies",
+            "where": {
+              "kind": "examination"
+            }
+          }
+        },
+        {
+          "slug": "internships",
+          "label": "Internships",
+          "match": {
+            "collection": "academies",
+            "where": {
+              "kind": "internship"
+            }
+          }
+        },
+        {
+          "slug": "work-studies",
+          "label": "Work studies",
+          "match": {
+            "collection": "academies",
+            "where": {
+              "kind": "work-study"
+            }
+          }
+        },
+        {
+          "slug": "hero-society-practicum",
+          "label": "Hero Society Practicum",
+          "match": {
+            "collection": "academies",
+            "where": {
+              "kind": "practicum"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "quirks",
+      "label": "Quirks and Abilities",
+      "code": "QK",
+      "home": "/quirks/",
+      "description": "The Quirk registry and the rules of how Quirks work.",
+      "categories": [
+        {
+          "slug": "quirk-registry",
+          "label": "Quirk registry",
+          "description": "Every registered Quirk.",
+          "match": {
+            "collection": "quirks",
+            "where": {
+              "kind": "quirk"
+            }
+          }
+        },
+        {
+          "slug": "quirk-classifications",
+          "label": "Quirk classifications",
+          "description": "Quirks grouped by classification.",
+          "href": "/quirks/classifications/"
+        },
+        {
+          "slug": "quirk-mechanics",
+          "label": "Quirk mechanics",
+          "match": {
+            "collection": "quirks",
+            "where": {
+              "kind": "mechanic"
+            }
+          }
+        },
+        {
+          "slug": "limitations-and-drawbacks",
+          "label": "Limitations and drawbacks",
+          "match": {
+            "collection": "quirks",
+            "where": {
+              "kind": "limitation"
+            }
+          }
+        },
+        {
+          "slug": "quirk-development",
+          "label": "Quirk development",
+          "match": {
+            "collection": "quirks",
+            "where": {
+              "kind": "development"
+            }
+          }
+        },
+        {
+          "slug": "quirk-awakenings",
+          "label": "Quirk awakenings",
+          "match": {
+            "collection": "quirks",
+            "where": {
+              "kind": "awakening"
+            }
+          }
+        },
+        {
+          "slug": "quirk-inheritance",
+          "label": "Quirk inheritance",
+          "match": {
+            "collection": "quirks",
+            "where": {
+              "kind": "inheritance"
+            }
+          }
+        },
+        {
+          "slug": "quirklessness",
+          "label": "Quirklessness",
+          "match": {
+            "collection": "quirks",
+            "where": {
+              "kind": "quirklessness"
+            }
+          }
+        },
+        {
+          "slug": "support-equipment",
+          "label": "Support equipment",
+          "match": {
+            "collection": "quirks",
+            "where": {
+              "kind": "support-equipment"
+            }
+          }
+        },
+        {
+          "slug": "hero-costumes",
+          "label": "Hero costumes",
+          "match": {
+            "collection": "quirks",
+            "where": {
+              "kind": "hero-costume"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "episodes",
+      "label": "Episodes and Media",
+      "code": "EP",
+      "home": "/episodes/",
+      "description": "Seasons, episodes, story arcs, movies and specials.",
+      "categories": [
+        {
+          "slug": "season-1",
+          "label": "Season I",
+          "href": "/episodes/season/1/"
+        },
+        {
+          "slug": "season-2",
+          "label": "Season II",
+          "href": "/episodes/season/2/"
+        },
+        {
+          "slug": "season-3",
+          "label": "Season III",
+          "href": "/episodes/season/3/"
+        },
+        {
+          "slug": "additional-seasons",
+          "label": "Additional future seasons",
+          "description": "Future seasons appear here automatically as soon as an episode with that season number exists.",
+          "href": "/episodes/"
+        },
+        {
+          "slug": "individual-episodes",
+          "label": "Individual episodes",
+          "match": {
+            "collection": "episodes",
+            "where": {
+              "kind": "episode"
+            }
+          }
+        },
+        {
+          "slug": "major-story-arcs",
+          "label": "Major story arcs",
+          "match": {
+            "collection": "arcs",
+            "where": {
+              "kind": "major"
+            }
+          }
+        },
+        {
+          "slug": "mini-arcs",
+          "label": "Mini-arcs",
+          "match": {
+            "collection": "arcs",
+            "where": {
+              "kind": "mini"
+            }
+          }
+        },
+        {
+          "slug": "movies",
+          "label": "Movies",
+          "match": {
+            "collection": "episodes",
+            "where": {
+              "kind": "movie"
+            }
+          }
+        },
+        {
+          "slug": "specials",
+          "label": "Specials",
+          "match": {
+            "collection": "episodes",
+            "where": {
+              "kind": "special"
+            }
+          }
+        },
+        {
+          "slug": "intermissions",
+          "label": "Intermissions",
+          "match": {
+            "collection": "episodes",
+            "where": {
+              "kind": "intermission"
+            }
+          }
+        },
+        {
+          "slug": "post-credit-scenes",
+          "label": "Post-credit scenes",
+          "href": "/episodes/post-credit-scenes/"
+        }
+      ]
+    },
+    {
+      "slug": "relationships",
+      "label": "Relationships",
+      "code": "RL",
+      "home": "/relationships/",
+      "description": "Bonds between characters, with full development history.",
+      "categories": [
+        {
+          "slug": "romantic-relationships",
+          "label": "Romantic relationships",
+          "match": {
+            "collection": "relationships",
+            "where": {
+              "type": "romantic"
+            }
+          }
+        },
+        {
+          "slug": "friendships",
+          "label": "Friendships",
+          "match": {
+            "collection": "relationships",
+            "where": {
+              "type": "friendship"
+            }
+          }
+        },
+        {
+          "slug": "rivalries",
+          "label": "Rivalries",
+          "match": {
+            "collection": "relationships",
+            "where": {
+              "type": "rivalry"
+            }
+          }
+        },
+        {
+          "slug": "family-relationships",
+          "label": "Family relationships",
+          "match": {
+            "collection": "relationships",
+            "where": {
+              "type": "family"
+            }
+          }
+        },
+        {
+          "slug": "mentorships",
+          "label": "Mentorships",
+          "match": {
+            "collection": "relationships",
+            "where": {
+              "type": "mentorship"
+            }
+          }
+        },
+        {
+          "slug": "professional-relationships",
+          "label": "Professional relationships",
+          "match": {
+            "collection": "relationships",
+            "where": {
+              "type": "professional"
+            }
+          }
+        },
+        {
+          "slug": "family-trees",
+          "label": "Family trees",
+          "description": "Interactive trees, always paired with a readable table.",
+          "href": "/relationships/trees/"
+        },
+        {
+          "slug": "relationship-timelines",
+          "label": "Relationship timelines",
+          "href": "/relationships/timeline/"
+        }
+      ]
+    },
+    {
+      "slug": "hero-society",
+      "label": "Hero Society",
+      "code": "HS",
+      "home": "/hero-society/",
+      "description": "How hero society is organized: rankings, agencies, licensing and law.",
+      "categories": [
+        {
+          "slug": "hero-rankings",
+          "label": "Hero rankings",
+          "match": {
+            "collection": "worldbuilding",
+            "where": {
+              "category": "hero-rankings"
+            }
+          }
+        },
+        {
+          "slug": "hero-agencies",
+          "label": "Hero agencies",
+          "match": {
+            "collection": "agencies",
+            "where": {}
+          }
+        },
+        {
+          "slug": "hero-licensing",
+          "label": "Hero licensing",
+          "match": {
+            "collection": "worldbuilding",
+            "where": {
+              "category": "hero-licensing"
+            }
+          }
+        },
+        {
+          "slug": "government-institutions",
+          "label": "Government institutions",
+          "match": {
+            "collection": "organizations",
+            "where": {
+              "kind": "government"
+            }
+          }
+        },
+        {
+          "slug": "hero-public-safety-commission",
+          "label": "Hero Public Safety Commission",
+          "entry": {
+            "collection": "organizations",
+            "id": "hero-public-safety-commission"
+          }
+        },
+        {
+          "slug": "laws-and-regulations",
+          "label": "Laws and regulations",
+          "match": {
+            "collection": "worldbuilding",
+            "where": {
+              "category": "laws-and-regulations"
+            }
+          }
+        },
+        {
+          "slug": "support-industry",
+          "label": "Support industry",
+          "match": {
+            "collection": "worldbuilding",
+            "where": {
+              "category": "support-industry"
+            }
+          }
+        },
+        {
+          "slug": "hero-education",
+          "label": "Hero education",
+          "match": {
+            "collection": "worldbuilding",
+            "where": {
+              "category": "hero-education"
+            }
+          }
+        },
+        {
+          "slug": "professional-placements",
+          "label": "Professional placements",
+          "match": {
+            "collection": "worldbuilding",
+            "where": {
+              "category": "professional-placements"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "worldbuilding",
+      "label": "Worldbuilding",
+      "code": "WB",
+      "home": "/worldbuilding/",
+      "description": "Places, institutions, culture, technology and history.",
+      "categories": [
+        {
+          "slug": "locations",
+          "label": "Locations",
+          "match": {
+            "collection": "locations",
+            "where": {}
+          }
+        },
+        {
+          "slug": "cities",
+          "label": "Cities",
+          "match": {
+            "collection": "locations",
+            "where": {
+              "kind": "city"
+            }
+          }
+        },
+        {
+          "slug": "residences",
+          "label": "Residences",
+          "match": {
+            "collection": "locations",
+            "where": {
+              "kind": "residence"
+            }
+          }
+        },
+        {
+          "slug": "organizations",
+          "label": "Organizations",
+          "match": {
+            "collection": "organizations",
+            "where": {}
+          }
+        },
+        {
+          "slug": "corporations",
+          "label": "Corporations",
+          "match": {
+            "collection": "organizations",
+            "where": {
+              "kind": "corporation"
+            }
+          }
+        },
+        {
+          "slug": "political-institutions",
+          "label": "Political institutions",
+          "match": {
+            "collection": "organizations",
+            "where": {
+              "kind": "political-institution"
+            }
+          }
+        },
+        {
+          "slug": "cultural-practices",
+          "label": "Cultural practices",
+          "match": {
+            "collection": "worldbuilding",
+            "where": {
+              "category": "cultural-practices"
+            }
+          }
+        },
+        {
+          "slug": "societal-issues",
+          "label": "Societal issues",
+          "match": {
+            "collection": "worldbuilding",
+            "where": {
+              "category": "societal-issues"
+            }
+          }
+        },
+        {
+          "slug": "technology",
+          "label": "Technology",
+          "match": {
+            "collection": "worldbuilding",
+            "where": {
+              "category": "technology"
+            }
+          }
+        },
+        {
+          "slug": "economics",
+          "label": "Economics",
+          "match": {
+            "collection": "worldbuilding",
+            "where": {
+              "category": "economics"
+            }
+          }
+        },
+        {
+          "slug": "historical-events",
+          "label": "Historical events",
+          "match": {
+            "collection": "worldbuilding",
+            "where": {
+              "category": "historical-events"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "production",
+      "label": "Production",
+      "code": "PR",
+      "home": "/production/",
+      "description": "Designs, artwork, music and the development history of the series.",
+      "categories": [
+        {
+          "slug": "character-designs",
+          "label": "Character designs",
+          "match": {
+            "collection": "production",
+            "where": {
+              "kind": "character-design"
+            }
+          }
+        },
+        {
+          "slug": "concept-artwork",
+          "label": "Concept artwork",
+          "match": {
+            "collection": "production",
+            "where": {
+              "kind": "concept-artwork"
+            }
+          }
+        },
+        {
+          "slug": "costume-designs",
+          "label": "Costume designs",
+          "match": {
+            "collection": "production",
+            "where": {
+              "kind": "costume-design"
+            }
+          }
+        },
+        {
+          "slug": "soundtracks",
+          "label": "Soundtracks",
+          "match": {
+            "collection": "production",
+            "where": {
+              "kind": "soundtrack"
+            }
+          }
+        },
+        {
+          "slug": "opening-and-ending-themes",
+          "label": "Opening and ending themes",
+          "match": {
+            "collection": "production",
+            "where": {
+              "kind": "theme-song"
+            }
+          }
+        },
+        {
+          "slug": "animation-concepts",
+          "label": "Animation concepts",
+          "match": {
+            "collection": "production",
+            "where": {
+              "kind": "animation-concept"
+            }
+          }
+        },
+        {
+          "slug": "creator-commentary",
+          "label": "Creator commentary",
+          "match": {
+            "collection": "production",
+            "where": {
+              "kind": "creator-commentary"
+            }
+          }
+        },
+        {
+          "slug": "development-history",
+          "label": "Development history",
+          "match": {
+            "collection": "production",
+            "where": {
+              "kind": "development-history"
+            }
+          }
+        },
+        {
+          "slug": "retconned-concepts",
+          "label": "Retconned concepts",
+          "match": {
+            "collection": "production",
+            "where": {
+              "kind": "retconned-concept"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "library",
+      "label": "Liora's Library",
+      "code": "LB",
+      "home": "/library/",
+      "description": "A recurring meta-narrative layer in which an audience from the original generation watches REBORN. Nothing here is an event inside the main storyline unless an episode says so.",
+      "categories": [
+        {
+          "slug": "library-setting",
+          "label": "Library setting",
+          "match": {
+            "collection": "library",
+            "where": {
+              "type": "setting"
+            }
+          }
+        },
+        {
+          "slug": "audience-roster",
+          "label": "Audience roster",
+          "match": {
+            "collection": "library",
+            "where": {
+              "type": "audience-member"
+            }
+          }
+        },
+        {
+          "slug": "screening-rules",
+          "label": "Screening rules",
+          "match": {
+            "collection": "library",
+            "where": {
+              "type": "screening-rules"
+            }
+          }
+        },
+        {
+          "slug": "audience-knowledge",
+          "label": "Audience knowledge",
+          "match": {
+            "collection": "library",
+            "where": {
+              "type": "audience-knowledge"
+            }
+          }
+        },
+        {
+          "slug": "library-creator-commentary",
+          "label": "Creator commentary",
+          "match": {
+            "collection": "library",
+            "where": {
+              "type": "creator-commentary"
+            }
+          }
+        },
+        {
+          "slug": "reactions",
+          "label": "Reactions",
+          "description": "Every Library reaction recorded in an episode article.",
+          "href": "/library/reactions/"
+        },
+        {
+          "slug": "special-intermissions",
+          "label": "Special intermissions",
+          "match": {
+            "collection": "library",
+            "where": {
+              "type": "intermission"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "archives",
+      "label": "Archives and Continuity",
+      "code": "AR",
+      "home": "/archives/",
+      "description": "Sources, canon classifications, corrections and unresolved questions.",
+      "categories": [
+        {
+          "slug": "source-directory",
+          "label": "Source directory",
+          "href": "/archives/sources/"
+        },
+        {
+          "slug": "canon-reference-index",
+          "label": "Canon reference index",
+          "href": "/archives/canon/"
+        },
+        {
+          "slug": "chronological-timeline",
+          "label": "Chronological timeline",
+          "href": "/archives/timeline/"
+        },
+        {
+          "slug": "current-save-point",
+          "label": "Current save point",
+          "href": "/archives/save-point/"
+        },
+        {
+          "slug": "revision-history",
+          "label": "Revision history",
+          "href": "/archives/revisions/"
+        },
+        {
+          "slug": "retcons-and-corrections",
+          "label": "Retcons and corrections",
+          "href": "/archives/corrections/"
+        },
+        {
+          "slug": "unresolved-mysteries",
+          "label": "Unresolved mysteries",
+          "href": "/archives/mysteries/"
+        },
+        {
+          "slug": "established-clues",
+          "label": "Established clues",
+          "href": "/archives/clues/"
+        },
+        {
+          "slug": "character-knowledge",
+          "label": "Character knowledge",
+          "description": "What individual characters know, which is different from what the encyclopedia knows.",
+          "href": "/archives/knowledge/"
+        }
+      ]
+    }
+  ]
+}

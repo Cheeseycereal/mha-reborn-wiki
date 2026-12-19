@@ -1,0 +1,58 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/article/Breadcrumbs.astro';
+import FilterBar from '../../components/ui/FilterBar.astro';
+import Badges from '../../components/ui/Badges.astro';
+import EntityLink from '../../components/ui/EntityLink.astro';
+import { getWorld, SECTIONS } from '../../lib/world';
+import { buildFilter, tokens } from '../../lib/filters';
+import { labelFor } from '../../lib/format';
+import { url } from '../../lib/url';
+import tax from '../../data/taxonomies.json';
+
+const world = await getWorld();
+const section = SECTIONS.find((s) => s.slug === 'relationships')!;
+const rels = [...world.entries.relationships].sort((a, b) => a.title.localeCompare(b.title));
+const filters = [
+  buildFilter('type', 'Type', rels.map((r) => r.data.type), (v) => labelFor(tax.relationshipTypes, v)),
+  buildFilter('status', 'Status', rels.map((r) => r.data.status), (v) => labelFor(tax.relationshipStatuses, v)),
+  buildFilter('character', 'Character', rels.flatMap((r) => r.data.participants.map((p: any) => p.character)), (v) => world.charName(v)),
+  buildFilter('era', 'Era', rels.map((r) => r.data.era), (v) => labelFor(tax.eraTypes, v)),
+];
+---
+
+<BaseLayout title="Relationships" description={section.description}>
+  <Breadcrumbs items={[{ label: 'Relationships' }]} />
+  <header class="page-head">
+    <h1>Relationships</h1>
+    <p>{section.description} Each relationship is its own record keyed by character ids, and any number of characters can take part.</p>
+  </header>
+  <ul class="chips" style="margin-bottom:1.2rem">
+    {section.categories.map((cat) => <li><a class="chip" href={world.categoryHref(section, cat)}>{cat.label} <span class="muted mono" style="font-size:.7rem">{world.categoryCount(cat) || ''}</span></a></li>)}
+  </ul>
+  {
+    rels.length === 0 ? (
+      <p class="empty">No relationships recorded yet.</p>
+    ) : (
+      <div data-filter-table>
+        <FilterBar filters={filters} searchLabel="Search participants" />
+        <div class="table-wrap">
+          <table class="dtable">
+            <thead><tr><th data-sort="name"><button class="sort-btn" type="button">Relationship</button></th><th>Participants</th><th data-sort="type"><button class="sort-btn" type="button">Type</button></th><th>Status</th></tr></thead>
+            <tbody>
+              {rels.map((r) => (
+                <tr data-row data-q={[r.title, ...r.data.participants.map((p: any) => world.charName(p.character))].join(' ').toLowerCase()} data-f-type={r.data.type} data-f-status={r.data.status} data-f-era={r.data.era} data-f-character={tokens(r.data.participants.map((p: any) => p.character))}>
+                  <td data-sort-value={r.title}><a class="cell-name" href={url(r.path)}>{r.title}</a><Badges placeholder={r.data.placeholder} /></td>
+                  <td>{r.data.participants.map((p: any, i: number) => <>{i > 0 && ', '}<EntityLink collection="characters" id={p.character} />{p.role && <span class="muted"> ({p.role})</span>}</>)}</td>
+                  <td data-sort-value={r.data.type}>{labelFor(tax.relationshipTypes, r.data.type)}</td>
+                  <td>{r.data.status ? labelFor(tax.relationshipStatuses, r.data.status) : <span class="muted">—</span>}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="empty" data-filter-empty hidden>No relationships match these filters.</p>
+      </div>
+    )
+  }
+</BaseLayout>

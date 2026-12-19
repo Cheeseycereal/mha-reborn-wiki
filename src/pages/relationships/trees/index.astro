@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/article/Breadcrumbs.astro';
+import { getWorld } from '../../../lib/world';
+import { charactersWithFamily, familyRows } from '../../../lib/graph';
+import { url } from '../../../lib/url';
+
+const world = await getWorld();
+const people = charactersWithFamily(world).sort((a, b) => a.title.localeCompare(b.title));
+---
+
+<BaseLayout title="Family trees">
+  <Breadcrumbs items={[{ label: 'Relationships', href: '/relationships/' }, { label: 'Family trees' }]} />
+  <header class="page-head">
+    <h1>Family trees</h1>
+    <p>A tree is built for any character who appears in a family relationship record. Each one comes with a table listing the same connections in plain text.</p>
+  </header>
+  {
+    people.length === 0 ? (
+      <p class="empty">No family relationships have been recorded yet. Add a relationship with type "family" and roles such as parent, child, spouse or sibling.</p>
+    ) : (
+      <ul class="rowlist">
+        {people.map((c) => (
+          <li><div><a class="rowlist__title" href={url(`/relationships/trees/${c.id}/`)}>{c.title}</a><span class="muted"> · {familyRows(world, c.id).length} family connections</span></div></li>
+        ))}
+      </ul>
+    )
+  }
+</BaseLayout>

@@ -1,0 +1,7 @@
+{
+  "id": "{{id}}",
+  "title": "{{title}}",
+  "status": "open",
+  "question": "",
+  "clues": []
+}

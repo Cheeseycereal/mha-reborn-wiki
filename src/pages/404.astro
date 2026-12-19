@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { url } from '../lib/url';
+---
+
+<BaseLayout title="Page not found" noindex>
+  <header class="page-head"><h1>No such record</h1><p>This page does not exist in the archive. It may have been renamed (ids are permanent, but titles can change) or not written yet.</p></header>
+  <p><a href={url('/search/')}>Search the archive</a> or <a href={url('/')}>return to the front page</a>.</p>
+</BaseLayout>

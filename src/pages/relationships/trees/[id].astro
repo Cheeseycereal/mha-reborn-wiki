@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/article/Breadcrumbs.astro';
+import Chart from '../../../components/graph/Chart.astro';
+import EntityLink from '../../../components/ui/EntityLink.astro';
+import Badges from '../../../components/ui/Badges.astro';
+import { getWorld } from '../../../lib/world';
+import { charactersWithFamily, familyGraph, familyRows } from '../../../lib/graph';
+import { url } from '../../../lib/url';
+
+export async function getStaticPaths() {
+  const world = await getWorld();
+  return charactersWithFamily(world).map((c) => ({ params: { id: c.id } }));
+}
+const world = await getWorld();
+const c = world.char(Astro.params.id!)!;
+const graph = familyGraph(world, c.id);
+const rows = familyRows(world, c.id);
+const placeholder = rows.some((r) => r.relationship?.data.placeholder);
+---
+
+<BaseLayout title={`Family tree: ${c.title}`}>
+  <Breadcrumbs items={[{ label: 'Relationships', href: '/relationships/' }, { label: 'Family trees', href: '/relationships/trees/' }, { label: c.title }]} />
+  <header class="page-head">
+    <h1>Family tree: <a href={url(c.path)}>{c.title}</a></h1>
+    <Badges placeholder={placeholder} />
+  </header>
+  {graph && <Chart graph={graph} title={`Family tree of ${c.title}`} />}
+  <h2>Connections</h2>
+  <div class="table-wrap">
+    <table class="dtable">
+      <thead><tr><th>Relation to {c.title}</th><th>Character</th><th>Record</th></tr></thead>
+      <tbody>
+        {rows.map((r) => (
+          <tr><td>{r.relation}</td><td><EntityLink collection="characters" id={r.id} /></td><td>{r.relationship && <a href={url(r.relationship.path)}>Relationship record</a>}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</BaseLayout>

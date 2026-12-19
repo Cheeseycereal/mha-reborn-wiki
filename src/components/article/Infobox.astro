@@ -1,0 +1,76 @@
+---
+/** Generic infobox. Rows with no value are skipped, so partially filled records never show empty fields. */
+import Art from '../ui/Art.astro';
+import { url } from '../../lib/url';
+
+export interface InfoItem {
+  text: string;
+  href?: string;
+  note?: string;
+}
+export interface InfoRow {
+  label: string;
+  items?: InfoItem[];
+  text?: string;
+  unconfirmed?: boolean;
+  html?: string;
+  spoilerOrd?: number;
+}
+interface Props {
+  title: string;
+  tag?: string;
+  image?: { src?: string; alt?: string; pending?: boolean; caption?: string } | null;
+  artLabel?: string;
+  artCode?: string;
+  rows: InfoRow[];
+  footer?: string;
+  /** Slot content is placed after the rows (used for era tabs and panels). */
+  noArt?: boolean;
+}
+const { title, tag, image, artLabel, artCode, rows, footer, noArt } = Astro.props;
+const visible = rows.filter((r) => r.text || r.html || (r.items && r.items.length));
+---
+
+<div class="infobox">
+  <div class="infobox__head">
+    <h2>{title}</h2>
+    {tag && <span>{tag}</span>}
+  </div>
+  {
+    !noArt && (
+      <figure class="infobox__art">
+        <Art image={image} label={artLabel} code={artCode} eager />
+        {image?.caption && <figcaption>{image.caption}</figcaption>}
+      </figure>
+    )
+  }
+  <slot name="before" />
+  {
+    visible.length > 0 && (
+      <dl>
+        {visible.map((r) => (
+          <div class="infobox__row" data-spoiler-ord={r.spoilerOrd} data-covered={r.spoilerOrd !== undefined ? 'false' : undefined}>
+            <dt>{r.label}</dt>
+            <dd>
+              {r.text && <span>{r.text}</span>}
+              {r.html && <span set:html={r.html} />}
+              {r.items && r.items.length > 0 && (
+                <ul>
+                  {r.items.map((i) => (
+                    <li>
+                      {i.href ? <a href={url(i.href)}>{i.text}</a> : <span>{i.text}</span>}
+                      {i.note && <span class="muted"> · {i.note}</span>}
+                    </li>
+                  ))}
+                </ul>
+              )}
+              {r.unconfirmed && <span class="tag-unconfirmed">unconfirmed</span>}
+            </dd>
+          </div>
+        ))}
+      </dl>
+    )
+  }
+  <slot />
+  {footer && <div class="infobox__foot">{footer}</div>}
+</div>

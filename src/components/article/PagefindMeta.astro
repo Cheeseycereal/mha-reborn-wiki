@@ -1,0 +1,19 @@
+---
+/**
+ * Invisible metadata Pagefind reads to build search filters (see src/scripts/search.ts for the labels).
+ * Emitting these from templates means every article is filterable by type, generation, era, academy… automatically.
+ */
+interface Props {
+  type: string;
+  section?: string;
+  filters?: Record<string, (string | number | undefined | null | false)[]>;
+}
+const { type, section, filters = {} } = Astro.props;
+const flat = Object.entries(filters).flatMap(([k, vals]) => [...new Set(vals.filter((v) => v !== undefined && v !== null && v !== false && v !== '').map(String))].map((v) => [k, v] as const));
+---
+
+<span hidden data-pagefind-meta="type[data-v]" data-v={type}></span>
+<span hidden data-pagefind-filter="type[data-v]" data-v={type}></span>
+{section && <span hidden data-pagefind-meta="section[data-v]" data-v={section}></span>}
+{section && <span hidden data-pagefind-filter="section[data-v]" data-v={section}></span>}
+{flat.map(([k, v]) => <span hidden data-pagefind-filter={`${k}[data-v]`} data-v={v}></span>)}

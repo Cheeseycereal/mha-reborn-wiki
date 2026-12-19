@@ -1,0 +1,285 @@
+---
+import { render } from 'astro:content';
+import ArticleShell from '../../components/article/ArticleShell.astro';
+import Infobox, { type InfoRow } from '../../components/article/Infobox.astro';
+import Section from '../../components/article/Section.astro';
+import Gallery from '../../components/article/Gallery.astro';
+import References from '../../components/article/References.astro';
+import RelatedArticles from '../../components/article/RelatedArticles.astro';
+import EntityLink from '../../components/ui/EntityLink.astro';
+import EpChip from '../../components/ui/EpChip.astro';
+import EntityCard from '../../components/ui/EntityCard.astro';
+import Markdown from '../../components/ui/Markdown.astro';
+import Badges from '../../components/ui/Badges.astro';
+import { getWorld, SECTIONS } from '../../lib/world';
+import { COLLECTIONS, GROUP_COLLECTIONS, type CollName } from '../../lib/collections';
+import { kindLabel, typeLabel, sectionLabel } from '../../lib/cards';
+import { pagefindFilters } from '../../lib/pagefind';
+import { labelFor } from '../../lib/format';
+import { url } from '../../lib/url';
+import tax from '../../data/taxonomies.json';
+
+export async function getStaticPaths() {
+  const world = await getWorld();
+  return GROUP_COLLECTIONS.flatMap((g) => world.entries[g].map((e) => ({ params: { group: COLLECTIONS[g].route, id: e.id }, props: { collection: g } })));
+}
+
+const { collection } = Astro.props as { collection: CollName };
+const world = await getWorld();
+const meta = COLLECTIONS[collection];
+const entry = world.get(collection, Astro.params.id!)!;
+const d = entry.data;
+const { Content, headings } = await render(entry.raw);
+const hasBody = entry.body.trim().length > 0;
+const section = SECTIONS.find((s) => s.slug === meta.section);
+
+const link = (c: CollName, id?: string) => {
+  const t = id ? world.get(c, id) : undefined;
+  return t ? [{ text: t.title, href: t.path }] : [];
+};
+const rows: InfoRow[] = [{ label: 'Type', text: kindLabel(world, entry) }];
+const epLabel = (r?: string) => (r ? world.epRefLabel(r) : undefined);
+
+// collection-specific extras
+let users: any[] = [];
+let academyPeople: { students: any[]; staff: any[] } | undefined;
+let roster: { char: any; era: any }[] = [];
+let arcEpisodes: any[] = [];
+let arcChildren: any[] = [];
+let members: any[] = [];
+let childLocs: any[] = [];
+let departments: any[] = [];
+let classesHere: any[] = [];
+
+if (collection === 'quirks') {
+  users = world.quirkUsers(entry.id);
+  rows.push({ label: 'Classification', text: labelFor(tax.quirkClassifications, d.classification) }, { label: 'Registry number', text: d.registryNumber });
+}
+if (collection === 'academies') {
+  academyPeople = world.academyPeople(entry.id);
+  departments = world.entries.academies.filter((a) => a.data.parent === entry.id);
+  classesHere = world.entries.classes.filter((c) => c.data.academy === entry.id || c.data.department === entry.id);
+  rows.push({ label: 'Part of', items: link('academies', d.parent) }, { label: 'Location', items: link('locations', d.location) });
+}
+if (collection === 'classes') {
+  roster = world.roster(entry.id);
+  rows.push(
+    { label: 'Academy', items: link('academies', d.academy) },
+    { label: 'Department', items: link('academies', d.department) },
+    { label: 'School year', text: d.schoolYear !== undefined ? String(d.schoolYear) : undefined },
+    { label: 'Homeroom teachers', items: (d.homeroomTeachers ?? []).flatMap((id: string) => link('characters', id)) },
+    { label: 'Students listed', text: String(roster.length) },
+  );
+}
+if (collection === 'arcs') {
+  arcEpisodes = world.arcEpisodes(entry.id);
+  arcChildren = world.arcChildren(entry.id);
+  rows.push(
+    { label: 'Status', text: labelFor(tax.arcStatuses, d.status) },
+    { label: 'Season', text: d.season !== undefined ? `Season ${d.season}` : undefined },
+    { label: 'From', text: epLabel(d.episodeRange?.from) },
+    { label: 'To', text: epLabel(d.episodeRange?.to) },
+    { label: 'Parent arc', items: link('arcs', d.parent) },
+    { label: 'Episodes', text: arcEpisodes.length ? String(arcEpisodes.length) : undefined },
+  );
+}
+if (collection === 'organizations' || collection === 'agencies') {
+  members = world.members(collection, entry.id);
+  rows.push({ label: 'Parent', items: link('organizations', d.parent) }, { label: 'Location', items: link('locations', d.location) });
+  if (collection === 'agencies') rows.push({ label: 'Founder', items: link('characters', d.founder) });
+}
+if (collection === 'locations') {
+  childLocs = world.entries.locations.filter((l) => l.data.parent === entry.id);
+  rows.push({ label: 'Within', items: link('locations', d.parent) });
+}
+if (collection === 'worldbuilding') rows.push({ label: 'Category', text: labelFor(tax.worldbuildingCategories, d.category) });
+if (collection === 'production') {
+  rows.push({ label: 'Episodes', items: (d.episodes ?? []).map((r: string) => ({ text: epLabel(r) ?? r, href: world.resolveEpisode(r)?.path })) });
+}
+if (collection === 'library') {
+  rows.push({ label: 'Audience member', items: link('characters', d.character) });
+}
+if (d.canon?.classification) rows.push({ label: 'Canon status', text: labelFor(tax.canon, d.canon.classification) });
+if (d.updated) rows.push({ label: 'Last updated', text: d.updated });
+
+const facts = world.factsAbout(collection, entry.id);
+const gallery = d.gallery ?? [];
+const toc = [
+  ...headings.filter((h) => h.depth <= 3).map((h) => ({ depth: h.depth, slug: h.slug, text: h.text })),
+  ...(users.length ? [{ depth: 2, slug: 'users', text: 'Known users' }] : []),
+  ...(departments.length ? [{ depth: 2, slug: 'departments', text: 'Departments and programs' }] : []),
+  ...(classesHere.length ? [{ depth: 2, slug: 'classes', text: 'Classes' }] : []),
+  ...(academyPeople && (academyPeople.students.length || academyPeople.staff.length) ? [{ depth: 2, slug: 'people', text: 'Students and staff' }] : []),
+  ...(roster.length ? [{ depth: 2, slug: 'roster', text: 'Roster' }] : []),
+  ...(arcEpisodes.length ? [{ depth: 2, slug: 'arc-episodes', text: 'Episodes' }] : []),
+  ...(arcChildren.length ? [{ depth: 2, slug: 'mini-arcs', text: 'Nested arcs' }] : []),
+  ...(d.events?.length ? [{ depth: 2, slug: 'events', text: 'Events' }] : []),
+  ...(members.length ? [{ depth: 2, slug: 'members', text: 'Members' }] : []),
+  ...(childLocs.length ? [{ depth: 2, slug: 'places-within', text: 'Places within' }] : []),
+  ...(facts.length ? [{ depth: 2, slug: 'canon-facts', text: 'Canon facts' }] : []),
+];
+---
+
+<ArticleShell
+  title={entry.title}
+  kicker={`REB / ${meta.prefix.toUpperCase()} / ${entry.id}`}
+  alt={d.titleJa}
+  lead={d.summary}
+  crumbs={[...(section ? [{ label: section.label, href: section.home }] : []), { label: meta.plural, href: `/${meta.route}/` }, { label: entry.title }]}
+  toc={toc}
+  type={typeLabel(entry)}
+  section={sectionLabel(entry)}
+  filters={pagefindFilters(world, entry)}
+  canon={d.canon?.classification}
+  visibility={d.visibility}
+  spoilerFrom={d.spoilerFrom}
+  placeholder={d.placeholder}
+  stub={d.stub}
+  libraryLayer={collection === 'library'}
+>
+  <Infobox slot="aside" title={entry.title} tag={kindLabel(world, entry)} image={d.image} artLabel="Image pending" artCode={meta.prefix.toUpperCase()} rows={rows} footer={`REB / ${meta.prefix.toUpperCase()} / ${entry.id}`} />
+
+  {hasBody && <div class="prose"><Content /></div>}
+  {!hasBody && !d.summary && <p class="stub-note">This article has not been written yet. Only the structured details in the infobox are recorded.</p>}
+
+  {
+    collection === 'quirks' && d.mechanics && (
+      <Section id="mechanics" title="Mechanics"><Markdown text={d.mechanics} /></Section>
+    )
+  }
+  {
+    collection === 'quirks' && d.limitations?.length > 0 && (
+      <Section id="limitations" title="Limitations"><ul>{d.limitations.map((l: string) => <li><Markdown text={l} inline /></li>)}</ul></Section>
+    )
+  }
+  {
+    users.length > 0 && (
+      <Section id="users" title="Known users">
+        <div class="grid">{users.map((u) => <EntityCard entry={u} />)}</div>
+      </Section>
+    )
+  }
+
+  {
+    departments.length > 0 && (
+      <Section id="departments" title="Departments and programs">
+        <ul class="rowlist">{departments.map((x) => <li><div><a class="rowlist__title" href={url(x.path)}>{x.title}</a>{x.data.summary && <p class="muted">{x.data.summary}</p>}</div></li>)}</ul>
+      </Section>
+    )
+  }
+  {
+    classesHere.length > 0 && (
+      <Section id="classes" title="Classes">
+        <ul class="rowlist">{classesHere.map((x) => <li><div><a class="rowlist__title" href={url(x.path)}>{x.title}</a><span class="muted"> · {world.roster(x.id).length} listed</span></div></li>)}</ul>
+      </Section>
+    )
+  }
+  {
+    academyPeople && (academyPeople.students.length > 0 || academyPeople.staff.length > 0) && (
+      <Section id="people" title="Students and staff">
+        {academyPeople.staff.length > 0 && (<><h3>Staff</h3><div class="grid">{academyPeople.staff.map((c) => <EntityCard entry={c} />)}</div></>)}
+        {academyPeople.students.length > 0 && (<><h3>Students</h3><div class="grid">{academyPeople.students.map((c) => <EntityCard entry={c} />)}</div></>)}
+      </Section>
+    )
+  }
+
+  {
+    collection === 'classes' && (
+      <Section id="roster" title="Roster">
+        {roster.length === 0 ? (
+          <p class="empty">No characters have been assigned to this class yet. A character joins a roster by naming this class in an era's <code>education.class</code>.</p>
+        ) : (
+          <div data-filter-table>
+            <div class="table-wrap">
+              <table class="dtable">
+                <thead><tr><th data-sort="name"><button class="sort-btn" type="button">Student number</button></th><th>Character</th><th>Quirk</th><th>Notes</th></tr></thead>
+                <tbody>
+                  {roster.map(({ char, era }) => {
+                    const p = world.profile(char, era.id);
+                    return (
+                      <tr data-row data-q={char.title.toLowerCase()}>
+                        <td data-sort-value={era.education?.studentNumber ?? 999}>{era.education?.studentNumber ?? <span class="muted">—</span>}</td>
+                        <td><EntityLink entry={char} /></td>
+                        <td>{p.quirks.map((q) => q.name).join(', ') || <span class="muted">—</span>}</td>
+                        <td class="muted">{[era.education?.examStatus, era.education?.licenseStatus].filter(Boolean).join(' · ')}</td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        )}
+      </Section>
+    )
+  }
+
+  {
+    collection === 'arcs' && (
+      <>
+        {d.conflicts?.length > 0 && <Section id="conflicts" title="Conflicts"><ul>{d.conflicts.map((c: string) => <li><Markdown text={c} inline /></li>)}</ul></Section>}
+        {(d.centralCharacters?.length > 0 || d.supportingCharacters?.length > 0) && (
+          <Section id="arc-characters" title="Characters">
+            <div class="grid">
+              {[...(d.centralCharacters ?? []), ...(d.supportingCharacters ?? [])].map((id: string) => world.char(id)).filter(Boolean).map((c: any) => <EntityCard entry={c} />)}
+            </div>
+          </Section>
+        )}
+        {d.developments?.length > 0 && (
+          <Section id="developments" title="Developments">
+            <ul class="rowlist">{d.developments.map((x: any) => <li><span class="rowlist__lead">{x.episode && <EpChip ref={x.episode} />}</span><div><Markdown text={x.text} inline /></div></li>)}</ul>
+          </Section>
+        )}
+        {arcEpisodes.length > 0 && (
+          <Section id="arc-episodes" title="Episodes">
+            <ul class="rowlist">{arcEpisodes.map((e) => <li><span class="rowlist__lead"><EpChip ref={e.data.kind === 'episode' ? `S${e.data.season}E${e.data.episode}` : e.id} /></span><div><a class="rowlist__title" href={url(e.path)}>{e.title}</a></div></li>)}</ul>
+          </Section>
+        )}
+        {arcChildren.length > 0 && (
+          <Section id="mini-arcs" title="Nested arcs">
+            <ul class="rowlist">{arcChildren.map((a) => <li><div><a class="rowlist__title" href={url(a.path)}>{a.title}</a><span class="muted"> · {kindLabel(world, a)}</span></div></li>)}</ul>
+          </Section>
+        )}
+        {d.events?.length > 0 && (
+          <Section id="events" title="Events">
+            <ul class="rowlist">{d.events.map((x: any) => <li><span class="rowlist__lead">{x.episode && <EpChip ref={x.episode} />}</span><div><span class="rowlist__title">{x.title}</span>{x.summary && <Markdown text={x.summary} />}<Badges canon={x.canon?.classification} /></div></li>)}</ul>
+          </Section>
+        )}
+      </>
+    )
+  }
+
+  {
+    members.length > 0 && (
+      <Section id="members" title="Members">
+        <div class="grid">{members.map((c) => <EntityCard entry={c} />)}</div>
+      </Section>
+    )
+  }
+  {
+    childLocs.length > 0 && (
+      <Section id="places-within" title="Places within">
+        <ul class="rowlist">{childLocs.map((x) => <li><div><a class="rowlist__title" href={url(x.path)}>{x.title}</a></div></li>)}</ul>
+      </Section>
+    )
+  }
+
+  {
+    facts.length > 0 && (
+      <Section id="canon-facts" title="Canon facts">
+        <ul class="rowlist">
+          {facts.map((f) => (
+            <li>
+              <span class="rowlist__lead"><Badges canon={f.data.classification} /></span>
+              <div><a href={url(f.path)}>{f.data.statement}</a></div>
+            </li>
+          ))}
+        </ul>
+      </Section>
+    )
+  }
+
+  {gallery.length > 0 && <Section id="gallery" title="Gallery"><Gallery images={gallery} showEmpty={false} /></Section>}
+  <References sources={d.sources ?? []} />
+  <RelatedArticles entry={entry} />
+</ArticleShell>

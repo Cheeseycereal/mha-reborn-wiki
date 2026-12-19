@@ -1,0 +1,246 @@
+---
+import { render } from 'astro:content';
+import ArticleShell from '../../components/article/ArticleShell.astro';
+import CharacterInfobox from '../../components/article/CharacterInfobox.astro';
+import Section from '../../components/article/Section.astro';
+import Gallery from '../../components/article/Gallery.astro';
+import References from '../../components/article/References.astro';
+import RelatedArticles from '../../components/article/RelatedArticles.astro';
+import Chart from '../../components/graph/Chart.astro';
+import EntityLink from '../../components/ui/EntityLink.astro';
+import EpChip from '../../components/ui/EpChip.astro';
+import Markdown from '../../components/ui/Markdown.astro';
+import SpoilerGate from '../../components/ui/SpoilerGate.astro';
+import Badges from '../../components/ui/Badges.astro';
+import { getWorld } from '../../lib/world';
+import { egoGraph, familyGraph, familyRows } from '../../lib/graph';
+import { pagefindFilters } from '../../lib/pagefind';
+import { labelFor } from '../../lib/format';
+import { spoilerOrd } from '../../lib/spoiler';
+import { url } from '../../lib/url';
+import tax from '../../data/taxonomies.json';
+
+export async function getStaticPaths() {
+  const world = await getWorld();
+  return world.entries.characters.map((c) => ({ params: { id: c.id } }));
+}
+
+const world = await getWorld();
+const char = world.char(Astro.params.id!)!;
+const d = char.data;
+const { Content, headings } = await render(char.raw);
+const hasBody = char.body.trim().length > 0;
+
+const eras: any[] = d.eras ?? [];
+const eraText = eras.filter((e) => e.summary || e.appearance || e.abilities);
+const rels = world.relationshipsOf(char.id);
+const famRels = rels.filter((r) => r.data.type === 'family');
+const otherRels = rels.filter((r) => r.data.type !== 'family');
+const famGraph = familyGraph(world, char.id);
+const famTable = familyRows(world, char.id);
+const ego = egoGraph(world, char.id);
+const knowledge = world.knowledgeOf(char.id);
+const appearances = world.episodesFeaturing(char.id);
+const gallery = [...(d.gallery ?? []), ...eras.filter((e) => e.image && e.image.src).map((e) => ({ ...e.image, era: e.id }))];
+const refs = [...(d.sources ?? []), ...eras.flatMap((e) => e.sources ?? [])];
+const profile = world.profile(char);
+const altLine = [d.nameJa, d.nicknames?.length ? `aka ${d.nicknames.join(', ')}` : undefined, profile.heroName ? `Hero: ${profile.heroName}` : undefined].filter(Boolean).join(' · ');
+
+const toc = [
+  ...headings.filter((h) => h.depth <= 3).map((h) => ({ depth: h.depth, slug: h.slug, text: h.text })),
+  ...(eraText.length || eras.length > 1 ? [{ depth: 2, slug: 'eras', text: 'Eras and alternate appearances' }] : []),
+  ...(famTable.length ? [{ depth: 2, slug: 'family', text: 'Family' }] : []),
+  ...(otherRels.length ? [{ depth: 2, slug: 'relationships', text: 'Relationships' }] : []),
+  ...(knowledge.length ? [{ depth: 2, slug: 'knowledge', text: 'Character knowledge' }] : []),
+  ...(appearances.length ? [{ depth: 2, slug: 'episode-appearances', text: 'Episode appearances' }] : []),
+  ...(d.notableMoments?.length ? [{ depth: 2, slug: 'notable-moments', text: 'Notable moments' }] : []),
+  ...(d.trivia?.length ? [{ depth: 2, slug: 'trivia', text: 'Trivia' }] : []),
+  { depth: 2, slug: 'gallery', text: 'Gallery' },
+  ...(refs.length ? [{ depth: 2, slug: 'references', text: 'References' }] : []),
+];
+const hasAnyContent = hasBody || eraText.length || famTable.length || otherRels.length || appearances.length || d.summary;
+---
+
+<ArticleShell
+  title={char.title}
+  kicker={`REB / CHARACTER / ${char.id}`}
+  alt={altLine}
+  lead={d.summary}
+  crumbs={[{ label: 'Characters', href: '/characters/' }, ...(d.generation ? [{ label: labelFor(tax.generations, d.generation), href: `/browse/characters/${d.generation}-generation/` }] : []), { label: char.title }]}
+  toc={toc}
+  type="Character"
+  section="Characters"
+  filters={pagefindFilters(world, char)}
+  canon={d.canon?.classification}
+  visibility={d.visibility}
+  spoilerFrom={d.spoilerFrom}
+  placeholder={d.placeholder}
+  stub={d.stub}
+  libraryLayer={false}
+>
+  <CharacterInfobox slot="aside" char={char} />
+
+  {
+    !hasAnyContent && (
+      <p class="stub-note">This character article has structured facts only (see the infobox). No written sections have been added yet. Information that is unknown is left blank rather than guessed.</p>
+    )
+  }
+
+  {hasBody && <div class="prose"><Content /></div>}
+
+  {
+    (eraText.length > 0 || eras.length > 1) && (
+      <Section id="eras" title="Eras and alternate appearances">
+        <p class="muted">Each era keeps its own occupation, affiliation, appearance and abilities. Older eras are never overwritten by newer information.</p>
+        {eras.map((e) => {
+          const ord = spoilerOrd(world, e);
+          return (
+            <SpoilerGate data={e}>
+              <div class:list={['era-block', { 'is-current': e.id === world.currentEra(char)?.id }]}>
+                <h3>
+                  {e.label ?? labelFor(tax.eraTypes, e.type)}
+                  {e.id === world.currentEra(char)?.id && <span class="badge badge--plain">Current</span>}
+                  <Badges canon={e.canon?.classification} />
+                </h3>
+                {e.summary && <Markdown text={e.summary} />}
+                <dl class="dl-inline">
+                  {e.age !== undefined && (<><dt>Age</dt><dd>{String(e.age)}</dd></>)}
+                  {e.occupation?.length > 0 && (<><dt>Occupation</dt><dd>{e.occupation.join(', ')}</dd></>)}
+                  {e.appearance && (<><dt>Appearance</dt><dd><Markdown text={e.appearance} inline /></dd></>)}
+                  {e.abilities && (<><dt>Abilities</dt><dd><Markdown text={e.abilities} inline /></dd></>)}
+                </dl>
+              </div>
+            </SpoilerGate>
+          );
+        })}
+      </Section>
+    )
+  }
+
+  {
+    famTable.length > 0 && (
+      <Section id="family" title="Family">
+        {famGraph && <Chart graph={famGraph} title={`Family tree of ${char.title}`} />}
+        <div class="table-wrap" style="margin-top:0.8rem">
+          <table class="dtable">
+            <thead><tr><th>Relation</th><th>Character</th><th>Record</th></tr></thead>
+            <tbody>
+              {famTable.map((r) => (
+                <tr>
+                  <td>{r.relation}</td>
+                  <td><EntityLink collection="characters" id={r.id} /></td>
+                  <td>{r.relationship && <a href={url(r.relationship.path)}>Relationship record</a>}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="muted"><a href={`${url('/relationships/trees/')}${char.id}/`}>Open the full family tree page</a></p>
+      </Section>
+    )
+  }
+
+  {
+    otherRels.length > 0 && (
+      <Section id="relationships" title="Relationships">
+        {ego && <Chart graph={ego} title={`Relationship chart for ${char.title}`} />}
+        <div class="table-wrap" style="margin-top:0.8rem">
+          <table class="dtable">
+            <thead><tr><th>With</th><th>Type</th><th>Status</th><th>Since</th><th>Record</th></tr></thead>
+            <tbody>
+              {otherRels.map((r) => (
+                <tr>
+                  <td>
+                    {r.data.participants.filter((p: any) => p.character !== char.id).map((p: any, i: number) => (
+                      <>{i > 0 && ', '}<EntityLink collection="characters" id={p.character} />{p.role && <span class="muted"> ({p.role})</span>}</>
+                    ))}
+                  </td>
+                  <td>{labelFor(tax.relationshipTypes, r.data.type)}{r.data.subtype ? ` · ${r.data.subtype}` : ''}</td>
+                  <td>{labelFor(tax.relationshipStatuses, r.data.status)}</td>
+                  <td>{r.data.firstEstablished ? <EpChip ref={r.data.firstEstablished} /> : <span class="muted">unrecorded</span>}</td>
+                  <td><a href={url(r.path)}>Details</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </Section>
+    )
+  }
+
+  {
+    knowledge.length > 0 && (
+      <Section id="knowledge" title="Character knowledge">
+        <p class="muted">What this character knows. This is separate from what the encyclopedia knows.</p>
+        <ul class="rowlist">
+          {knowledge.map((k) => (
+            <li>
+              <span class="rowlist__lead">{k.data.learned?.episode && <EpChip ref={k.data.learned.episode} />}</span>
+              <div>
+                <SpoilerGate data={k.data}>
+                  <span class="rowlist__title">{k.data.topic}</span>
+                  {k.data.knows?.length > 0 && <p><strong>Knows:</strong> {k.data.knows.join('; ')}</p>}
+                  {k.data.doesNotKnow?.length > 0 && <p><strong>Does not know:</strong> {k.data.doesNotKnow.join('; ')}</p>}
+                  {k.data.learned?.how && <p><strong>Learned how:</strong> {k.data.learned.how}</p>}
+                </SpoilerGate>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <p class="muted"><a href={`${url('/archives/knowledge/')}`}>All knowledge records</a></p>
+      </Section>
+    )
+  }
+
+  {
+    appearances.length > 0 && (
+      <Section id="episode-appearances" title="Episode appearances">
+        <ul class="rowlist">
+          {appearances.map((e) => (
+            <li>
+              <span class="rowlist__lead"><EpChip ref={e.data.kind === 'episode' ? `S${e.data.season}E${e.data.episode}` : e.id} /></span>
+              <div>
+                <a class="rowlist__title" href={url(e.path)}>{e.title}</a>
+                {e.data.introductions?.some((i: any) => i.character === char.id) && <span class="badge badge--plain" style="margin-left:.5rem">Introduced</span>}
+              </div>
+            </li>
+          ))}
+        </ul>
+      </Section>
+    )
+  }
+
+  {
+    d.notableMoments?.length > 0 && (
+      <Section id="notable-moments" title="Notable moments">
+        <ul class="rowlist">
+          {d.notableMoments.map((m: any) => (
+            <li>
+              <span class="rowlist__lead">{m.episode && <EpChip ref={m.episode} />}</span>
+              <div>
+                <span class="rowlist__title">{m.title}</span>
+                {m.text && <Markdown text={m.text} />}
+                <Badges canon={m.canon?.classification} />
+              </div>
+            </li>
+          ))}
+        </ul>
+      </Section>
+    )
+  }
+
+  {
+    d.trivia?.length > 0 && (
+      <Section id="trivia" title="Trivia">
+        <ul>{d.trivia.map((t: string) => <li><Markdown text={t} inline /></li>)}</ul>
+      </Section>
+    )
+  }
+
+  <Section id="gallery" title="Gallery">
+    <Gallery images={gallery} label="Artwork pending" />
+  </Section>
+
+  <References sources={refs} />
+  <RelatedArticles entry={char} />
+</ArticleShell>

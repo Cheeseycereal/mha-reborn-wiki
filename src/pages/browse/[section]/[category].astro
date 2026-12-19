@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/article/Breadcrumbs.astro';
+import EntityCard from '../../../components/ui/EntityCard.astro';
+import { getWorld, SECTIONS } from '../../../lib/world';
+
+export async function getStaticPaths() {
+  const world = await getWorld();
+  // Categories that point at one article or a custom page link there directly; if that article does not exist yet, fall back to an (empty) category page.
+  return SECTIONS.flatMap((s) =>
+    s.categories.filter((c) => !c.href && !(c.entry && world.get(c.entry.collection, c.entry.id))).map((c) => ({ params: { section: s.slug, category: c.slug } })),
+  );
+}
+const world = await getWorld();
+const section = SECTIONS.find((s) => s.slug === Astro.params.section)!;
+const cat = section.categories.find((c) => c.slug === Astro.params.category)!;
+const list = world.categoryEntries(cat);
+---
+
+<BaseLayout title={`${cat.label} · ${section.label}`} description={cat.description}>
+  <Breadcrumbs items={[{ label: section.label, href: section.home }, { label: cat.label }]} />
+  <header class="page-head">
+    <h1>{cat.label}</h1>
+    {cat.description && <p>{cat.description}</p>}
+    <p class="muted">{list.length} {list.length === 1 ? 'article' : 'articles'}</p>
+  </header>
+  {
+    list.length === 0 ? (
+      <p class="empty">Nothing is filed under this category yet. Articles appear here automatically when their fields match (see <code>src/data/categories.json</code>).</p>
+    ) : (
+      <div class="grid">{list.map((e) => <EntityCard entry={e} />)}</div>
+    )
+  }
+</BaseLayout>

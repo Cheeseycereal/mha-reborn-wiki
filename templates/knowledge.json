@@ -1,0 +1,11 @@
+{
+  "id": "{{id}}",
+  "character": "{{arg1}}",
+  "topic": "{{title}}",
+  "learned": { "how": "" },
+  "knows": [],
+  "doesNotKnow": [],
+  "hasShared": "unknown",
+  "sharedWith": [],
+  "libraryAudienceKnows": "unknown"
+}

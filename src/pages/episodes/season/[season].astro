@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/article/Breadcrumbs.astro';
+import EpChip from '../../../components/ui/EpChip.astro';
+import Badges from '../../../components/ui/Badges.astro';
+import { getWorld } from '../../../lib/world';
+import { romanNumeral } from '../../../lib/collections';
+import { labelFor } from '../../../lib/format';
+import { url } from '../../../lib/url';
+import tax from '../../../data/taxonomies.json';
+
+export async function getStaticPaths() {
+  const world = await getWorld();
+  const seasons = new Set<number>([1, 2, 3, ...world.seasons]);
+  return [...seasons].sort((a, b) => a - b).map((s) => ({ params: { season: String(s) } }));
+}
+const world = await getWorld();
+const season = Number(Astro.params.season);
+const eps = world.seasonEpisodes(season);
+---
+
+<BaseLayout title={`Season ${romanNumeral(season)}`}>
+  <Breadcrumbs items={[{ label: 'Episodes and Media', href: '/episodes/' }, { label: `Season ${romanNumeral(season)}` }]} />
+  <header class="page-head">
+    <h1>Season {romanNumeral(season)}</h1>
+    <p class="muted">{eps.length} {eps.length === 1 ? 'episode' : 'episodes'} documented.</p>
+  </header>
+  {
+    eps.length === 0 ? (
+      <p class="empty">No Season {romanNumeral(season)} episodes have been documented yet. Add one with <code>npm run new episode</code>.</p>
+    ) : (
+      <ul class="rowlist">
+        {eps.map((e) => (
+          <li>
+            <span class="rowlist__lead"><EpChip ref={`S${e.data.season}E${e.data.episode}`} /></span>
+            <div>
+              <a class="rowlist__title" href={url(e.path)}>{e.title}</a>
+              <Badges placeholder={e.data.placeholder} stub={e.data.stub} />
+              {e.data.status && <span class="muted"> · {labelFor(tax.episodeStatuses, e.data.status)}</span>}
+              {e.data.summary && <p class="muted">{e.data.summary}</p>}
+            </div>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+</BaseLayout>

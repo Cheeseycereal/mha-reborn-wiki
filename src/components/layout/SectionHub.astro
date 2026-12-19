@@ -1,0 +1,32 @@
+---
+/** Landing page for a section of categories.json: description, category tiles, and the newest articles. */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../article/Breadcrumbs.astro';
+import { getWorld, SECTIONS } from '../../lib/world';
+
+interface Props {
+  slug: string;
+}
+const { slug } = Astro.props;
+const world = await getWorld();
+const section = SECTIONS.find((s) => s.slug === slug)!;
+---
+
+<BaseLayout title={section.label} description={section.description}>
+  <Breadcrumbs items={[{ label: section.label }]} />
+  <header class="page-head">
+    <h1>{section.label}</h1>
+    <p>{section.description}</p>
+  </header>
+  <div class="cat-grid">
+    {
+      section.categories.map((cat) => (
+        <a class="cat-card" href={world.categoryHref(section, cat)}>
+          <div class="cat-card__head"><h3>{cat.label}</h3><span class="cat-card__code">{section.code}</span></div>
+          {cat.description && <p>{cat.description}</p>}
+          <span class="cat-card__count">{cat.href ? 'Index page' : `${world.categoryCount(cat)} ${world.categoryCount(cat) === 1 ? 'article' : 'articles'}`}</span>
+        </a>
+      ))}
+  </div>
+  <slot />
+</BaseLayout>

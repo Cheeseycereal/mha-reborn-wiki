@@ -1,0 +1,177 @@
+{
+  "$ref": "#/definitions/timeline",
+  "definitions": {
+    "timeline": {
+      "type": "object",
+      "properties": {
+        "summary": {
+          "type": "string",
+          "description": "One or two sentences. Used for cards, search excerpts and exports."
+        },
+        "visibility": {
+          "type": "string",
+          "enum": [
+            "public",
+            "spoiler",
+            "creator-only"
+          ],
+          "default": "public"
+        },
+        "spoilerFrom": {
+          "type": "string",
+          "pattern": "^(?:[sS]\\d{1,2}[eE]\\d{1,3}|[a-z0-9]+(?:-[a-z0-9]+)*)$",
+          "description": "Reader spoiler filter hides this until the reader has reached this episode"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "description": "id of a record in the \"sources\" collection"
+              },
+              "lines": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "string",
+                    "number"
+                  ]
+                },
+                "description": "Original source line ranges, e.g. [\"1204-1260\", \"1302\"]"
+              },
+              "episode": {
+                "type": "string",
+                "pattern": "^(?:[sS]\\d{1,2}[eE]\\d{1,3}|[a-z0-9]+(?:-[a-z0-9]+)*)$"
+              },
+              "note": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "source"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": []
+        },
+        "created": {
+          "type": "string"
+        },
+        "updated": {
+          "type": "string"
+        },
+        "placeholder": {
+          "type": "boolean",
+          "default": false,
+          "description": "TRUE for demonstration data. `npm run placeholders:remove` deletes every placeholder record."
+        },
+        "stub": {
+          "type": "boolean",
+          "default": false,
+          "description": "Marks an article that exists structurally but has no real content yet"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^tl-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "title": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "order": {
+          "type": "number",
+          "description": "Relative sort position. Only the ordering matters; it is NOT a calendar year."
+        },
+        "when": {
+          "type": "object",
+          "properties": {
+            "label": {
+              "type": "string",
+              "description": "Human-readable timing, e.g. \"Before the entrance exam\""
+            },
+            "era": {
+              "type": "string",
+              "enum": [
+                "childhood",
+                "student",
+                "original-series",
+                "early-career",
+                "reborn",
+                "future",
+                "other"
+              ]
+            },
+            "episode": {
+              "type": "string",
+              "pattern": "^(?:[sS]\\d{1,2}[eE]\\d{1,3}|[a-z0-9]+(?:-[a-z0-9]+)*)$"
+            },
+            "date": {
+              "type": "string",
+              "description": "ONLY when an in-universe date is explicitly established"
+            }
+          },
+          "additionalProperties": false,
+          "default": {}
+        },
+        "after": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "default": [],
+          "description": "Timeline ids that must come before this event. Validated against `order` and dates."
+        },
+        "characters": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "default": []
+        },
+        "locations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "default": []
+        },
+        "classification": {
+          "type": "string",
+          "enum": [
+            "story-canon",
+            "creator-confirmed",
+            "future-canon",
+            "planned",
+            "hypothetical",
+            "unconfirmed",
+            "in-universe-rumor",
+            "retconned"
+          ],
+          "default": "story-canon"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "order"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

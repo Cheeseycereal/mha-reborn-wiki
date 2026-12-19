@@ -1,0 +1,226 @@
+[
+  {
+    "id": "tl-origins-and-admission",
+    "title": "Origins and admission",
+    "description": "Season I ends before the first day at U.A.",
+    "order": 10,
+    "when": {
+      "episode": "S1E16",
+      "label": "Season I ends before the first day at U.A.",
+      "era": "reborn"
+    },
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "tl-first-day-of-school",
+    "title": "First day of school",
+    "description": "Class introductions and friendships.",
+    "order": 20,
+    "when": {
+      "episode": "S2E1",
+      "label": "Class introductions and friendships.",
+      "era": "reborn"
+    },
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "tl-usj",
+    "title": "USJ",
+    "description": "USJ storyline.",
+    "order": 30,
+    "when": {
+      "episode": "S2E9",
+      "label": "USJ storyline.",
+      "era": "reborn"
+    },
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "tl-sports-festival",
+    "title": "Sports Festival",
+    "description": "Festival competition begins.",
+    "order": 40,
+    "when": {
+      "episode": "S2E12",
+      "label": "Festival competition begins.",
+      "era": "reborn"
+    },
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "tl-internships",
+    "title": "Internships",
+    "description": "First agency placements.",
+    "order": 50,
+    "when": {
+      "episode": "S2E21",
+      "label": "First agency placements.",
+      "era": "reborn"
+    },
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "tl-season-ii-conclusion",
+    "title": "Season II conclusion",
+    "description": "School year transitions toward summer.",
+    "order": 60,
+    "when": {
+      "episode": "S2E25",
+      "label": "School year transitions toward summer.",
+      "era": "reborn"
+    },
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "tl-city-of-tomorrow",
+    "title": "City of Tomorrow",
+    "description": "Feature film between Seasons II and III.",
+    "order": 65,
+    "when": {
+      "episode": "city-of-tomorrow",
+      "label": "Feature film between Seasons II and III.",
+      "era": "reborn"
+    },
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "tl-training-camp",
+    "title": "Training camp",
+    "description": "Season III opens.",
+    "order": 70,
+    "when": {
+      "episode": "S3E1",
+      "label": "Season III opens.",
+      "era": "reborn"
+    },
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "tl-kidnapping-an-heiress",
+    "title": "Kidnapping an Heiress",
+    "description": "The abduction crisis.",
+    "order": 80,
+    "when": {
+      "episode": "S3E2",
+      "label": "The abduction crisis.",
+      "era": "reborn"
+    },
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "tl-licensing-examinations",
+    "title": "Licensing examinations",
+    "description": "Support and Hero exams.",
+    "order": 90,
+    "when": {
+      "episode": "S3E9",
+      "label": "Support and Hero exams.",
+      "era": "reborn"
+    },
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "tl-i-bite",
+    "title": "I BITE",
+    "description": "Autumn mini-arc begins.",
+    "order": 100,
+    "when": {
+      "episode": "S3E12",
+      "label": "Autumn mini-arc begins.",
+      "era": "reborn"
+    },
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "tl-harinomiya-estate",
+    "title": "Harinomiya estate",
+    "description": "Umiko meets Suiya.",
+    "order": 110,
+    "when": {
+      "episode": "S3E15",
+      "label": "Umiko meets Suiya.",
+      "era": "reborn"
+    },
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "tl-applications",
+    "title": "Applications",
+    "description": "Practicum applications submitted.",
+    "order": 120,
+    "when": {
+      "episode": "S3E16",
+      "label": "Practicum applications submitted.",
+      "era": "reborn"
+    },
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  },
+  {
+    "id": "tl-practicum-day-one",
+    "title": "Practicum day one",
+    "description": "Current completed checkpoint, ending after Scene 43.",
+    "order": 130,
+    "when": {
+      "episode": "S3E17",
+      "label": "Current completed checkpoint, ending after Scene 43.",
+      "era": "reborn"
+    },
+    "sources": [
+      {
+        "source": "src-continuity-index"
+      }
+    ]
+  }
+]

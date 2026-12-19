@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/article/Breadcrumbs.astro';
+import { labelFor } from '../lib/format';
+import site from '../data/site.json';
+import tax from '../data/taxonomies.json';
+---
+
+<BaseLayout title="About and canon policy">
+  <Breadcrumbs items={[{ label: 'About and canon policy' }]} />
+  <header class="page-head"><h1>About this encyclopedia</h1><p>{site.tagline}</p></header>
+  <div class="prose">
+    {site.intro.map((p) => <p>{p}</p>)}
+    <p>Created and maintained by {site.creator}.</p>
+    <h2>Fan project disclaimer</h2>
+    <p>{site.disclaimer}</p>
+    <h2>Canon policy</h2>
+    <p>Every fact can carry one of these classifications. Speculation is never promoted automatically, and corrected information is kept as history rather than deleted.</p>
+    <dl class="dl-inline">
+      {(tax.canon as any[]).map((c) => (<><dt><span class="badge" data-tone={c.tone}>{c.label}</span></dt><dd>{c.description ?? ''}</dd></>))}
+    </dl>
+    <h2>Spoilers</h2>
+    <p>{site.spoilerNotice}</p>
+    <p>Material that the creator wants kept private is not part of this site at all. It lives outside the public repository and is excluded from every public build, search index and export.</p>
+    <h2>Machine-readable data</h2>
+    <p>Every article is available as clean HTML, and the same information is published as Markdown and JSON under <a href="../exports/">exports</a>, with an <a href="../llms.txt">llms.txt</a> guide for AI assistants.</p>
+  </div>
+</BaseLayout>

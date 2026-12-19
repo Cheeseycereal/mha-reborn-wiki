@@ -1,0 +1,44 @@
+---
+import Art from '../ui/Art.astro';
+import { url } from '../../lib/url';
+
+interface Props {
+  images: { src?: string; alt?: string; caption?: string; credit?: string; pending?: boolean; kind?: string; era?: string }[];
+  /** Show a placeholder tile when there are no images yet */
+  showEmpty?: boolean;
+  label?: string;
+}
+const { images, showEmpty = true, label = 'Artwork pending' } = Astro.props;
+---
+
+{
+  images.length > 0 ? (
+    <div class="gallery">
+      {images.map((img) => (
+        <figure>
+          {img.src && !img.pending ? (
+            <a href={url(img.src)} data-lightbox data-alt={img.alt} data-caption={img.caption}>
+              <img src={url(img.src)} alt={img.alt ?? ''} loading="lazy" decoding="async" />
+            </a>
+          ) : (
+            <Art image={img} label={label} code="PENDING" ratio="1 / 1" />
+          )}
+          {(img.caption || img.credit) && (
+            <figcaption>
+              {img.caption}
+              {img.credit && <span class="muted"> · {img.credit}</span>}
+            </figcaption>
+          )}
+        </figure>
+      ))}
+    </div>
+  ) : (
+    showEmpty && (
+      <div class="gallery">
+        <figure>
+          <Art label="No artwork supplied yet" code="GALLERY" ratio="1 / 1" />
+        </figure>
+      </div>
+    )
+  )
+}

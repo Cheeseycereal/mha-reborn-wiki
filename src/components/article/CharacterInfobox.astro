@@ -1,0 +1,133 @@
+---
+/**
+ * Character infobox. Common facts are shown once; era-specific facts (hero name, occupation, affiliation, school,
+ * Quirk, status…) are shown per era, with tabs when there is more than one. Missing values are simply skipped.
+ */
+import Infobox, { type InfoRow, type InfoItem } from './Infobox.astro';
+import { getWorld, type Entry } from '../../lib/world';
+import { formatBirthday, labelFor, escapeHtml } from '../../lib/format';
+import { spoilerOrd } from '../../lib/spoiler';
+import { url } from '../../lib/url';
+import tax from '../../data/taxonomies.json';
+
+interface Props {
+  char: Entry;
+}
+const { char } = Astro.props;
+const world = await getWorld();
+const d = char.data;
+const unc = new Set<string>(d.unconfirmed ?? []);
+const eras: any[] = d.eras ?? [];
+const cur = world.currentEra(char);
+const link = (e?: Entry): InfoItem[] => (e ? [{ text: e.title, href: e.path }] : []);
+
+const baseRows: InfoRow[] = [
+  { label: 'Full name', text: d.name },
+  {
+    label: 'Japanese name',
+    html: d.nameJa ? `<span lang="ja">${escapeHtml(d.nameJa)}</span>${d.nameReading ? ` (${escapeHtml(d.nameReading)})` : ''}` : undefined,
+    text: !d.nameJa && d.nameReading ? d.nameReading : undefined,
+    unconfirmed: unc.has('nameJa'),
+  },
+  { label: 'Nicknames', items: (d.nicknames ?? []).map((n: string) => ({ text: n })) },
+  { label: 'Birthday', text: formatBirthday(d.birthday), unconfirmed: unc.has('birthday') },
+  { label: 'Pronouns', text: d.pronouns, unconfirmed: unc.has('pronouns') },
+  { label: 'Nationality', text: d.nationality, unconfirmed: unc.has('nationality') },
+  { label: 'Heritage', text: d.heritage, unconfirmed: unc.has('heritage') },
+  { label: 'Generation', text: labelFor(tax.generations, d.generation) },
+];
+
+function eraRows(era: any): InfoRow[] {
+  const p = world.profile(char, era.id);
+  return [
+    { label: 'Hero name', text: era.heroName, unconfirmed: unc.has('heroName') },
+    { label: 'Villain name', text: era.villainName },
+    { label: 'Age', text: era.age !== undefined ? String(era.age) : undefined, unconfirmed: unc.has('age') },
+    { label: 'Occupation', items: (era.occupation ?? []).map((t: string) => ({ text: t })) },
+    { label: 'Affiliation', items: p.affiliations.map((a) => ({ text: a.label, href: a.entry?.path, note: [a.role, a.department?.title].filter(Boolean).join(', ') || undefined })) },
+    { label: 'School', items: link(p.academy) },
+    { label: 'Department', items: link(p.department) },
+    { label: 'Class', items: link(p.classEntry) },
+    { label: 'Quirk', items: p.quirks.map((q) => ({ text: q.name, href: q.entry?.path })), text: p.quirkNotes, unconfirmed: unc.has('quirk') },
+    { label: 'Status', text: labelFor(tax.characterStatuses, era.status) },
+  ].filter((r: InfoRow) => r.text || r.html || r.items?.length);
+}
+
+const first = world.firstAppearance(char);
+const latest = world.latestAppearance(char);
+const epItem = (e?: Entry): InfoItem[] => (e ? [{ text: `${world.epLabel(e)}: ${e.title}`, href: e.path }] : []);
+const tailRows: InfoRow[] = [
+  { label: 'First appearance', items: epItem(first) },
+  { label: 'Latest appearance', items: epItem(latest) },
+  { label: 'Narrative role', text: d.narrativeRole },
+];
+const eraLabel = (e: any) => e.label ?? labelFor(tax.eraTypes, e.type);
+const multi = eras.length > 1;
+---
+
+<Infobox
+  title={char.title}
+  tag={labelFor(tax.generations, d.generation) || 'Character'}
+  image={d.image ?? cur?.image}
+  artLabel="Character artwork pending"
+  artCode="CHARACTER"
+  rows={baseRows}
+  footer={`REB / CH / ${char.id}`}
+>
+  {
+    multi && (
+      <div class="infobox__tabs js-only" role="tablist" aria-label="Eras" data-era-tabs data-pagefind-ignore>
+        {eras.map((e) => (
+          <button type="button" role="tab" data-era-tab={e.id} aria-selected={e.id === cur?.id}>{eraLabel(e)}</button>
+        ))}
+      </div>
+    )
+  }
+  {
+    eras.map((e) => {
+      const rows = eraRows(e);
+      const ord = spoilerOrd(world, e);
+      return (
+        rows.length > 0 && (
+          <div class="infobox__era" data-era-panel={e.id} data-spoiler-ord={ord} data-covered={ord !== undefined ? 'false' : undefined}>
+            {multi && <p class="infobox__era-title">{eraLabel(e)}</p>}
+            <dl>
+              {rows.map((r) => (
+                <div class="infobox__row">
+                  <dt>{r.label}</dt>
+                  <dd>
+                    {r.text && <span>{r.text}</span>}
+                    {r.items && r.items.length > 0 && (
+                      <ul>
+                        {r.items.map((i) => (
+                          <li>
+                            {i.href ? <a href={url(i.href)}>{i.text}</a> : <span>{i.text}</span>}
+                            {i.note && <span class="muted"> · {i.note}</span>}
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                    {r.unconfirmed && <span class="tag-unconfirmed">unconfirmed</span>}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        )
+      );
+    })
+  }
+  <dl>
+    {
+      tailRows.filter((r) => r.text || r.items?.length).map((r) => (
+        <div class="infobox__row">
+          <dt>{r.label}</dt>
+          <dd>
+            {r.text && <span>{r.text}</span>}
+            {r.items?.map((i) => <div>{i.href ? <a href={url(i.href)}>{i.text}</a> : i.text}</div>)}
+          </dd>
+        </div>
+      ))
+    }
+  </dl>
+</Infobox>
