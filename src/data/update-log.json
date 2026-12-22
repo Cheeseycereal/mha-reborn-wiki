@@ -46,5 +46,20 @@
       "characters:kagero-shishino",
       "characters:rei-kocho"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "content",
+    "title": "S3E23 checkpoint: S3E18–S3E23 added",
+    "summary": "Added episodes S3E18 to S3E23 with scene breakdowns and source locators, the Season III intermission, new characters (Nagisa Minazuki, Denpa Konran, Mayu Orihata), Quirks (Equilibrium, Interference, Cocoon, Reversal), canon facts, knowledge and open threads. GIVE ME STRENGTH is now completed. Creator-only material was not published.",
+    "affected": [
+      "episodes:s03e18-in-sickness-and-in-health",
+      "episodes:s03e19-money-trees",
+      "episodes:s03e20-dollhouse",
+      "episodes:s03e21-all-falls-down",
+      "episodes:s03e22-gravity",
+      "episodes:s03e23-zero-gravity",
+      "arcs:give-me-strength"
+    ]
   }
 ]

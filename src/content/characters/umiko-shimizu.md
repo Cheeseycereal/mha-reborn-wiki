@@ -7,8 +7,8 @@ generation: "reborn"
 birthday: "07-07"
 summary: "Quiet, observant Class 1-A student and heiress. Enjoys aquatic rescue work; family expectations complicate her ambitions."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 5, "internship": "Shoto", "licenseStatus": "Individual final result not published", "practicum": "Aquatic Rescue Administration and Water Infrastructure", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "Suigetsu", "quirks": ["liquid-control"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 6"}, {"source": "src-roster-development-branch", "lines": ["599-943"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}], "appearance": "Long icy blue-white curls, elaborate braids and a high ponytail; gold hair ornaments, pointed ears."}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 6"}, {"source": "src-roster-development-branch", "lines": ["599-943"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}]
-updated: "2026-12-18"
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 6"}, {"source": "src-roster-development-branch", "lines": ["599-943"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}]
+updated: "2026-12-22"
 ---
 
 Quiet, observant Class 1-A student and heiress. Enjoys aquatic rescue work; family expectations complicate her ambitions.
@@ -34,3 +34,9 @@ Reserved and shy rather than intimidating; loves blue, cute things and orcas. He
 Flowing, elegant water-inspired clothing and gold accents.
 
 Artwork is supplied separately by the Creator.
+
+## Season III developments (S3E18–S3E23)
+
+- **S3E20:** Learns from Suiya about Gōsui's scandal and that she was originally promised to Gōsui. Both say what they wanted: aquatic rescue for her and art for him, and neither blames the other.
+- **S3E21–S3E22:** Suiya's first concern is her when the exhibition erupts. She leads her own rescues.
+- **S3E23:** Notices adjacent containers of water behaving independently, recognizes the masked Miharu and says her name before Suiya, rejects other people deciding her future and chooses rescue. She forms a battle partnership with Haruki against Undertow. She keeps authority over her relationships and no marriage is settled.

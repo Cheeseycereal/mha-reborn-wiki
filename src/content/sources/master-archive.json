@@ -262,5 +262,31 @@
     "covers": "Class 1-A and 1-B development, character designs, staff, company affiliations, movie and arc proposals, Practicum, PATCHKIT.",
     "description": "Supplemental historical planning conversation; not an episode transcript. Direct Creator approvals and newer master/index corrections determine canon. Raw planning text is not published.",
     "sources": []
+  },
+  {
+    "id": "src-master-archive-s3e23",
+    "title": "REBORN master archive — S3E23 complete",
+    "kind": "transcript",
+    "filename": "REBORN_S3E23_Master_Archive.txt",
+    "lineCount": 989423,
+    "covers": "The S3E17 archive plus Source 32 (S3E18–S3E23, post-season material). Source 32 line numbers are the master physical line minus 886,808.",
+    "description": "Cumulative archive at the S3E23 checkpoint. Physical line addresses for S3E18–S3E23 refer to this file. Raw transcripts are not published."
+  },
+  {
+    "id": "src-continuity-index-s3e23",
+    "title": "REBORN cumulative continuity index — S3E23 complete",
+    "kind": "continuity-index",
+    "filename": "REBORN_S3E23_Continuity_Index.txt",
+    "lineCount": 3290,
+    "covers": "S3E23 checkpoint, Source 32 scene headings and locators, handoff, historical episode maps and corrections.",
+    "description": "The index is a private reference and is not published."
+  },
+  {
+    "id": "src-savepoint-s3e23",
+    "title": "REBORN private savepoint — S3E23",
+    "kind": "other",
+    "filename": "REBORN_S3E23_Savepoint.txt",
+    "covers": "Season III closing state, handoff and resume instructions as of 22 Dec 2026.",
+    "description": "Private savepoint. Only story-state facts already shown in episodes are used on the public site."
   }
 ]

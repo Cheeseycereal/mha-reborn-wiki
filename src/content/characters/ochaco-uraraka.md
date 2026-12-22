@@ -1,13 +1,13 @@
 ---
-canon: {"classification":"creator-confirmed"}
+canon: {"classification": "creator-confirmed"}
 name: "Ochaco Uraraka"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
 summary: "Professional hero; the adult relationship with Izuku is complicated and not a conventional marriage."
-eras: [{"id":"current","type":"reborn","label":"REBORN era","current":true,"status":"active","occupation":[],"affiliations":[],"heroName":"Uravity","quirks":["zero-gravity"],"sources":[{"source":"src-continuity-index"}]}]
-sources: [{"source":"src-continuity-index"},{"source":"src-mha-epilogue"}]
-updated: "2026-12-18"
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "heroName": "Uravity", "quirks": ["zero-gravity"], "sources": [{"source": "src-continuity-index"}]}]
+sources: [{"source": "src-continuity-index"}, {"source": "src-mha-epilogue"}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}]
+updated: "2026-12-22"
 ---
 
 Professional hero; the adult relationship with Izuku is complicated and not a conventional marriage.
@@ -19,3 +19,7 @@ Zero Gravity is listed in the REBORN Quirk roster.
 ## Original MHA background
 
 The original epilogue depicts Uravity working on child-oriented Quirk counseling alongside other former classmates. This published franchise background is not an assertion about AU relationship status.
+
+## Season III developments (S3E18–S3E23)
+
+- **S3E23:** Arrives as Uravity, buys evacuation time with Zero Gravity, joins Aaliyah in an extended combined sequence and clears obstructions during the finale.
