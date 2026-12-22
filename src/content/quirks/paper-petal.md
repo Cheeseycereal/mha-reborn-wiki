@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Paper Petal"
 kind: "quirk"
 classification: "unclassified"
-summary: "Paper Petal is listed in the REBORN Quirk roster."
+summary: "Produces short-lived lightweight paper shapes; cannot carry significant weight."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 35"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Produces short-lived lightweight paper shapes; cannot carry significant weight."
 ---
 
-Paper Petal is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Produces short-lived lightweight paper shapes; cannot carry significant weight.

@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Manifest"
 kind: "quirk"
 classification: "unclassified"
-summary: "Manifest is listed in the REBORN Quirk roster."
+summary: "Manifests characteristics of things he has eaten."
 sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Manifests characteristics of things he has eaten."
 ---
 
-Manifest is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Manifests characteristics of things he has eaten.

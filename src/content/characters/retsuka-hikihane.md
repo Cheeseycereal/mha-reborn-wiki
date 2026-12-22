@@ -6,13 +6,13 @@ nicknames: []
 roles: ["hero-student"]
 generation: "reborn"
 birthday: "08-22"
-summary: "Retsuka Hikihane is a hero student at Shiketsu."
+summary: "Hero Course student at Shiketsu High School with the Quirk Repulsive Charge. Personality inspiration: Runway by Stunna Girl; attitude rather than fashion."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "shiketsu-high-school", "class": "shiketsu-hero", "licenseStatus": "Failed — overall exam", "practicum": "Alternative Hero Licensing Program", "examStatus": "Proposed interschool remedial; not completed"}, "quirks": ["repulsive-charge"], "sources": [{"source": "src-character-roster", "note": "Shiketsu Hero Course, row 2"}]}]
 sources: [{"source": "src-character-roster", "note": "Shiketsu Hero Course, row 2"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Retsuka Hikihane is a hero student at Shiketsu.
+Hero Course student at Shiketsu High School with the Quirk Repulsive Charge. Personality inspiration: Runway by Stunna Girl; attitude rather than fashion.
 
 ## Education and placements
 
@@ -24,3 +24,13 @@ Retsuka Hikihane is a hero student at Shiketsu.
 ## Quirk
 
 Assigns artificial + or − polarity by touch to people, objects or herself
+
+## Personality
+
+Personality inspiration: Runway by Stunna Girl; attitude rather than fashion.
+
+## Physical appearance
+
+Vivid red hair.
+
+*Parts of this profile are still working drafts and may change.*

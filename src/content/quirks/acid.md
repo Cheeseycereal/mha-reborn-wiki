@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Acid"
 kind: "quirk"
 classification: "unclassified"
-summary: "Acid is listed in the REBORN Quirk roster."
+summary: "Secretes acid from the skin and controls its strength and viscosity."
 sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Secretes acid from the skin and controls its strength and viscosity."
 ---
 
-Acid is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Secretes acid from the skin and controls its strength and viscosity.

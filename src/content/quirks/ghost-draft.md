@@ -6,7 +6,7 @@ classification: "emitter"
 summary: "Projects life-size holographic blueprints of studied designs"
 mechanics: "Projects life-size holographic blueprints of studied designs"
 sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 5"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
 Projects life-size holographic blueprints of studied designs

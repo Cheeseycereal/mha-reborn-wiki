@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Hardening"
 kind: "quirk"
 classification: "unclassified"
-summary: "Hardening is listed in the REBORN Quirk roster."
+summary: "Hardens the user's body for offense and defense."
 sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Hardens the user's body for offense and defense."
 ---
 
-Hardening is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Hardens the user's body for offense and defense.

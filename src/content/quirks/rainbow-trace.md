@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Rainbow Trace"
 kind: "quirk"
 classification: "unclassified"
-summary: "Rainbow Trace is listed in the REBORN Quirk roster."
+summary: "Creates short-lived colorful ribbons of light; no physical effects."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 47"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Creates short-lived colorful ribbons of light; no physical effects."
 ---
 
-Rainbow Trace is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Creates short-lived colorful ribbons of light; no physical effects.

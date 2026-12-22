@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Float Marker"
 kind: "quirk"
 classification: "unclassified"
-summary: "Float Marker is listed in the REBORN Quirk roster."
+summary: "Creates small floating luminous markers on water; fades with time."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 20"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Creates small floating luminous markers on water; fades with time."
 ---
 
-Float Marker is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Creates small floating luminous markers on water; fades with time.

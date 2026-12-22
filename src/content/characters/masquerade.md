@@ -7,11 +7,11 @@ generation: "original"
 summary: "Independent antagonist whose Quirk creates visual distortions of nonliving objects."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "heroName": "Masquerade", "quirks": ["uncanny"], "sources": [{"source": "src-continuity-index"}]}]
 sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
 Independent antagonist whose Quirk creates visual distortions of nonliving objects.
 
 ## Quirk
 
-Uncanny is listed in the REBORN Quirk roster.
+**Uncanny:** Creates visual distortions of nonliving objects.

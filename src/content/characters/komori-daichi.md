@@ -5,13 +5,13 @@ nicknames: []
 roles: ["support-student"]
 generation: "reborn"
 birthday: "11-27"
-summary: "Komori Daichi is a support student at U.A.."
+summary: "Class 1-H Support Course student with the Quirk Cushion Body. Extremely friendly but very shy, gentle, soft-spoken and considerate."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "support-course", "class": "ua-support-1-h", "schoolYear": 1, "studentNumber": 18, "internship": "EveryStep Engineering", "licenseStatus": "Passed — confirmed", "practicum": "Ergonomics, Protective Materials and Accessible Equipment", "examStatus": "Approved placement; practicum ongoing"}, "quirks": ["cushion-body"], "sources": [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 19"}]}]
 sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 19"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Komori Daichi is a support student at U.A..
+Class 1-H Support Course student with the Quirk Cushion Body. Extremely friendly but very shy, gentle, soft-spoken and considerate.
 
 ## Education and placements
 
@@ -24,3 +24,18 @@ Komori Daichi is a support student at U.A..
 ## Quirk
 
 Changes elasticity/softness of body regions for shock absorption and ergonomic testing
+
+## Personality
+
+Extremely friendly but very shy, gentle, soft-spoken and considerate. Nervous presenting work; passionate about accessibility, ergonomics and comfortable wheelchairs. Nervous when presenting work and receiving feedback; sometimes worries he has done too much. Earned 98/100 for his accessibility assessment.
+
+## Physical appearance
+
+Peach-orange fluffy hair, round glasses, workshop overalls.
+
+## Support internship
+
+- **Host:** EveryStep Engineering
+- **Mentor:** Ayukawa Madoka (with Nanase Toki)
+- **Focus:** Accessibility and mobility equipment
+- **Learning goal:** Practice participatory design and confident presentation.

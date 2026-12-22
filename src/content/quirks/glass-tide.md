@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Glass Tide"
 kind: "quirk"
 classification: "heteromorph"
-summary: "Glass Tide is listed in the REBORN Quirk roster."
+summary: "Secretes moldable glasslike material that hardens for lenses, containers and protection; production tiring and large structures brittle."
 sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 16"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Secretes moldable glasslike material that hardens for lenses, containers and protection; production tiring and large structures brittle."
 ---
 
-Glass Tide is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Secretes moldable glasslike material that hardens for lenses, containers and protection; production tiring and large structures brittle.

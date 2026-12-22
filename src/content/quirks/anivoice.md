@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Anivoice"
 kind: "quirk"
 classification: "unclassified"
-summary: "Anivoice is listed in the REBORN Quirk roster."
+summary: "Communicates with animals and requests their cooperation."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 38"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Communicates with animals and requests their cooperation."
 ---
 
-Anivoice is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Communicates with animals and requests their cooperation.

@@ -5,13 +5,13 @@ nicknames: []
 roles: ["support-student"]
 generation: "reborn"
 birthday: "07-29"
-summary: "Aoyagi Minato is a support student at U.A.."
+summary: "Class 1-H Support Course student with the Quirk Bubblewrap. Sweet, gentle, considerate and approachable."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "support-course", "class": "ua-support-1-h", "schoolYear": 1, "studentNumber": 7, "internship": "Onomura Medical Systems", "licenseStatus": "Passed — confirmed", "practicum": "Protective Equipment and Impact Absorption", "examStatus": "Approved placement; practicum ongoing"}, "quirks": ["bubblewrap"], "sources": [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 8"}]}]
 sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 8"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Aoyagi Minato is a support student at U.A..
+Class 1-H Support Course student with the Quirk Bubblewrap. Sweet, gentle, considerate and approachable.
 
 ## Education and placements
 
@@ -24,3 +24,18 @@ Aoyagi Minato is a support student at U.A..
 ## Quirk
 
 Creates impact-absorbing bubbles
+
+## Personality
+
+Sweet, gentle, considerate and approachable. Curious but cautious around questionable ideas. Expressive when surprised, cautious around questionable ideas. Close friends with Akito.
+
+## Physical appearance
+
+Fluffy mint-green curls, freckles, glasses; sweet and gentle.
+
+## Support internship
+
+- **Host:** Onomura Medical Systems
+- **Mentor:** Fuyuno Kiyoka (with Arisawa Beni)
+- **Focus:** Medical equipment and impact protection
+- **Learning goal:** Gather user feedback for nonclinical cushioning mockups.

@@ -6,7 +6,7 @@ classification: "heteromorph"
 summary: "Born biomechanical, not manufactured"
 mechanics: "Born biomechanical, not manufactured"
 sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 3"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
 Born biomechanical, not manufactured

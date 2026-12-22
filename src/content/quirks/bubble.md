@@ -5,7 +5,7 @@ kind: "quirk"
 classification: "unclassified"
 summary: "Bubble is listed in the REBORN Quirk roster."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 50"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
 Bubble is listed in the REBORN Quirk roster.

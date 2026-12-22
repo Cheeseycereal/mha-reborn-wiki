@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Electrification"
 kind: "quirk"
 classification: "unclassified"
-summary: "Electrification is listed in the REBORN Quirk roster."
+summary: "Charges the user's body with electricity and discharges it."
 sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Charges the user's body with electricity and discharges it. Overuse temporarily short-circuits the user's brain."
 ---
 
-Electrification is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Charges the user's body with electricity and discharges it. Overuse temporarily short-circuits the user's brain.

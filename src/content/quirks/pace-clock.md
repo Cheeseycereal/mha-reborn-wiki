@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Pace Clock"
 kind: "quirk"
 classification: "unclassified"
-summary: "Pace Clock is listed in the REBORN Quirk roster."
+summary: "Perceives elapsed time accurately while concentrating; no time manipulation."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 32"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Perceives elapsed time accurately while concentrating; no time manipulation."
 ---
 
-Pace Clock is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Perceives elapsed time accurately while concentrating; no time manipulation.

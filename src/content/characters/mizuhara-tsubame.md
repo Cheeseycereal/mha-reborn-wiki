@@ -4,16 +4,26 @@ name: "Mizuhara Tsubame"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
-summary: "Mizuhara Tsubame (Musemark) is a working personnel entry for Phantom Thief. Screen appearance is not assumed."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:phantom-thief-agency"], "heroName": "Musemark", "quirks": ["memory-stamp"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 37"}]}]
+summary: "Musemark, sidekick at Phantom Thief's agency, handling incident documentation. Cheerful skeptic, obsessed with detective fiction, independent and competitive; refuses to agree for politeness."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:phantom-thief-agency"], "heroName": "Musemark", "quirks": ["memory-stamp"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 37"}], "age": 24, "appearance": "Swallow-like facial markings, burgundy twin buns, white-and-gold costume."}]
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 37"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Mizuhara Tsubame (Musemark) is a working personnel entry for Phantom Thief. Screen appearance is not assumed.
+Musemark, sidekick at Phantom Thief's agency, handling incident documentation. Cheerful skeptic, obsessed with detective fiction, independent and competitive; refuses to agree for politeness.
 
 ## Quirk
 
-Memory Stamp is listed in the REBORN Quirk roster.
+**Memory Stamp:** Creates a temporary visible icon for something she personally remembers.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Cheerful skeptic, obsessed with detective fiction, independent and competitive; refuses to agree for politeness.
+
+## Physical appearance
+
+Swallow-like facial markings, burgundy twin buns, white-and-gold costume.
+
+## Interns and connections
+
+Jouno; documentation, uncertainty and consent.

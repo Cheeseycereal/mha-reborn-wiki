@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Countmark"
 kind: "quirk"
 classification: "unclassified"
-summary: "Countmark is listed in the REBORN Quirk roster."
+summary: "Projects small visible counters over objects they have sorted; fades rapidly."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 18"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Projects small visible counters over objects they have sorted; fades rapidly."
 ---
 
-Countmark is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Projects small visible counters over objects they have sorted; fades rapidly.

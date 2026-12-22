@@ -31,6 +31,21 @@ Manipulates and assembles mechanical components. Loose parts are easier to work 
 
 Ririka’s resourcefulness with discarded mechanical components develops into an interest in affordable, accessible equipment. Her modular forearm framework is a preliminary concept; it challenges closed equipment ecosystems and prompts questions about repairability, interoperability and user autonomy. The project remains hers, even when she consults classmates. See the PATCHKIT worldbuilding article.
 
+## Personality
+
+Chaotic, enthusiastic, ambitious and inventive. Expressive, competitive, stubborn; can become defensive when frustrated. Talented but prone to overreaching. Competitive, stubborn, occasionally irritable and defensive. Genuinely talented; can overreach rather than being incompetent.
+
+## Physical appearance
+
+Pink braids, goggles; green jacket; chaotic inventor.
+
+## Support internship
+
+- **Host:** Lightly Labs
+- **Mentor:** Hatsume Mei (with Nishizaki Fumika)
+- **Focus:** Experimental support technology
+- **Learning goal:** Document iterations; distinguish exciting prototypes from dependable products.
+
 ## Season III developments (S3E18–S3E23)
 
 - **S3E18–S3E20:** Iterates on PATCHKIT, learning about adaptable configurations, cost and compatibility. She talks with Aaliyah about affordability, and with Reina about shared interfaces.

@@ -6,13 +6,13 @@ nicknames: []
 roles: ["hero-student"]
 generation: "reborn"
 birthday: "07-19"
-summary: "Kaimaru Makigai is a hero student at Shiketsu."
+summary: "Hero Course student at Shiketsu High School with the Quirk Nautilus."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "shiketsu-high-school", "class": "shiketsu-hero"}, "quirks": ["nautilus"], "sources": [{"source": "src-character-roster", "note": "Shiketsu Hero Course, row 5"}]}]
 sources: [{"source": "src-character-roster", "note": "Shiketsu Hero Course, row 5"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Kaimaru Makigai is a hero student at Shiketsu.
+Hero Course student at Shiketsu High School with the Quirk Nautilus.
 
 ## Education and placements
 

@@ -4,16 +4,26 @@ name: "Yoruoka Shizuru"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
-summary: "Yoruoka Shizuru (Lamplighter) is a working personnel entry for NightHide. Screen appearance is not assumed."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Senior sidekick"], "affiliations": ["agency:nighthide-agency"], "heroName": "Lamplighter", "quirks": ["dim-glow"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 42"}]}]
+summary: "Lamplighter, senior sidekick at NightHide's agency, handling victim assistance and liaison. Measured, candid, avid crossword solver, respects silence; refuses to shame people for mistakes."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Senior sidekick"], "affiliations": ["agency:nighthide-agency"], "heroName": "Lamplighter", "quirks": ["dim-glow"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 42"}], "age": 32, "appearance": "Dark violet skin, white hair, narrow yellow eyes, charcoal coat."}]
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 42"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Yoruoka Shizuru (Lamplighter) is a working personnel entry for NightHide. Screen appearance is not assumed.
+Lamplighter, senior sidekick at NightHide's agency, handling victim assistance and liaison. Measured, candid, avid crossword solver, respects silence; refuses to shame people for mistakes.
 
 ## Quirk
 
-Dim Glow is listed in the REBORN Quirk roster.
+**Dim Glow:** Creates a small adjustable glow; no mental influence.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Measured, candid, avid crossword solver, respects silence; refuses to shame people for mistakes.
+
+## Physical appearance
+
+Dark violet skin, white hair, narrow yellow eyes, charcoal coat.
+
+## Interns and connections
+
+Mio Utagawa; conditional supervised internship, consent and accountability.

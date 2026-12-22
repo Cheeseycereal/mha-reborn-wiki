@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Stone Pillow"
 kind: "quirk"
 classification: "unclassified"
-summary: "Stone Pillow is listed in the REBORN Quirk roster."
+summary: "Creates temporary padded stone-like supports for nonliving objects; limited volume."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 25"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Creates temporary padded stone-like supports for nonliving objects; limited volume."
 ---
 
-Stone Pillow is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Creates temporary padded stone-like supports for nonliving objects; limited volume.

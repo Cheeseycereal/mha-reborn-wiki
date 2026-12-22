@@ -4,16 +4,26 @@ name: "Amagasa Kairi"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
-summary: "Amagasa Kairi (Puddlejumper) is a working personnel entry for Froppy. Screen appearance is not assumed."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:froppy-agency"], "heroName": "Puddlejumper", "quirks": ["waterproof"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 19"}]}]
+summary: "Puddlejumper, sidekick at Froppy's agency, handling aquatic community liaison. Cheerful, literal-minded, birdwatcher, apologizes to furniture when bumping into it."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:froppy-agency"], "heroName": "Puddlejumper", "quirks": ["waterproof"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 19"}], "age": 27, "appearance": "Axolotl-like heteromorph, peach frills, blue-green skin, enormous yellow raincoat."}]
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 19"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Amagasa Kairi (Puddlejumper) is a working personnel entry for Froppy. Screen appearance is not assumed.
+Puddlejumper, sidekick at Froppy's agency, handling aquatic community liaison. Cheerful, literal-minded, birdwatcher, apologizes to furniture when bumping into it.
 
 ## Quirk
 
-Waterproof is listed in the REBORN Quirk roster.
+**Waterproof:** Temporarily repels water from touched nonliving fabric; small area only.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Cheerful, literal-minded, birdwatcher, apologizes to furniture when bumping into it.
+
+## Physical appearance
+
+Axolotl-like heteromorph, peach frills, blue-green skin, enormous yellow raincoat.
+
+## Interns and connections
+
+Kota Izumi; water safety awareness and community outreach; Froppy collaborates with Uravity.

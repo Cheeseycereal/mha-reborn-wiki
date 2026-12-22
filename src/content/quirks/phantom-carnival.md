@@ -3,11 +3,13 @@ canon: {"classification": "creator-confirmed"}
 name: "Phantom Carnival"
 kind: "quirk"
 classification: "unclassified"
-summary: "Phantom Carnival is listed in the REBORN Quirk roster."
+summary: "Manifests colorful cartoon-like supernatural creatures."
 sources: [{"source": "src-character-roster", "note": "Other Hero Schools, row 6"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Manifests colorful cartoon-like supernatural creatures."
+limitations: ["Forms destabilize if concentration falters."]
 ---
 
-Phantom Carnival is listed in the REBORN Quirk roster.
+Manifests colorful cartoon-like supernatural creatures.
 
-Users are linked from the character registry. Unspecified limits remain open.
+**Limits:** Forms destabilize if concentration falters.

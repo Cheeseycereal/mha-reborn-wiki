@@ -2,11 +2,11 @@
 canon: {"classification": "creator-confirmed"}
 name: "Drawstring"
 kind: "quirk"
-classification: "unclassified"
+classification: "heteromorph"
 summary: "Bow-themed Quirk"
 mechanics: "Bow-themed Quirk"
 sources: [{"source": "src-character-roster", "note": "Shiketsu Hero Course, row 3"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
 Bow-themed Quirk

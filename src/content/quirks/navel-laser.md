@@ -5,7 +5,7 @@ kind: "quirk"
 classification: "unclassified"
 summary: "Navel Laser is listed in the REBORN Quirk roster."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 46"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
 Navel Laser is listed in the REBORN Quirk roster.

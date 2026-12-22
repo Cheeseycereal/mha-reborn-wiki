@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Erasure"
 kind: "quirk"
 classification: "unclassified"
-summary: "Erasure is listed in the REBORN Quirk roster."
+summary: "Cancels the Quirk of anyone the user looks at until the user blinks."
 sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Cancels the Quirk of anyone the user looks at until the user blinks."
 ---
 
-Erasure is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Cancels the Quirk of anyone the user looks at until the user blinks.

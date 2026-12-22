@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Doorprint"
 kind: "quirk"
 classification: "unclassified"
-summary: "Doorprint is listed in the REBORN Quirk roster."
+summary: "Creates temporary luminous outlines indicating doors she has recently passed."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 10"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Creates temporary luminous outlines indicating doors she has recently passed."
 ---
 
-Doorprint is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Creates temporary luminous outlines indicating doors she has recently passed.

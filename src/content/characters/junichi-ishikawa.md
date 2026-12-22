@@ -23,7 +23,7 @@ Known as Jouno; curious and sociable member of the Core Five. His S3E17 conversa
 
 ## Quirk
 
-Synthesis is listed in the REBORN Quirk roster.
+**Synthesis:** Can suppress existing Quirk genes after prior contact and modify his own existing genes within the Quirk rules.
 
 ## Characterization
 
@@ -34,6 +34,18 @@ Curious, friendly, dorky, scientifically minded; his trust and boundaries become
 Japanese-inspired white layered garment with a black inner collar and broad sleeves.
 
 Artwork is supplied separately by the Creator.
+
+## Personality and habits
+
+Academically brilliant, cheerful, curious, silly and often socially oblivious. He loves biology, manga, aikido and reading, was largely homeschooled, and was raised by a hardworking single father who works in medicine. His Quirk emerged at around 13. He gets excited about strange scientific questions and happily joins Raiku's jokes, sometimes making an awkward moment worse without noticing. He is also a caring friend.
+
+## Physical appearance
+
+Warm fair skin, soft facial features, vibrant copper-orange fluffy layered hair, thick rounded bangs, outward-curving ends, prominent ahoge and two elongated face-framing strands tied near the ends with small orange ties. Small beauty marks beside nose; cheerful expressive smile with metallic braces. Hair can change color randomly due to unstable quirk; copper-orange is the reference design. Official art shows him smiling with closed eyes and flashing a peace sign in his U.A. uniform.
+
+## Costume details
+
+Traditional white kimono with black inner collar, overlapping lapels and wide flowing sleeves; thick white obi with decorative cord and two long tassels; black forearm wraps; voluminous ankle-length black hakama with deep structured pleats; white split-toe tabi socks and black-strapped sandals with dark wooden soles.
 
 ## Season III developments (S3E18–S3E23)
 

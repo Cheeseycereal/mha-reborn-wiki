@@ -6,13 +6,13 @@ nicknames: []
 roles: ["general-studies-student"]
 generation: "reborn"
 birthday: "12-18"
-summary: "Shizuka Mimori is a general studies student at U.A.."
+summary: "First-year General Studies student. Reserved, observant, independent, sarcastic; dislikes unnecessary drama; no particular desire to transfer to Hero Course."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "general-studies", "class": "ua-general-studies", "schoolYear": 1, "licenseStatus": "Separate departmental pathway", "practicum": "Regular education; individual departmental opportunities", "examStatus": "Separate educational path; not licensed practicum"}, "quirks": ["sound-pocket"], "sources": [{"source": "src-character-roster", "note": "General Studies, row 5"}]}]
 sources: [{"source": "src-character-roster", "note": "General Studies, row 5"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Shizuka Mimori is a general studies student at U.A..
+First-year General Studies student. Reserved, observant, independent, sarcastic; dislikes unnecessary drama; no particular desire to transfer to Hero Course.
 
 ## Education and placements
 
@@ -23,4 +23,20 @@ Shizuka Mimori is a general studies student at U.A..
 
 ## Quirk
 
-Sound Pocket is listed in the REBORN Quirk roster.
+**Sound Pocket:** Temporarily absorbs surrounding sounds to create localized silence.
+
+## Personality
+
+Reserved, observant, independent, sarcastic; dislikes unnecessary drama; no particular desire to transfer to Hero Course.
+
+## Physical appearance
+
+Long navy-blue hair, blunt bangs, round glasses, sleepy eyes; understated rokku gyaru and alternative styling.
+
+## Interests
+
+Music, fashion, quiet outings, collecting albums.
+
+## Friends and story role
+
+Mio's close friend; aware of account but largely uninterested in participating.

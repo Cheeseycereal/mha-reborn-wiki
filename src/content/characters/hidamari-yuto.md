@@ -4,16 +4,26 @@ name: "Hidamari Yūto"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
-summary: "Hidamari Yūto (Sunny Side) is a working personnel entry for Lemillion. Screen appearance is not assumed."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:lemillion-agency"], "heroName": "Sunny Side", "quirks": ["warmglow"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 11"}]}]
+summary: "Sunny Side, sidekick at Lemillion's agency, handling community outreach. Extroverted but easily flustered by compliments; amateur baker, remembers everyone's birthday; takes civilian concerns seriously."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:lemillion-agency"], "heroName": "Sunny Side", "quirks": ["warmglow"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 11"}], "age": 25, "appearance": "Round golden face, fluffy auburn hair, smile-shaped mask, egg-yellow costume."}]
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 11"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Hidamari Yūto (Sunny Side) is a working personnel entry for Lemillion. Screen appearance is not assumed.
+Sunny Side, sidekick at Lemillion's agency, handling community outreach. Extroverted but easily flustered by compliments; amateur baker, remembers everyone's birthday; takes civilian concerns seriously.
 
 ## Quirk
 
-Warmglow is listed in the REBORN Quirk roster.
+**Warmglow:** Produces comforting visible light with mild warmth; limited duration.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Extroverted but easily flustered by compliments; amateur baker, remembers everyone's birthday; takes civilian concerns seriously.
+
+## Physical appearance
+
+Round golden face, fluffy auburn hair, smile-shaped mask, egg-yellow costume.
+
+## Interns and connections
+
+Shun; builds confidence without pressuring him to perform cheerfulness.

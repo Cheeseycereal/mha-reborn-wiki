@@ -5,13 +5,13 @@ nicknames: []
 roles: ["support-student"]
 generation: "reborn"
 birthday: "02-19"
-summary: "Amamiya Kaeri is a support student at U.A.."
+summary: "Class 1-H Support Course student with the Quirk Undo. Perfectionist who repeatedly redoes tiny adjustments until they are right; frequently argues with Ririka about craftsmanship."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "support-course", "class": "ua-support-1-h", "schoolYear": 1, "studentNumber": 13, "internship": "Atelier FORM", "licenseStatus": "Passed — confirmed", "practicum": "Manufacturing Processes and Equipment Restoration", "examStatus": "Approved placement; practicum ongoing"}, "quirks": ["undo"], "sources": [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 14"}]}]
 sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 14"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Amamiya Kaeri is a support student at U.A..
+Class 1-H Support Course student with the Quirk Undo. Perfectionist who repeatedly redoes tiny adjustments until they are right; frequently argues with Ririka about craftsmanship.
 
 ## Education and placements
 
@@ -24,3 +24,18 @@ Amamiya Kaeri is a support student at U.A..
 ## Quirk
 
 Reverses recent movement of a touched nonliving object
+
+## Personality
+
+Perfectionist who repeatedly redoes tiny adjustments until they are right; frequently argues with Ririka about craftsmanship. Reserved and concise during introductions; attentive to technical distinctions and corrects inaccurate descriptions of her Quirk.
+
+## Physical appearance
+
+Split black-and-white hair, gear clips; meticulous appearance.
+
+## Support internship
+
+- **Host:** Atelier FORM
+- **Mentor:** Fujishiro Yūri (with Saotome Chihaya)
+- **Focus:** Prototype refinement
+- **Learning goal:** Balance precision, deadlines and practical design needs.

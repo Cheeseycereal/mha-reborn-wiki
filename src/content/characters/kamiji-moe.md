@@ -4,16 +4,22 @@ name: "Kamiji Moe"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
-summary: "Kamiji Moe (Burnin) is a working personnel entry for Shoto. Screen appearance is not assumed."
+summary: "Burnin, visiting veteran hero at Shoto's agency. Energetic and outspoken, direct professional mentor."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Visiting veteran hero"], "affiliations": ["agency:shoto-agency"], "heroName": "Burnin", "quirks": ["blazing-hair"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 14"}]}]
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 14"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Kamiji Moe (Burnin) is a working personnel entry for Shoto. Screen appearance is not assumed.
+Burnin, visiting veteran hero at Shoto's agency. Energetic and outspoken, direct professional mentor.
 
 ## Quirk
 
-Blazing Hair is listed in the REBORN Quirk roster.
+**Blazing Hair:** Flame-like hair.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Energetic and outspoken, direct professional mentor.
+
+## Interns and connections
+
+Umiko Shimizu. Former Endeavor staff, no automatic transfer.

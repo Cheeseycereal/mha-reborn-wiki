@@ -4,16 +4,26 @@ name: "Kadohara Tomoe"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
-summary: "Kadohara Tomoe (Threshold) is a working personnel entry for Lemillion. Screen appearance is not assumed."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Senior sidekick"], "affiliations": ["agency:lemillion-agency"], "heroName": "Threshold", "quirks": ["doorprint"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 10"}]}]
+summary: "Threshold, senior sidekick at Lemillion's agency, handling deputy operations lead. Commanding, courteous, deeply competitive at crossword puzzles; Mirio's optimism never intimidates her."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Senior sidekick"], "affiliations": ["agency:lemillion-agency"], "heroName": "Threshold", "quirks": ["doorprint"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 10"}], "age": 41, "appearance": "Tall, gray temples, brick-red lipstick, clean geometric uniform."}]
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 10"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Kadohara Tomoe (Threshold) is a working personnel entry for Lemillion. Screen appearance is not assumed.
+Threshold, senior sidekick at Lemillion's agency, handling deputy operations lead. Commanding, courteous, deeply competitive at crossword puzzles; Mirio's optimism never intimidates her.
 
 ## Quirk
 
-Doorprint is listed in the REBORN Quirk roster.
+**Doorprint:** Creates temporary luminous outlines indicating doors she has recently passed.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Commanding, courteous, deeply competitive at crossword puzzles; Mirio's optimism never intimidates her.
+
+## Physical appearance
+
+Tall, gray temples, brick-red lipstick, clean geometric uniform.
+
+## Interns and connections
+
+Shun Ranzō; stable routines and communication; supports Lemillion's No.1 agency.

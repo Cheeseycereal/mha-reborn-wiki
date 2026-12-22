@@ -4,16 +4,22 @@ name: "Koda Kōji"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
-summary: "Koda Kōji (Anima) is a working personnel entry for Tentacole. Screen appearance is not assumed."
+summary: "Anima, established sidekick at Tentacole's agency, handling community and animal welfare. Gentle, reserved, compassionate and increasingly confident as an adult."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Established sidekick"], "affiliations": ["agency:tentacole-agency"], "heroName": "Anima", "quirks": ["anivoice"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 38"}]}]
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 38"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Koda Kōji (Anima) is a working personnel entry for Tentacole. Screen appearance is not assumed.
+Anima, established sidekick at Tentacole's agency, handling community and animal welfare. Gentle, reserved, compassionate and increasingly confident as an adult.
 
 ## Quirk
 
-Anivoice is listed in the REBORN Quirk roster.
+**Anivoice:** Communicates with animals and requests their cooperation.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Gentle, reserved, compassionate and increasingly confident as an adult.
+
+## Interns and connections
+
+Hinako Hakoniwa; public outreach and empathy.

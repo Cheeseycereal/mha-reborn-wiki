@@ -4,16 +4,26 @@ name: "Tsumugi Lani"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
-summary: "Tsumugi Lani (Mosaic) is a working personnel entry for Cellophane. Screen appearance is not assumed."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Senior sidekick"], "affiliations": ["agency:cellophane-agency"], "heroName": "Mosaic", "quirks": ["tileview"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 22"}]}]
+summary: "Mosaic, senior sidekick at Cellophane's agency, handling community liaison. Warm, blunt, amateur muralist; laughs at her own jokes and insists Raiku slow down enough to listen."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Senior sidekick"], "affiliations": ["agency:cellophane-agency"], "heroName": "Mosaic", "quirks": ["tileview"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 22"}], "age": 33, "appearance": "Brown skin, violet braids, multicolor tile-like markings, patchwork cape."}]
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 22"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Tsumugi Lani (Mosaic) is a working personnel entry for Cellophane. Screen appearance is not assumed.
+Mosaic, senior sidekick at Cellophane's agency, handling community liaison. Warm, blunt, amateur muralist; laughs at her own jokes and insists Raiku slow down enough to listen.
 
 ## Quirk
 
-Tileview is listed in the REBORN Quirk roster.
+**Tileview:** Shows a stylized mosaic of a recently observed nonliving scene.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Warm, blunt, amateur muralist; laughs at her own jokes and insists Raiku slow down enough to listen.
+
+## Physical appearance
+
+Brown skin, violet braids, multicolor tile-like markings, patchwork cape.
+
+## Interns and connections
+
+Raiku; planning with civilians and respecting boundaries.

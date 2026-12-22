@@ -5,13 +5,13 @@ nicknames: []
 roles: ["support-student"]
 generation: "reborn"
 birthday: "11-11"
-summary: "Karakuri Sōma is a support student at U.A.."
+summary: "Class 1-H Support Course student with the Quirk Automaton. Friendly, curious and technically enthusiastic."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "support-course", "class": "ua-support-1-h", "schoolYear": 1, "studentNumber": 2, "internship": "Lightly Labs", "licenseStatus": "Passed — confirmed", "practicum": "Robotics, Biomechanical Engineering and Technological Autonomy", "examStatus": "Approved placement; practicum ongoing"}, "quirks": ["automaton"], "sources": [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 3"}]}]
 sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 3"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Karakuri Sōma is a support student at U.A..
+Class 1-H Support Course student with the Quirk Automaton. Friendly, curious and technically enthusiastic.
 
 ## Education and placements
 
@@ -24,3 +24,18 @@ Karakuri Sōma is a support student at U.A..
 ## Quirk
 
 Born biomechanical, not manufactured
+
+## Personality
+
+Friendly, curious and technically enthusiastic. Robotics nerd; animated when discussing mechanisms and inventions. Becomes animated around interesting inventions. Naturally born biomechanical heteromorph; bodily autonomy is important.
+
+## Physical appearance
+
+Naturally born biomechanical heteromorph; white hair with electric-blue highlights; interested in robotics.
+
+## Support internship
+
+- **Host:** Lightly Labs
+- **Mentor:** Kashima Mutsuki (with Hatsume Mei)
+- **Focus:** Robotics and automation
+- **Learning goal:** Design an accessible robotic interface; protect bodily autonomy.

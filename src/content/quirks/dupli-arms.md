@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Dupli-Arms"
 kind: "quirk"
 classification: "unclassified"
-summary: "Dupli-Arms is listed in the REBORN Quirk roster."
+summary: "Replicates parts of the user's body at the tips of extra tentacle-like limbs."
 sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Replicates parts of the user's body at the tips of extra tentacle-like limbs."
 ---
 
-Dupli-Arms is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Replicates parts of the user's body at the tips of extra tentacle-like limbs.

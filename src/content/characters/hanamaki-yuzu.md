@@ -4,16 +4,26 @@ name: "Hanamaki Yuzu"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
-summary: "Hanamaki Yuzu (Confetti) is a working personnel entry for Red Riot. Screen appearance is not assumed."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:red-riot-agency"], "heroName": "Confetti", "quirks": ["ribbon-float"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 26"}]}]
+summary: "Confetti, sidekick at Red Riot's agency, handling public outreach. Competitive, exuberant, inexplicably shy about singing; learns people's favorite snacks."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:red-riot-agency"], "heroName": "Confetti", "quirks": ["ribbon-float"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 26"}], "age": 24, "appearance": "Red-and-cream hair, star freckles, bold block-color costume."}]
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 26"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Hanamaki Yuzu (Confetti) is a working personnel entry for Red Riot. Screen appearance is not assumed.
+Confetti, sidekick at Red Riot's agency, handling public outreach. Competitive, exuberant, inexplicably shy about singing; learns people's favorite snacks.
 
 ## Quirk
 
-Ribbon Float is listed in the REBORN Quirk roster.
+**Ribbon Float:** Produces soft floating decorative ribbons; they cannot restrain people.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Competitive, exuberant, inexplicably shy about singing; learns people's favorite snacks.
+
+## Physical appearance
+
+Red-and-cream hair, star freckles, bold block-color costume.
+
+## Interns and connections
+
+Ranka; morale and teamwork.

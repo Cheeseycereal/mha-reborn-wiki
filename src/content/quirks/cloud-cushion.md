@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Cloud Cushion"
 kind: "quirk"
 classification: "unclassified"
-summary: "Cloud Cushion is listed in the REBORN Quirk roster."
+summary: "Creates temporary soft floating cushions of material; limited volume and duration."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 17"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Creates temporary soft floating cushions of material; limited volume and duration."
 ---
 
-Cloud Cushion is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Creates temporary soft floating cushions of material; limited volume and duration.

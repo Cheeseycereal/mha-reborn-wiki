@@ -6,7 +6,7 @@ classification: "emitter"
 summary: "Transfers heat between touched objects"
 mechanics: "Transfers heat between touched objects"
 sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 11"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
 Transfers heat between touched objects

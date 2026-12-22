@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Chorus"
 kind: "quirk"
 classification: "unclassified"
-summary: "Chorus is listed in the REBORN Quirk roster."
+summary: "Produces multiple overlapping vocal harmonies simultaneously."
 sources: [{"source": "src-character-roster", "note": "General Studies, row 4"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Produces multiple overlapping vocal harmonies simultaneously."
 ---
 
-Chorus is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Produces multiple overlapping vocal harmonies simultaneously.

@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Creation"
 kind: "quirk"
 classification: "unclassified"
-summary: "Creation is listed in the REBORN Quirk roster."
+summary: "Creates nonliving objects from the user's body when she understands their structure, using up body fat."
 sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Creates nonliving objects from the user's body when she understands their structure, using up body fat."
 ---
 
-Creation is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Creates nonliving objects from the user's body when she understands their structure, using up body fat.

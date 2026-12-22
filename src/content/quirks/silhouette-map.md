@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Silhouette Map"
 kind: "quirk"
 classification: "unclassified"
-summary: "Silhouette Map is listed in the REBORN Quirk roster."
+summary: "Makes harmless stylized silhouettes of nearby stationary nonliving objects; short range."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 24"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Makes harmless stylized silhouettes of nearby stationary nonliving objects; short range."
 ---
 
-Silhouette Map is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Makes harmless stylized silhouettes of nearby stationary nonliving objects; short range.

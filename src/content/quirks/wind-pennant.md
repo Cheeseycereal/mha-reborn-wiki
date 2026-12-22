@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Wind Pennant"
 kind: "quirk"
 classification: "unclassified"
-summary: "Wind Pennant is listed in the REBORN Quirk roster."
+summary: "Creates floating pennants that indicate nearby air movement; no force manipulation."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 30"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Creates floating pennants that indicate nearby air movement; no force manipulation."
 ---
 
-Wind Pennant is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Creates floating pennants that indicate nearby air movement; no force manipulation.

@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Grounding"
 kind: "quirk"
 classification: "unclassified"
-summary: "Grounding is listed in the REBORN Quirk roster."
+summary: "Absorbs and redirects excess electrical energy; finite capacity, requires suitable connection, insulating terrain limits effect."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 2"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Absorbs and redirects excess electrical energy; finite capacity, requires suitable connection, insulating terrain limits effect. Overload causes severe strain and temporary loss of mobility; must stop at limit."
 ---
 
-Grounding is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Absorbs and redirects excess electrical energy; finite capacity, requires suitable connection, insulating terrain limits effect. Overload causes severe strain and temporary loss of mobility; must stop at limit.

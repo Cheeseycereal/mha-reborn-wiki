@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Orcinus"
 kind: "quirk"
 classification: "unclassified"
-summary: "Orcinus is listed in the REBORN Quirk roster."
+summary: "Gives the user the abilities of an orca, including ultrasonic waves, even on land."
 sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Gives the user the abilities of an orca, including ultrasonic waves, even on land."
 ---
 
-Orcinus is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Gives the user the abilities of an orca, including ultrasonic waves, even on land.

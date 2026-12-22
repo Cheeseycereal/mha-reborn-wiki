@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Tape"
 kind: "quirk"
 classification: "unclassified"
-summary: "Tape is listed in the REBORN Quirk roster."
+summary: "Launches tape-like material from dispensers in the user's elbows."
 sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Launches tape-like material from dispensers in the user's elbows."
 ---
 
-Tape is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Launches tape-like material from dispensers in the user's elbows.

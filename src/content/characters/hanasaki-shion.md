@@ -4,16 +4,26 @@ name: "Hanasaki Shion"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
-summary: "Hanasaki Shion (Seedling) is a working personnel entry for Vine. Screen appearance is not assumed."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:vine-agency"], "heroName": "Seedling", "quirks": ["sproutlight"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 40"}]}]
+summary: "Seedling, sidekick at Vine's agency, handling environmental outreach. Thoughtful, irreverent, loves folk music; challenges prejudice without assuming everyone's beliefs."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:vine-agency"], "heroName": "Seedling", "quirks": ["sproutlight"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 40"}], "age": 29, "appearance": "Brown skin, dark green curls, flower-shaped freckles, cream-and-olive costume."}]
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 40"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Hanasaki Shion (Seedling) is a working personnel entry for Vine. Screen appearance is not assumed.
+Seedling, sidekick at Vine's agency, handling environmental outreach. Thoughtful, irreverent, loves folk music; challenges prejudice without assuming everyone's beliefs.
 
 ## Quirk
 
-Sproutlight is listed in the REBORN Quirk roster.
+**Sproutlight:** Produces harmless green light from palms.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Thoughtful, irreverent, loves folk music; challenges prejudice without assuming everyone's beliefs.
+
+## Physical appearance
+
+Brown skin, dark green curls, flower-shaped freckles, cream-and-olive costume.
+
+## Interns and connections
+
+Kohane Morisawa; confidence and belonging.

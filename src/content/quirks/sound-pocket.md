@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Sound Pocket"
 kind: "quirk"
 classification: "unclassified"
-summary: "Sound Pocket is listed in the REBORN Quirk roster."
+summary: "Temporarily absorbs surrounding sounds to create localized silence."
 sources: [{"source": "src-character-roster", "note": "General Studies, row 5"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Temporarily absorbs surrounding sounds to create localized silence."
 ---
 
-Sound Pocket is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Temporarily absorbs surrounding sounds to create localized silence.

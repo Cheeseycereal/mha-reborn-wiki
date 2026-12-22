@@ -4,16 +4,26 @@ name: "Kamikura Enji"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
-summary: "Kamikura Enji (Origami-Go) is a working personnel entry for Cellophane. Screen appearance is not assumed."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:cellophane-agency"], "heroName": "Origami-Go", "quirks": ["fold-tag"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 21"}]}]
+summary: "Origami-Go, sidekick at Cellophane's agency, handling urban accessibility. Fast-talking comedian, terrible at improvisational theater despite loving it; highly dependable on shift."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:cellophane-agency"], "heroName": "Origami-Go", "quirks": ["fold-tag"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 21"}], "age": 28, "appearance": "Long triangular nose, orange curls, oversized geometric jacket."}]
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 21"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Kamikura Enji (Origami-Go) is a working personnel entry for Cellophane. Screen appearance is not assumed.
+Origami-Go, sidekick at Cellophane's agency, handling urban accessibility. Fast-talking comedian, terrible at improvisational theater despite loving it; highly dependable on shift.
 
 ## Quirk
 
-Fold Tag is listed in the REBORN Quirk roster.
+**Fold Tag:** Makes temporary brightly colored foldable sheets for signage; fragile.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Fast-talking comedian, terrible at improvisational theater despite loving it; highly dependable on shift.
+
+## Physical appearance
+
+Long triangular nose, orange curls, oversized geometric jacket.
+
+## Interns and connections
+
+Raiku Kumonari; improvisation and team communication.

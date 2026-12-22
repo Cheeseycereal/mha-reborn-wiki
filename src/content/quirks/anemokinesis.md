@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Anemokinesis"
 kind: "quirk"
 classification: "unclassified"
-summary: "Anemokinesis is listed in the REBORN Quirk roster."
+summary: "Generates and manipulates wind on a large scale, up to tornadoes."
 sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Generates and manipulates wind on a large scale, up to tornadoes."
 ---
 
-Anemokinesis is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Generates and manipulates wind on a large scale, up to tornadoes.

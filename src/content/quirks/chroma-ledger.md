@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Chroma Ledger"
 kind: "quirk"
 classification: "unclassified"
-summary: "Chroma Ledger is listed in the REBORN Quirk roster."
+summary: "Perceives numbers and symbolic information as distinct colors."
 sources: [{"source": "src-character-roster", "note": "Veridia — City Council, row 8"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Perceives numbers and symbolic information as distinct colors."
 ---
 
-Chroma Ledger is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Perceives numbers and symbolic information as distinct colors.

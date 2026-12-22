@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Melt Point"
 kind: "quirk"
 classification: "unclassified"
-summary: "Melt Point is listed in the REBORN Quirk roster."
+summary: "Temporarily changes the melting/freezing points of touched nonliving materials without directly changing their temperatures."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 16"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Temporarily changes the melting/freezing points of touched nonliving materials without directly changing their temperatures. Short duration; larger masses demand much more energy. Cannot affect living beings directly. Temperature-related hazards remain a risk."
 ---
 
-Melt Point is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Temporarily changes the melting/freezing points of touched nonliving materials without directly changing their temperatures. Short duration; larger masses demand much more energy. Cannot affect living beings directly. Temperature-related hazards remain a risk.

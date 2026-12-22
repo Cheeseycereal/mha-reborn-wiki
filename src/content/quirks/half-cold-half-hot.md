@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Half-Cold Half-Hot"
 kind: "quirk"
 classification: "unclassified"
-summary: "Half-Cold Half-Hot is listed in the REBORN Quirk roster."
+summary: "Generates ice from the right side of the body and fire from the left."
 sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Generates ice from the right side of the body and fire from the left. Overusing either side affects the user's body temperature."
 ---
 
-Half-Cold Half-Hot is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Generates ice from the right side of the body and fire from the left. Overusing either side affects the user's body temperature.

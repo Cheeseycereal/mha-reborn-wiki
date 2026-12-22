@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Margin Note"
 kind: "quirk"
 classification: "unclassified"
-summary: "Margin Note is listed in the REBORN Quirk roster."
+summary: "Creates temporary floating handwritten notes only they can author; no memory access."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 43"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Creates temporary floating handwritten notes only they can author; no memory access."
 ---
 
-Margin Note is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Creates temporary floating handwritten notes only they can author; no memory access.

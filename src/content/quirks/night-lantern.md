@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Night Lantern"
 kind: "quirk"
 classification: "unclassified"
-summary: "Night Lantern is listed in the REBORN Quirk roster."
+summary: "Produces gentle floating violet lights; brightness fades with fatigue."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 23"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Produces gentle floating violet lights; brightness fades with fatigue."
 ---
 
-Night Lantern is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Produces gentle floating violet lights; brightness fades with fatigue.

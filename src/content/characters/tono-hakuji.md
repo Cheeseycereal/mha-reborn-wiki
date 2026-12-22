@@ -4,16 +4,26 @@ name: "Tōno Hakuji"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
-summary: "Tōno Hakuji (Ceramica) is a working personnel entry for Shoto. Screen appearance is not assumed."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:shoto-agency"], "heroName": "Ceramica", "quirks": ["melt-point"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 16"}]}]
+summary: "Ceramica, sidekick at Shoto's agency, handling infrastructure assessment. Reserved, intensely artistic, compulsive museum visitor; unexpectedly funny in writing."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:shoto-agency"], "heroName": "Ceramica", "quirks": ["melt-point"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 16"}], "age": 26, "appearance": "Porcelain-white markings, burgundy hair, long patterned scarf."}]
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 16"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Tōno Hakuji (Ceramica) is a working personnel entry for Shoto. Screen appearance is not assumed.
+Ceramica, sidekick at Shoto's agency, handling infrastructure assessment. Reserved, intensely artistic, compulsive museum visitor; unexpectedly funny in writing.
 
 ## Quirk
 
-Melt Point is listed in the REBORN Quirk roster.
+**Melt Point:** Temporarily changes the melting/freezing points of touched nonliving materials without directly changing their temperatures. Short duration; larger masses demand much more energy. Cannot affect living beings directly. Temperature-related hazards remain a risk.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Reserved, intensely artistic, compulsive museum visitor; unexpectedly funny in writing.
+
+## Physical appearance
+
+Porcelain-white markings, burgundy hair, long patterned scarf.
+
+## Interns and connections
+
+Umiko; observation and documenting environmental concerns.

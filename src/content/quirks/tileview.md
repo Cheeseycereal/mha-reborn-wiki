@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Tileview"
 kind: "quirk"
 classification: "unclassified"
-summary: "Tileview is listed in the REBORN Quirk roster."
+summary: "Shows a stylized mosaic of a recently observed nonliving scene."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 22"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Shows a stylized mosaic of a recently observed nonliving scene."
 ---
 
-Tileview is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Shows a stylized mosaic of a recently observed nonliving scene.

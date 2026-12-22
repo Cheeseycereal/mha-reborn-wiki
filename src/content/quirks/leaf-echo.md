@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Leaf Echo"
 kind: "quirk"
 classification: "unclassified"
-summary: "Leaf Echo is listed in the REBORN Quirk roster."
+summary: "Creates brief leaf-shaped visual markers; limited number."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 41"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Creates brief leaf-shaped visual markers; limited number."
 ---
 
-Leaf Echo is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Creates brief leaf-shaped visual markers; limited number.

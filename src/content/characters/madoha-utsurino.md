@@ -5,13 +5,13 @@ nicknames: []
 roles: ["hero-student"]
 generation: "reborn"
 birthday: "06-13"
-summary: "Madoha Utsurino is a hero student at U.A.. The roster includes proposed details not yet established on screen."
+summary: "Class 1-B Hero Course student with the Quirk Reflection Room. Nosy, sociable, enthusiastic about gossip."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "heroName": "Looking Glass", "canon": {"classification": "unconfirmed"}, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-b", "schoolYear": 1, "licenseStatus": "Individual final result not published", "practicum": "Journalism, Privacy and Media Ethics", "examStatus": "Approved placement; practicum ongoing"}, "quirks": ["reflection-room"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-B (20 Seats), row 8"}]}]
 sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-B (20 Seats), row 8"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Madoha Utsurino is a hero student at U.A.. The roster includes proposed details not yet established on screen.
+Class 1-B Hero Course student with the Quirk Reflection Room. Nosy, sociable, enthusiastic about gossip.
 
 ## Education and placements
 
@@ -24,4 +24,20 @@ Madoha Utsurino is a hero student at U.A.. The roster includes proposed details 
 
 Enters a temporary pocket dimension within a reflective surface
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Nosy, sociable, enthusiastic about gossip. Socially perceptive, charming, curious and quick to notice tension. Enjoys connecting people but sometimes confuses being informed with being entitled to information. Dislikes exclusion and can exaggerate stories to entertain.
+
+## Friends and habits
+
+Close friends with Manami and Suzu; their lunch table is the class rumor mill. Enjoys hearing Sōshi's impressions but sometimes mistakes them for real announcements. Yui recruits her to distribute legitimate class news; she learns to distinguish gossip from information worth sharing. Collects compact mirrors and decorative hair clips, loves school fashion magazines and remembers birthdays. Keeps a separate notebook for verified class announcements.
+
+## Physical appearance
+
+Long glossy plum-black hair in a half-up style, silver diamond clips, expressive violet catlike eyes and animated gestures.
+
+## Costume details
+
+Black and silver tailored coat with lavender-blue glasslike trim, fitted utility trousers, glossy boots and elbow-length gloves. Shatter-resistant reflective decorative panels and a narrow visor monitor glare and visibility; a protected fold-out observation mirror is carried in a padded case. Reflective accessories are rounded and secured; coat panels are asymmetrical and lightweight.
+
+*Parts of this profile are still working drafts and may change.*
