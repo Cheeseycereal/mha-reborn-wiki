@@ -4,16 +4,26 @@ name: "Lucien Bellerose"
 nicknames: []
 roles: ["civilian"]
 generation: "original"
-summary: "Lucien Bellerose — Commissioner — Finance, Culture & Commerce. Member of the Veridia council; profile details are subject to verification."
+summary: "Commissioner — Finance, Culture & Commerce on Veridia's city council, from France. Charismatic, fastidious, theatrical; blunt about budgets and public trust."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Commissioner — Finance, Culture & Commerce"], "affiliations": [], "quirks": ["chroma-ledger"], "sources": [{"source": "src-character-roster", "note": "Veridia — City Council, row 8"}]}]
 sources: [{"source": "src-character-roster", "note": "Veridia — City Council, row 8"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Lucien Bellerose — Commissioner — Finance, Culture & Commerce. Member of the Veridia council; profile details are subject to verification.
+Commissioner — Finance, Culture & Commerce on Veridia's city council, from France. Charismatic, fastidious, theatrical; blunt about budgets and public trust.
 
 ## Quirk
 
-Chroma Ledger is listed in the REBORN Quirk roster.
+**Chroma Ledger:** Perceives numbers and symbolic information as distinct colors.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Charismatic, fastidious, theatrical; blunt about budgets and public trust.
+
+## Physical appearance
+
+Silver curls; dark skin; gold-rimmed spectacles; patterned burgundy waistcoat.
+
+## Contribution to Veridia
+
+Manages civic finances, arts funding, local businesses and exhibition partnerships.

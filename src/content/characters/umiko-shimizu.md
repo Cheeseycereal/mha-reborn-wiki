@@ -35,6 +35,18 @@ Flowing, elegant water-inspired clothing and gold accents.
 
 Artwork is supplied separately by the Creator.
 
+## Personality and habits
+
+Shy, cautious and straightforward, and quietly chill once she is comfortable. She takes time to warm up, prefers calm company, and loves cute blue things, especially orcas. She notices a great deal even when she says little, which makes her valuable in group work. She loves both of her parents and grew up seeing family traditions as normal.
+
+## Physical appearance
+
+Fair porcelain skin, softly flushed cheeks, delicate features, narrow almond eyes, long dark lashes, pointed ears, reserved/melancholic expression. Very pale icy blue-white hair with silver undertones, voluminous high ponytail, long curls, intricate braids, wispy bangs, face-framing strands and two golden crescent ornaments.
+
+## Costume details
+
+Ivory and pale-blue bodysuit with gold swirling motifs; desaturated teal cloak, high collar, white fur trim, gold embroidery, long wide patterned sleeves.
+
 ## Season III developments (S3E18–S3E23)
 
 - **S3E20:** Learns from Suiya about Gōsui's scandal and that she was originally promised to Gōsui. Both say what they wanted: aquatic rescue for her and art for him, and neither blames the other.

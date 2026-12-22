@@ -5,13 +5,13 @@ nicknames: []
 roles: ["hero-student"]
 generation: "reborn"
 birthday: "10-24"
-summary: "Genta Koshimizu is a hero student at U.A.. The roster includes proposed details not yet established on screen."
+summary: "Class 1-B Hero Course student with the Quirk Save Point. Forgetful gamer."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "heroName": "Bookmark", "canon": {"classification": "unconfirmed"}, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-b", "schoolYear": 1, "licenseStatus": "Individual final result not published", "practicum": "Emergency Logistics and Resource Distribution", "examStatus": "Approved placement; practicum ongoing"}, "quirks": ["save-point"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-B (20 Seats), row 14"}]}]
 sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-B (20 Seats), row 14"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Genta Koshimizu is a hero student at U.A.. The roster includes proposed details not yet established on screen.
+Class 1-B Hero Course student with the Quirk Save Point. Forgetful gamer.
 
 ## Education and placements
 
@@ -24,4 +24,20 @@ Genta Koshimizu is a hero student at U.A.. The roster includes proposed details 
 
 Records the location of a touched nonliving object and later returns it to that position.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Forgetful gamer. Good-natured, inventive, cooperative and surprisingly strategic in games. Forgetful, easily distracted and prone to relying on his Quirk instead of organization.
+
+## Friends and habits
+
+Gaming friends with Chitose and Takeru; regularly borrows notes from Renji and loses stationery despite his own Quirk. Rei makes him label his belongings. Akira invites him to rhythm-game sessions. Collects game soundtracks and keychains, labels belongings after Rei's intervention, and keeps a checklist that he sometimes forgets to check.
+
+## Physical appearance
+
+Messy dark green-brown hair, soft hazel eyes, sheepish smile and relaxed uniform.
+
+## Costume details
+
+Forest-green short utility jacket, black cargo trousers, yellow pixel-like trim, padded knees and flexible boots. Glove contact indicators and belt tags log registrations; visor displays manually recorded locations and expiry reminders. Icon-shaped fasteners and embroidered reset arrows evoke game interfaces without replacing his mental Quirk control.
+
+*Parts of this profile are still working drafts and may change.*

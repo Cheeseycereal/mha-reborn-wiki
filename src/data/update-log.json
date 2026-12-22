@@ -61,5 +61,16 @@
       "episodes:s03e23-zero-gravity",
       "arcs:give-me-strength"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "content",
+    "title": "Roster expansion",
+    "summary": "Filled in personality, appearance, costume and Quirk details across the character roster. Added the Support internship mentors and companies, the Opposition and its S3E2 recruits, and expanded the Harinomiya and Shimizu families. Corrected Bobtail to Nekozawa Haneru.",
+    "affected": [
+      "organizations:the-opposition",
+      "organizations:harinomiya-conglomerate",
+      "characters:nekozawa-miharu"
+    ]
   }
 ]

@@ -3,11 +3,10 @@ canon: {"classification": "story-canon"}
 name: "Transcription"
 kind: "quirk"
 classification: "unclassified"
-summary: "Transcription is listed in the REBORN Quirk roster."
+summary: "Translates observed Quirk effects into temporary technological constructs."
 sources: [{"source": "src-character-roster", "note": "Veridia — City Council, row 2"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Translates observed Quirk effects into temporary technological constructs."
 ---
 
-Transcription is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Translates observed Quirk effects into temporary technological constructs.

@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Conductor"
 kind: "quirk"
 classification: "unclassified"
-summary: "Conductor is listed in the REBORN Quirk roster."
+summary: "Temporarily increases conductivity of her body or touched objects; contact-dependent, drains stamina, no immunity to electrical injury."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 3"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Temporarily increases conductivity of her body or touched objects; contact-dependent, drains stamina, no immunity to electrical injury. Overuse requires stopping."
 ---
 
-Conductor is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Temporarily increases conductivity of her body or touched objects; contact-dependent, drains stamina, no immunity to electrical injury. Overuse requires stopping.

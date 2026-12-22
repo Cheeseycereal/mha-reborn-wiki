@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Voice Tint"
 kind: "quirk"
 classification: "unclassified"
-summary: "Voice Tint is listed in the REBORN Quirk roster."
+summary: "Temporarily changes the timbre of his own voice; no impersonation of specific individuals."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 36"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Temporarily changes the timbre of his own voice; no impersonation of specific individuals."
 ---
 
-Voice Tint is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Temporarily changes the timbre of his own voice; no impersonation of specific individuals.

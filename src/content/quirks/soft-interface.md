@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Soft Interface"
 kind: "quirk"
 classification: "unclassified"
-summary: "Soft Interface is listed in the REBORN Quirk roster."
+summary: "Temporarily creates soft, translucent touch surfaces on nonliving objects; limited duration and area."
 sources: [{"source": "src-character-roster", "note": "Veridia — City Council, row 7"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Temporarily creates soft, translucent touch surfaces on nonliving objects; limited duration and area."
 ---
 
-Soft Interface is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Temporarily creates soft, translucent touch surfaces on nonliving objects; limited duration and area.

@@ -4,16 +4,26 @@ name: "Ishidate Makiya"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
-summary: "Ishidate Makiya (Ballast) is a working personnel entry for Dynamight. Screen appearance is not assumed."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Senior sidekick"], "affiliations": ["agency:dynamight-agency"], "heroName": "Ballast", "quirks": ["deadzone"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 5"}]}]
+summary: "Ballast, senior sidekick at Dynamight's agency, coordinating rescues. Unflappable, blunt, devoted aquarium hobbyist; will interrupt Bakugo to announce a lunch break."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Senior sidekick"], "affiliations": ["agency:dynamight-agency"], "heroName": "Ballast", "quirks": ["deadzone"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 5"}], "age": 34, "appearance": "Broad, slate-gray complexion, white buzzcut, thick orange scarf, permanent sleepy expression."}]
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 5"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Ishidate Makiya (Ballast) is a working personnel entry for Dynamight. Screen appearance is not assumed.
+Ballast, senior sidekick at Dynamight's agency, coordinating rescues. Unflappable, blunt, devoted aquarium hobbyist; will interrupt Bakugo to announce a lunch break.
 
 ## Quirk
 
-Deadzone is listed in the REBORN Quirk roster.
+**Deadzone:** Creates a small field that weakens abnormal Quirk-related phenomena, including Dynamight's explosions. Cannot selectively exclude effects; maintaining it rapidly drains stamina. Powerful Quirks may overwhelm it.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Unflappable, blunt, devoted aquarium hobbyist; will interrupt Bakugo to announce a lunch break. Treats criticism as information.
+
+## Physical appearance
+
+Broad, slate-gray complexion, white buzzcut, thick orange scarf, permanent sleepy expression.
+
+## Interns and connections
+
+Haruki Sobu; Koharu Hasumi. Orientation and professional judgment.

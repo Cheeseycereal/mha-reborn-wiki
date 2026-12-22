@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Blood Control"
 kind: "quirk"
 classification: "unclassified"
-summary: "Blood Control is listed in the REBORN Quirk roster."
+summary: "Controls the user's own blood after it leaves the body."
 sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Controls the user's own blood after it leaves the body."
 ---
 
-Blood Control is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Controls the user's own blood after it leaves the body.

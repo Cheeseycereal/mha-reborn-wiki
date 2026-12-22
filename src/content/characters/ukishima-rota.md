@@ -4,16 +4,26 @@ name: "Ukishima Rōta"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
-summary: "Ukishima Rōta (Flotilla) is a working personnel entry for Ryukyu. Screen appearance is not assumed."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:ryukyu-agency"], "heroName": "Flotilla", "quirks": ["buoyant-tag"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 45"}]}]
+summary: "Flotilla, sidekick at Ryukyu's agency, handling public assistance. Cheerful worrier, enthusiastic collector of model boats, highly attentive to children and elders."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:ryukyu-agency"], "heroName": "Flotilla", "quirks": ["buoyant-tag"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 45"}], "age": 27, "appearance": "Sea-green skin, orange hair, broad rounded ears, sunny yellow suit."}]
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 45"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Ukishima Rōta (Flotilla) is a working personnel entry for Ryukyu. Screen appearance is not assumed.
+Flotilla, sidekick at Ryukyu's agency, handling public assistance. Cheerful worrier, enthusiastic collector of model boats, highly attentive to children and elders.
 
 ## Quirk
 
-Buoyant Tag is listed in the REBORN Quirk roster.
+**Buoyant Tag:** Produces small floating markers; limited weight capacity.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Cheerful worrier, enthusiastic collector of model boats, highly attentive to children and elders.
+
+## Physical appearance
+
+Sea-green skin, orange hair, broad rounded ears, sunny yellow suit.
+
+## Interns and connections
+
+Taiga; team communication and civilian reassurance.

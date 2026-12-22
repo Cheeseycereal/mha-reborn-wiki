@@ -6,13 +6,13 @@ nicknames: []
 roles: ["general-studies-student"]
 generation: "reborn"
 birthday: "04-11"
-summary: "Suzume Hibari is a general studies student at U.A.."
+summary: "First-year General Studies student. Energetic, expressive, friendly, easily entertained, impressionable; wants inclusion and grows uncomfortable with the account."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "general-studies", "class": "ua-general-studies", "schoolYear": 1, "licenseStatus": "Separate departmental pathway", "practicum": "Regular education; individual departmental opportunities", "examStatus": "Separate educational path; not licensed practicum"}, "quirks": ["chorus"], "sources": [{"source": "src-character-roster", "note": "General Studies, row 4"}]}]
 sources: [{"source": "src-character-roster", "note": "General Studies, row 4"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Suzume Hibari is a general studies student at U.A..
+First-year General Studies student. Energetic, expressive, friendly, easily entertained, impressionable; wants inclusion and grows uncomfortable with the account.
 
 ## Education and placements
 
@@ -23,4 +23,20 @@ Suzume Hibari is a general studies student at U.A..
 
 ## Quirk
 
-Chorus is listed in the REBORN Quirk roster.
+**Chorus:** Produces multiple overlapping vocal harmonies simultaneously.
+
+## Personality
+
+Energetic, expressive, friendly, easily entertained, impressionable; wants inclusion and grows uncomfortable with the account.
+
+## Physical appearance
+
+Orange-brown high ponytail, freckles, lively expressions; colorful playful gyaru.
+
+## Interests
+
+Singing, karaoke, dancing, accessories, outings.
+
+## Friends and story role
+
+Mio's close friend; initially amused by the account, increasingly uncomfortable.

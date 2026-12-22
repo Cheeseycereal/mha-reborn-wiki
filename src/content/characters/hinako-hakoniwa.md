@@ -8,7 +8,7 @@ birthday: "05-16"
 summary: "Class 1-A student specializing in reconnaissance, rescue and team support; shares class-leadership responsibilities with Haruki."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 16, "internship": "Tentacole", "licenseStatus": "Individual final result not published", "practicum": "Accessible Urban Planning", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "Pocketopia", "quirks": ["dollhouse"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 17"}, {"source": "src-roster-development-branch", "lines": ["7404-7427"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}], "appearance": "Chestnut bob, amber-gold eyes, an antique-brass key hair clip."}]
 sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 17"}, {"source": "src-roster-development-branch", "lines": ["7404-7427"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
 Class 1-A student specializing in reconnaissance, rescue and team support; shares class-leadership responsibilities with Haruki.
@@ -23,7 +23,7 @@ Class 1-A student specializing in reconnaissance, rescue and team support; share
 
 ## Quirk
 
-Dollhouse is listed in the REBORN Quirk roster.
+**Dollhouse:** Creates miniature three-dimensional representations of places she has visited.
 
 ## Characterization
 
@@ -34,3 +34,15 @@ Quietly observant, composed, detail-oriented; values rescue, investigation and u
 Dollhouse-inspired costume with antique details; design should support reconnaissance.
 
 Artwork is supplied separately by the Creator.
+
+## Personality and habits
+
+Meticulous, observant, organized and particular about her belongings. She loves miniature furniture, dollhouses and architectural models, and catches details other students miss. She is the elected president of Class 1-A, sharing leadership with Haruki, and has built trust with Hayato through training.
+
+## Physical appearance
+
+Petite girl with fair skin, sharp golden-amber eyes and intelligent, composed, quietly attentive expression. Soft chestnut-brown hair in a tidy, slightly layered jaw-length bob curved inward, long side bangs, thin braided section pinned with a small antique-brass key hair clip, and soft wispy strands. Polished and youthful.
+
+## Costume details
+
+Refined young detective with subtle storybook and antique dollhouse influences rather than overt Gothic Lolita. Structured cropped deep-brown or black-brown jacket with clean tailored seams, modest puffed shoulders and brass cuff buckles. Crisp ivory blouse with high ruffled collar, vertical pleating, neat black buttons and burgundy ribbon tie. Layered dark-neutral pleated skirt with subtle lace and large burgundy waist bow, fitted black leggings, polished black lace-up ankle boots with low heels and antique brass buckles, sturdy enough for fieldwork. Structured satchel resembling a miniature dollhouse case, small tool and manifested-object pouches, subtle decorative key charms, architectural motifs and tiny house-shaped details. Quirk activation: intricately handcrafted miniature dollhouses with glowing windows, tiny rooms, floating furniture and removable floors in elegant formations, faint golden outlines and shimmering particles; extracted objects expand to full size with refined storybook effects.

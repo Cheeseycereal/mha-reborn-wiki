@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Fat Absorption"
 kind: "quirk"
 classification: "unclassified"
-summary: "Fat Absorption is listed in the REBORN Quirk roster."
+summary: "Absorbs impacts and objects into the user's body fat."
 sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Absorbs impacts and objects into the user's body fat."
 ---
 
-Fat Absorption is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Absorbs impacts and objects into the user's body fat.

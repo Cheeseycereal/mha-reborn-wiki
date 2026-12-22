@@ -6,7 +6,7 @@ classification: "heteromorph"
 summary: "Voice involuntarily squeaks like a rubber toy when excited or embarrassed."
 mechanics: "Voice involuntarily squeaks like a rubber toy when excited or embarrassed."
 sources: [{"source": "src-character-roster", "note": "Other Support Schools, row 7"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
 Voice involuntarily squeaks like a rubber toy when excited or embarrassed.

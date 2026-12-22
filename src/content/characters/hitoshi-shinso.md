@@ -7,11 +7,11 @@ generation: "original"
 summary: "Professional hero and original-generation character."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "quirks": ["brainwashing"], "sources": [{"source": "src-continuity-index"}]}]
 sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
 Professional hero and original-generation character.
 
 ## Quirk
 
-Brainwashing is listed in the REBORN Quirk roster.
+**Brainwashing:** Puts a person under the user's control when they respond to something the user says.

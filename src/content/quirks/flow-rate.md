@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Flow Rate"
 kind: "quirk"
 classification: "unclassified"
-summary: "Flow Rate is listed in the REBORN Quirk roster."
+summary: "Changes the speed of existing flowing water, but not its direction."
 sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Changes the speed of existing flowing water, but not its direction."
 ---
 
-Flow Rate is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Changes the speed of existing flowing water, but not its direction.

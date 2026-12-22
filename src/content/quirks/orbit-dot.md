@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Orbit Dot"
 kind: "quirk"
 classification: "unclassified"
-summary: "Orbit Dot is listed in the REBORN Quirk roster."
+summary: "Creates small hovering luminous dots; harmless and short-lived."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 31"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Creates small hovering luminous dots; harmless and short-lived."
 ---
 
-Orbit Dot is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Creates small hovering luminous dots; harmless and short-lived.

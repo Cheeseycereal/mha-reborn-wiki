@@ -5,13 +5,13 @@ nicknames: []
 roles: ["hero-student"]
 generation: "reborn"
 birthday: "03-21"
-summary: "Akira Meguruma is a hero student at U.A.. The roster includes proposed details not yet established on screen."
+summary: "Class 1-B Hero Course student with the Quirk Rotation. Loves dancing, music and elaborate entrances."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "heroName": "Turntable", "canon": {"classification": "unconfirmed"}, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-b", "schoolYear": 1, "licenseStatus": "Individual final result not published", "practicum": "Public Events and Community Engagement", "examStatus": "Approved placement; practicum ongoing"}, "quirks": ["rotation"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-B (20 Seats), row 19"}]}]
 sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-B (20 Seats), row 19"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Akira Meguruma is a hero student at U.A.. The roster includes proposed details not yet established on screen.
+Class 1-B Hero Course student with the Quirk Rotation. Loves dancing, music and elaborate entrances.
 
 ## Education and placements
 
@@ -24,4 +24,20 @@ Akira Meguruma is a hero student at U.A.. The roster includes proposed details n
 
 Rotates a bounded area of a nonliving surface around its center.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Loves dancing, music and elaborate entrances. Charismatic, energetic, expressive and encouraging. Loves attention and occasionally prioritizes presentation over preparation; dislikes being ignored.
+
+## Friends and habits
+
+Comedy crew with Kagerō and Sōshi; shares playlists with Yoru and plays rhythm games with Genta. Encourages Ruri to join dance practice without teasing her clumsiness. Coordinates music for Yui's class events. Collects playlists, practices choreography, loves rhythm games and invents entrance themes for classmates with permission.
+
+## Physical appearance
+
+Black hair with vivid violet underlayer, sharp dark eyes, broad grin and dancer-like posture.
+
+## Costume details
+
+Asymmetrical black performance jacket, purple and cyan spiral graphics, flexible utility trousers and circular decorative hip panels. Wrist display shows selected surface boundaries and orientation; boots have stable soles and ankle support. Disc motifs are lightweight and nonrotating; bright accents emphasize motion without obstructing visibility.
+
+*Parts of this profile are still working drafts and may change.*

@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Canopy"
 kind: "quirk"
 classification: "unclassified"
-summary: "Canopy is listed in the REBORN Quirk roster."
+summary: "Encourages healthy existing plants to grow decorative foliage; requires ordinary water, light and nutrients; cannot create plants from nothing."
 sources: [{"source": "src-character-roster", "note": "Veridia — City Council, row 5"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Encourages healthy existing plants to grow decorative foliage; requires ordinary water, light and nutrients; cannot create plants from nothing."
 ---
 
-Canopy is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Encourages healthy existing plants to grow decorative foliage; requires ordinary water, light and nutrients; cannot create plants from nothing.

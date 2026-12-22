@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Chemical Senses"
 kind: "quirk"
 classification: "unclassified"
-summary: "Chemical Senses is listed in the REBORN Quirk roster."
+summary: "Enhanced perception of heat, pressure changes and combustion-related disturbances."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 7"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Enhanced perception of heat, pressure changes and combustion-related disturbances. Cold conditions weaken detection. Intense stimuli can overwhelm the senses. Overuse causes migraines and temporary sensory impairment."
 ---
 
-Chemical Senses is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Enhanced perception of heat, pressure changes and combustion-related disturbances. Cold conditions weaken detection. Intense stimuli can overwhelm the senses. Overuse causes migraines and temporary sensory impairment.

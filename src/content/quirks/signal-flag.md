@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Signal Flag"
 kind: "quirk"
 classification: "unclassified"
-summary: "Signal Flag is listed in the REBORN Quirk roster."
+summary: "Projects small floating pictograms visible to nearby people; no electronic interference."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 4"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Projects small floating pictograms visible to nearby people; no electronic interference."
 ---
 
-Signal Flag is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Projects small floating pictograms visible to nearby people; no electronic interference.

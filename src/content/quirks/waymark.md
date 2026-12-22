@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Waymark"
 kind: "quirk"
 classification: "unclassified"
-summary: "Waymark is listed in the REBORN Quirk roster."
+summary: "Projects temporary arrows and simple signs; no compulsion."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 33"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Projects temporary arrows and simple signs; no compulsion."
 ---
 
-Waymark is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Projects temporary arrows and simple signs; no compulsion.

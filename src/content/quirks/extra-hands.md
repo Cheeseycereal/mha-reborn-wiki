@@ -6,7 +6,7 @@ classification: "heteromorph"
 summary: "Four natural arms with coordinated fine motor control, useful for precision multitasking."
 mechanics: "Four natural arms with coordinated fine motor control, useful for precision multitasking."
 sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 12"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
 Four natural arms with coordinated fine motor control, useful for precision multitasking.

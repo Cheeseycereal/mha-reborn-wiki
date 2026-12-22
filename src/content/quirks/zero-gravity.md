@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Zero Gravity"
 kind: "quirk"
 classification: "unclassified"
-summary: "Zero Gravity is listed in the REBORN Quirk roster."
+summary: "Removes the pull of gravity from anything the user touches with the pads of her fingers."
 sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Removes the pull of gravity from anything the user touches with the pads of her fingers. Going past her limit causes nausea."
 ---
 
-Zero Gravity is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Removes the pull of gravity from anything the user touches with the pads of her fingers. Going past her limit causes nausea.

@@ -4,16 +4,26 @@ name: "Tatsumori Saki"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
-summary: "Tatsumori Saki (Cairn) is a working personnel entry for Ryukyu. Screen appearance is not assumed."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Senior sidekick"], "affiliations": ["agency:ryukyu-agency"], "heroName": "Cairn", "quirks": ["scale-guard"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 44"}]}]
+summary: "Cairn, senior sidekick at Ryukyu's agency, handling evacuation coordination. Warm, commanding, deeply fond of children's crafts; can be brutally concise."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Senior sidekick"], "affiliations": ["agency:ryukyu-agency"], "heroName": "Cairn", "quirks": ["scale-guard"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 44"}], "age": 40, "appearance": "Red-scaled reptilian heteromorph, gold eyes, dark teal hair, elegant jacket."}]
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 44"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Tatsumori Saki (Cairn) is a working personnel entry for Ryukyu. Screen appearance is not assumed.
+Cairn, senior sidekick at Ryukyu's agency, handling evacuation coordination. Warm, commanding, deeply fond of children's crafts; can be brutally concise.
 
 ## Quirk
 
-Scale Guard is listed in the REBORN Quirk roster.
+**Scale Guard:** Creates small temporary scale-shaped protective panels of material; limited durability.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Warm, commanding, deeply fond of children's crafts; can be brutally concise.
+
+## Physical appearance
+
+Red-scaled reptilian heteromorph, gold eyes, dark teal hair, elegant jacket.
+
+## Interns and connections
+
+Taiga Tatsumi; rescue judgment and confidence with large heteromorphic anatomy.

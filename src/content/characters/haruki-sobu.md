@@ -36,6 +36,18 @@ Aaliyah-assisted futuristic charcoal, white, orange and cyan modular hero outfit
 
 Artwork is supplied separately by the Creator.
 
+## Personality and habits
+
+Earnest, compassionate, analytical and extremely dorky. A lifelong Midoriya fan and hero nerd, he lights up when talking about Quirks, pro heroes and merchandise. He is capable in serious situations but overthinks ordinary conversations, and unlike Jouno he usually knows exactly how awkward he has just been. He narrates his life with a dramatic inner monologue, is a bit nosy, over-apologizes and is a terrible liar. His kindness is sincere and shows up in small everyday gestures. He is vice president of Class 1-A.
+
+## Physical appearance
+
+Fair lightly peach-toned skin, bright green eyes, small freckles on both cheeks, thick tousled white hair with pale icy-blue undertones, medium-length layered cut with sweeping bangs and outward-flicking ends, soft facial features and naturally subdued expression.
+
+## Costume details
+
+Designed by Haruki Sobu with assistance from Aaliyah Moreau (Patchwork), who encourages him to establish his own identity rather than copy Midoriya's costume. Fitted charcoal-black bodysuit with segmented chest and abdominal panels, reinforced seams and thin orange accents along torso and legs. Angular white chest armor with intricate golden geometric crystalline centerpiece. Cropped structured white jacket with dramatically raised collar, bright orange lining, luminous cyan detailing, black armored shoulder pads, asymmetrical geometric panels, metallic fastenings and small black star emblem. Fitted gray diamond-patterned sleeves, reinforced white forearm guards, glowing cyan wrist accents and modular interchangeable gauntlets; black tactical gloves with thin orange lines and gold fingertip details. Thick black utility belt with white armored pouches, orange buckles and rectangular accessories. Two elongated angular fabric panels hang from hips, bordered with white armor-like detailing and luminous cyan strips. Fitted black trousers with orange piping, angular white hip guards, reinforced knee armor and segmented shin detailing. Chunky futuristic white armored boots with black straps, orange geometric accents, glowing cyan details and thick black soles.
+
 ## Season III developments (S3E18–S3E23)
 
 - **S3E18–S3E20:** Practicum days two and three; resolves an ordinary problem without a display of Saisei and learns that helping someone does not mean deciding what is best for them.

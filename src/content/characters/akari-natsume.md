@@ -4,16 +4,22 @@ name: "Akari Natsume"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
-summary: "Akari Natsume (Prism Parade) is a working personnel entry for Invisible Girl. Screen appearance is not assumed."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:invisible-girl-agency"], "heroName": "Prism Parade", "quirks": ["rainbow-trace"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 47"}]}]
+summary: "Prism Parade, sidekick at Invisible Girl's agency, handling community events and public information. Exuberant, very practical, loves stage production and terrible magic tricks."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:invisible-girl-agency"], "heroName": "Prism Parade", "quirks": ["rainbow-trace"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 47"}], "age": 27, "appearance": "Dark skin, multicolored short curls, reflective star-shaped costume panels."}]
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 47"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Akari Natsume (Prism Parade) is a working personnel entry for Invisible Girl. Screen appearance is not assumed.
+Prism Parade, sidekick at Invisible Girl's agency, handling community events and public information. Exuberant, very practical, loves stage production and terrible magic tricks.
 
 ## Quirk
 
-Rainbow Trace is listed in the REBORN Quirk roster.
+**Rainbow Trace:** Creates short-lived colorful ribbons of light; no physical effects.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Exuberant, very practical, loves stage production and terrible magic tricks.
+
+## Physical appearance
+
+Dark skin, multicolored short curls, reflective star-shaped costume panels.

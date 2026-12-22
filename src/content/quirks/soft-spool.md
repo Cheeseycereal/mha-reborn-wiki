@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Soft Spool"
 kind: "quirk"
 classification: "unclassified"
-summary: "Soft Spool is listed in the REBORN Quirk roster."
+summary: "Produces temporary soft stretchy material; limited by fatigue."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 29"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Produces temporary soft stretchy material; limited by fatigue."
 ---
 
-Soft Spool is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Produces temporary soft stretchy material; limited by fatigue.

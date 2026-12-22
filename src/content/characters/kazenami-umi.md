@@ -4,16 +4,26 @@ name: "Kazenami Umi"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
-summary: "Kazenami Umi (Kitefin) is a working personnel entry for Nejire Chan. Screen appearance is not assumed."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:nejire-chan-agency"], "heroName": "Kitefin", "quirks": ["wind-pennant"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 30"}]}]
+summary: "Kitefin, sidekick at Nejire Chan's agency, handling aerial rescue coordination. Analytical, soft-spoken, enthusiastically studies weather illustrations; has an excellent poker face."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:nejire-chan-agency"], "heroName": "Kitefin", "quirks": ["wind-pennant"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 30"}], "age": 26, "appearance": "Flying-fish heteromorph, blue fins, bright orange eyes, cream flight jacket."}]
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 30"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Kazenami Umi (Kitefin) is a working personnel entry for Nejire Chan. Screen appearance is not assumed.
+Kitefin, sidekick at Nejire Chan's agency, handling aerial rescue coordination. Analytical, soft-spoken, enthusiastically studies weather illustrations; has an excellent poker face.
 
 ## Quirk
 
-Wind Pennant is listed in the REBORN Quirk roster.
+**Wind Pennant:** Creates floating pennants that indicate nearby air movement; no force manipulation.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Analytical, soft-spoken, enthusiastically studies weather illustrations; has an excellent poker face.
+
+## Physical appearance
+
+Flying-fish heteromorph, blue fins, bright orange eyes, cream flight jacket.
+
+## Interns and connections
+
+Shō Hakuen; communication and practical rescue judgment.

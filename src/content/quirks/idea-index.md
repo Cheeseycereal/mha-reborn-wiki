@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Idea Index"
 kind: "quirk"
 classification: "unclassified"
-summary: "Idea Index is listed in the REBORN Quirk roster."
+summary: "Recalls the order of objects she personally catalogued; no omniscience."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 34"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Recalls the order of objects she personally catalogued; no omniscience."
 ---
 
-Idea Index is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Recalls the order of objects she personally catalogued; no omniscience.

@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Water Pressure"
 kind: "quirk"
 classification: "unclassified"
-summary: "Water Pressure is listed in the REBORN Quirk roster."
+summary: "Changes the internal pressure of existing water."
 sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Changes the internal pressure of existing water. It cannot generate or freely shape water or affect liquids inside living things."
 ---
 
-Water Pressure is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Changes the internal pressure of existing water. It cannot generate or freely shape water or affect liquids inside living things.

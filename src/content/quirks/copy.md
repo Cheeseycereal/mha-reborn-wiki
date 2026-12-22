@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Copy"
 kind: "quirk"
 classification: "unclassified"
-summary: "Copy is listed in the REBORN Quirk roster."
+summary: "Copies the Quirk of anyone the user touches and uses it for a short time."
 sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Copies the Quirk of anyone the user touches and uses it for a short time."
 ---
 
-Copy is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Copies the Quirk of anyone the user touches and uses it for a short time.

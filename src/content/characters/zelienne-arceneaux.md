@@ -8,7 +8,7 @@ birthday: "10-21"
 summary: "Zélienne is one of the Arceneaux twins, a first-year General Studies student with transfer ambitions."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "general-studies", "class": "ua-general-studies", "schoolYear": 1, "licenseStatus": "Separate departmental pathway", "practicum": "Hero Course transfer preparation and consideration", "examStatus": "Transfer under consideration; not transferred"}, "quirks": ["vampire-bloodweaver"], "sources": [{"source": "src-character-roster", "note": "General Studies, row 7"}]}]
 sources: [{"source": "src-character-roster", "note": "General Studies, row 7"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
 Zélienne is one of the Arceneaux twins, a first-year General Studies student with transfer ambitions.
@@ -23,3 +23,15 @@ Zélienne is one of the Arceneaux twins, a first-year General Studies student wi
 ## Quirk
 
 Hereditary vampiric physiology; Zélienne’s specialty is external manipulation of a fictional Quirk-generated substance.
+
+## Personality
+
+Confident, expressive, mischievous and determined to transfer to the Hero Course.
+
+## Physical appearance
+
+Dark brown skin, black locs, crimson eyes, pointed ears, subtle fangs; U.A. uniform.
+
+## Friends and story role
+
+Lazaire's twin sister; niece of Star Odelle Arceneaux. From the Southern United States; relocated to Japan to join Star. Vlad King is fond of the twins. Inspired by Mio to pursue a Hero Course transfer after the Sports Festival.

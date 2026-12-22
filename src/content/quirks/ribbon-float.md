@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Ribbon Float"
 kind: "quirk"
 classification: "unclassified"
-summary: "Ribbon Float is listed in the REBORN Quirk roster."
+summary: "Produces soft floating decorative ribbons; they cannot restrain people."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 26"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Produces soft floating decorative ribbons; they cannot restrain people."
 ---
 
-Ribbon Float is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Produces soft floating decorative ribbons; they cannot restrain people.

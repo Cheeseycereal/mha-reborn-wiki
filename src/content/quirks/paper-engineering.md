@@ -6,7 +6,7 @@ classification: "emitter"
 summary: "Temporarily makes paper strong enough for functional prototypes"
 mechanics: "Temporarily makes paper strong enough for functional prototypes"
 sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 4"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
 Temporarily makes paper strong enough for functional prototypes

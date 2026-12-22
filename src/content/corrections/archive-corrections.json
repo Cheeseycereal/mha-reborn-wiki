@@ -95,5 +95,21 @@
         "note": "Latest corrected checkpoint takes precedence."
       }
     ]
+  },
+  {
+    "id": "corr-bobtail-name",
+    "title": "Bobtail's name corrected",
+    "type": "correction",
+    "oldInfo": "Bobtail was listed as Nekozawa Miharu.",
+    "newInfo": "Her name is Nekozawa Haneru.",
+    "classification": "creator-confirmed",
+    "affects": [
+      "char:nekozawa-miharu"
+    ],
+    "sources": [
+      {
+        "source": "src-character-roster"
+      }
+    ]
   }
 ]

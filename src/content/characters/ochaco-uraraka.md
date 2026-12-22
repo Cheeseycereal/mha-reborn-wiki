@@ -14,7 +14,7 @@ Professional hero; the adult relationship with Izuku is complicated and not a co
 
 ## Quirk
 
-Zero Gravity is listed in the REBORN Quirk roster.
+**Zero Gravity:** Removes the pull of gravity from anything the user touches with the pads of her fingers. Going past her limit causes nausea.
 
 ## Original MHA background
 

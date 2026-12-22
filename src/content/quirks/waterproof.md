@@ -3,11 +3,10 @@ canon: {"classification": "unconfirmed"}
 name: "Waterproof"
 kind: "quirk"
 classification: "unclassified"
-summary: "Waterproof is listed in the REBORN Quirk roster."
+summary: "Temporarily repels water from touched nonliving fabric; small area only."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 19"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Temporarily repels water from touched nonliving fabric; small area only."
 ---
 
-Waterproof is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Temporarily repels water from touched nonliving fabric; small area only.

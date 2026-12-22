@@ -4,16 +4,26 @@ name: "Yokomichi Hinae"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
-summary: "Yokomichi Hinae (Crosswalk) is a working personnel entry for Ingenium. Screen appearance is not assumed."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:ingenium-agency"], "heroName": "Crosswalk", "quirks": ["waymark"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 33"}]}]
+summary: "Crosswalk, sidekick at Ingenium's agency, handling public mobility assistance. Upbeat, outspoken, civic-minded; compulsively reviews pedestrian signage; very protective of accessibility."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:ingenium-agency"], "heroName": "Crosswalk", "quirks": ["waymark"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 33"}], "age": 25, "appearance": "Black hair with bright yellow streaks, round cheeks, teal jumpsuit."}]
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 33"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Yokomichi Hinae (Crosswalk) is a working personnel entry for Ingenium. Screen appearance is not assumed.
+Crosswalk, sidekick at Ingenium's agency, handling public mobility assistance. Upbeat, outspoken, civic-minded; compulsively reviews pedestrian signage; very protective of accessibility.
 
 ## Quirk
 
-Waymark is listed in the REBORN Quirk roster.
+**Waymark:** Projects temporary arrows and simple signs; no compulsion.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Upbeat, outspoken, civic-minded; compulsively reviews pedestrian signage; very protective of accessibility.
+
+## Physical appearance
+
+Black hair with bright yellow streaks, round cheeks, teal jumpsuit.
+
+## Interns and connections
+
+Hayato; patient assistance and teamwork.

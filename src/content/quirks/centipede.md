@@ -5,7 +5,7 @@ kind: "quirk"
 classification: "unclassified"
 summary: "Centipede is listed in the REBORN Quirk roster."
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 49"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
 Centipede is listed in the REBORN Quirk roster.

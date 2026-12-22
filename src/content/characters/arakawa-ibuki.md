@@ -5,13 +5,13 @@ nicknames: []
 roles: ["support-student"]
 generation: "reborn"
 birthday: "10-06"
-summary: "Arakawa Ibuki is a support student at U.A.."
+summary: "Class 1-H Support Course student with the Quirk Faultline. Competitive, blunt and obsessed with durability testing."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "support-course", "class": "ua-support-1-h", "schoolYear": 1, "studentNumber": 16, "internship": "TESSERA Research Institute", "licenseStatus": "Passed — confirmed", "practicum": "Structural Inspection and Engineering Safety", "examStatus": "Approved placement; practicum ongoing"}, "quirks": ["faultline"], "sources": [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 17"}]}]
 sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 17"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Arakawa Ibuki is a support student at U.A..
+Class 1-H Support Course student with the Quirk Faultline. Competitive, blunt and obsessed with durability testing.
 
 ## Education and placements
 
@@ -24,3 +24,18 @@ Arakawa Ibuki is a support student at U.A..
 ## Quirk
 
 Perceives structural weaknesses in touched objects
+
+## Personality
+
+Competitive, blunt and obsessed with durability testing. Has inadvertently upset classmates with harsh critiques of their inventions. Enthusiastic about structural engineering and demonstrating her work; direct criticism can be unintentionally hurtful.
+
+## Physical appearance
+
+Crimson asymmetrical bob, teal eyes; industrial style.
+
+## Support internship
+
+- **Host:** TESSERA Research Institute
+- **Mentor:** Dōmoto Gaku (with Tōzaki Setsuri)
+- **Focus:** Structural integrity and durability
+- **Learning goal:** Practice respectful, evidence-based durability critique.

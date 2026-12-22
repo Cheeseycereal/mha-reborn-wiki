@@ -4,16 +4,26 @@ name: "Matsuri Daigo"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
-summary: "Matsuri Daigo (Patchbay) is a working personnel entry for Lemillion. Screen appearance is not assumed."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:lemillion-agency"], "heroName": "Patchbay", "quirks": ["label-maker"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 13"}]}]
+summary: "Patchbay, sidekick at Lemillion's agency, handling logistics. Ridiculously organized but constantly loses his own keys; gives coworkers nicknames after stationery."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Sidekick"], "affiliations": ["agency:lemillion-agency"], "heroName": "Patchbay", "quirks": ["label-maker"], "sources": [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 13"}], "age": 27, "appearance": "Purple complexion, thick eyebrows, patterned overalls, neon yellow gloves."}]
 sources: [{"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff, row 13"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Matsuri Daigo (Patchbay) is a working personnel entry for Lemillion. Screen appearance is not assumed.
+Patchbay, sidekick at Lemillion's agency, handling logistics. Ridiculously organized but constantly loses his own keys; gives coworkers nicknames after stationery.
 
 ## Quirk
 
-Label Maker is listed in the REBORN Quirk roster.
+**Label Maker:** Makes removable luminous labels on nonliving objects; can display simple symbols.
 
-This is a provisional roster profile; planned details must not be treated as an on-screen reveal.
+## Personality
+
+Ridiculously organized but constantly loses his own keys; gives coworkers nicknames after stationery.
+
+## Physical appearance
+
+Purple complexion, thick eyebrows, patterned overalls, neon yellow gloves.
+
+## Interns and connections
+
+Shun; equipment accountability and team briefing.

@@ -6,13 +6,13 @@ nicknames: []
 roles: ["general-studies-student"]
 generation: "reborn"
 birthday: "09-21"
-summary: "Hibine Sasayaki is a general studies student at U.A.."
+summary: "First-year General Studies student. Talkative, witty, affectionate toward friends, nosy, petty, chronically online; enjoys gossip and disregards privacy."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "general-studies", "class": "ua-general-studies", "schoolYear": 1, "licenseStatus": "Separate departmental pathway", "practicum": "Regular education; individual departmental opportunities", "examStatus": "Separate educational path; not licensed practicum"}, "quirks": ["playback"], "sources": [{"source": "src-character-roster", "note": "General Studies, row 3"}]}]
 sources: [{"source": "src-character-roster", "note": "General Studies, row 3"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Hibine Sasayaki is a general studies student at U.A..
+First-year General Studies student. Talkative, witty, affectionate toward friends, nosy, petty, chronically online; enjoys gossip and disregards privacy.
 
 ## Education and placements
 
@@ -23,4 +23,20 @@ Hibine Sasayaki is a general studies student at U.A..
 
 ## Quirk
 
-Playback is listed in the REBORN Quirk roster.
+**Playback:** Accurately reproduces previously heard sounds, voices, music and environmental noises.
+
+## Personality
+
+Talkative, witty, affectionate toward friends, nosy, petty, chronically online; enjoys gossip and disregards privacy.
+
+## Physical appearance
+
+Short dusty-pink hair, decorative clips, mischievous eyes; kogal, decorated bags, phone charms, elaborate nails.
+
+## Interests
+
+Gossip, social media, singing, fashion.
+
+## Friends and story role
+
+Primary contributor and main culprit behind increasingly personal posts; initially encouraged by Mio.

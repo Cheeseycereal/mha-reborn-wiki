@@ -5,8 +5,8 @@ nicknames: []
 roles: ["antagonist"]
 generation: "reborn"
 summary: "Heiress linked to the opposition. The complete legacy-finance investigation remains unresolved."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "quirks": ["anemokinesis"], "sources": [{"source": "src-continuity-index"}]}]
-sources: [{"source": "src-continuity-index"}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}]
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": ["org:the-opposition"], "quirks": ["anemokinesis"], "sources": [{"source": "src-continuity-index"}]}]
+sources: [{"source": "src-continuity-index"}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-character-roster", "note": "roster and S3E22–S3E23 screen appearances"}]
 updated: "2026-12-22"
 ---
 
@@ -14,7 +14,11 @@ Heiress linked to the opposition. The complete legacy-finance investigation rema
 
 ## Quirk
 
-Anemokinesis is listed in the REBORN Quirk roster.
+**Anemokinesis:** Generates and manipulates wind on a large scale, up to tornadoes.
+
+## Personality
+
+Emotionally withdrawn, melancholic and reserved. Her grief is not indifference: Umiko remembers a resilient girl who was struggling badly after her losses.
 
 ## Season III developments (S3E18–S3E23)
 

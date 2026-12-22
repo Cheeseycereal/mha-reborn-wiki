@@ -6,13 +6,13 @@ nicknames: []
 roles: ["hero-student"]
 generation: "reborn"
 birthday: "08-19"
-summary: "Kagerō Shishino is a hero student at U.A.."
+summary: "Class 1-B Hero Course student with the Quirk Mirage Menagerie. Mischievous, witty, adventurous, theatrical, observant, independent and secretly sentimental."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-b", "schoolYear": 1, "licenseStatus": "Individual final result not published", "practicum": "Search and Rescue Operations", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "Sirocco", "quirks": ["mirage-menagerie"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-B (20 Seats), row 2"}, {"source": "src-roster-development-branch", "lines": ["13298-14013"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}], "appearance": "Brown skin, short black bob, jeweled forehead ornament and turquoise focus jewel."}]
 sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-B (20 Seats), row 2"}, {"source": "src-roster-development-branch", "lines": ["13298-14013"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Kagerō Shishino is a hero student at U.A..
+Class 1-B Hero Course student with the Quirk Mirage Menagerie. Mischievous, witty, adventurous, theatrical, observant, independent and secretly sentimental.
 
 ## Education and placements
 
@@ -34,3 +34,15 @@ Mischievous, theatrical, observant, independent and quietly sentimental. Hides v
 Emerald/turquoise and gold ornamentation; blue gold-trimmed shoulder details.
 
 Artwork is supplied separately by the Creator.
+
+## Personality
+
+Mischievous, witty, adventurous, theatrical, observant, independent and secretly sentimental. Teases serious people, hides vulnerability with humor, dislikes micromanagement and admitting exhaustion; can be impulsive or overly confident.
+
+## Friends and habits
+
+Names recurring Mirage Beasts. Talks to it, calls it her son; enjoys folklore and animal anatomy. Nene gives the jackal a designated rock; Nene's literal responses foil her teasing. Yui's competitiveness makes her an amusing foil. Yoru contributes dry humor to her instigations. Part of the unofficial comedy crew with Sōshi and Akira; Chitose loves predicting her next stunt. Spars verbally with Orime, who refuses to react. Masato is one of the few people who can talk her into taking a break.
+
+## Costume and appearance
+
+Brown skin, short black bob, jeweled forehead ornament, green high-neck panel and turquoise focus jewel; blue gold-trimmed shoulder mantle, white puffed sleeves, green shorts, layered gray/cream drapes, blue belt, black gloves, gold-laced forearm pieces, white/green boots with gold lattice cuffs. Two ivory tusk-shaped refractive stabilizers collect and redirect light; focus jewel monitors bioelectric expenditure and coordinates stabilizers.

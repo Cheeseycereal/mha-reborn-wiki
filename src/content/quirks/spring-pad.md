@@ -7,7 +7,7 @@ summary: "Creates temporary cushioning pads that absorb impact and gradually dis
 mechanics: "Creates temporary cushioning pads that absorb impact and gradually disappear."
 limitations: ["Pads are temporary."]
 sources: [{"source": "src-roster-development-branch", "lines": ["31765-31927"], "note": "Development profile; unconfirmed numerical limits not promoted to canon."}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
 Creates temporary cushioning pads that absorb impact and gradually disappear.

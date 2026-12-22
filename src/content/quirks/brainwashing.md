@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Brainwashing"
 kind: "quirk"
 classification: "unclassified"
-summary: "Brainwashing is listed in the REBORN Quirk roster."
+summary: "Puts a person under the user's control when they respond to something the user says."
 sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Puts a person under the user's control when they respond to something the user says."
 ---
 
-Brainwashing is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Puts a person under the user's control when they respond to something the user says.

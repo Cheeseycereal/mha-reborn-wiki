@@ -1,20 +1,20 @@
 ---
-canon: {"classification":"creator-confirmed"}
+canon: {"classification": "creator-confirmed"}
 name: "Kyōka Jirō"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
 summary: "Professional hero associated with Haon’s internship."
-eras: [{"id":"current","type":"reborn","label":"REBORN era","current":true,"status":"active","occupation":[],"affiliations":[],"heroName":"Earphone Jack","quirks":["earphone-jack"],"sources":[{"source":"src-continuity-index"}]}]
-sources: [{"source":"src-continuity-index"},{"source":"src-mha-epilogue"}]
-updated: "2026-12-18"
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "heroName": "Earphone Jack", "quirks": ["earphone-jack"], "sources": [{"source": "src-continuity-index"}]}]
+sources: [{"source": "src-continuity-index"}, {"source": "src-mha-epilogue"}]
+updated: "2026-12-22"
 ---
 
 Professional hero associated with Haon’s internship.
 
 ## Quirk
 
-Earphone Jack is listed in the REBORN Quirk roster.
+**Earphone Jack:** Earlobe jacks can plug into things to channel the user's heartbeat as sound, or to pick up faint noises.
 
 ## Original MHA background
 

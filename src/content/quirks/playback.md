@@ -3,11 +3,10 @@ canon: {"classification": "creator-confirmed"}
 name: "Playback"
 kind: "quirk"
 classification: "unclassified"
-summary: "Playback is listed in the REBORN Quirk roster."
+summary: "Accurately reproduces previously heard sounds, voices, music and environmental noises."
 sources: [{"source": "src-character-roster", "note": "General Studies, row 3"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
+mechanics: "Accurately reproduces previously heard sounds, voices, music and environmental noises."
 ---
 
-Playback is listed in the REBORN Quirk roster.
-
-Users are linked from the character registry. Unspecified limits remain open.
+Accurately reproduces previously heard sounds, voices, music and environmental noises.

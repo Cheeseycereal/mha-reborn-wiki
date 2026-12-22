@@ -6,13 +6,13 @@ nicknames: []
 roles: ["hero-student"]
 generation: "reborn"
 birthday: "02-08"
-summary: "Fuwato Fukurazawa is a hero student at Shiketsu."
+summary: "Hero Course student at Shiketsu High School with the Quirk Pneumatic."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "shiketsu-high-school", "class": "shiketsu-hero"}, "quirks": ["pneumatic"], "sources": [{"source": "src-character-roster", "note": "Shiketsu Hero Course, row 8"}]}]
 sources: [{"source": "src-character-roster", "note": "Shiketsu Hero Course, row 8"}]
-updated: "2026-12-18"
+updated: "2026-12-22"
 ---
 
-Fuwato Fukurazawa is a hero student at Shiketsu.
+Hero Course student at Shiketsu High School with the Quirk Pneumatic.
 
 ## Education and placements
 
