@@ -1,18 +1,19 @@
 {
   "$comment": "Series status shown on the homepage and save-point page. Everything else (latest completed episode, counts, recent articles) is derived from content files.",
   "currentSeason": 3,
-  "nextEpisode": 18,
   "currentArc": "give-me-strength",
   "featuredCharacter": "haruki-sobu",
   "featuredArtwork": null,
   "savePoint": {
-    "note": "S3E17 — More Than a Quirk, complete through Scene 43 (Tomorrow). Resume S3E18 only on Creator direction; title pending. Practicum day two is the next ordinary chronological morning.",
+    "note": "S3E23 — ZERO GRAVITY is complete and ends Season III (23 of 23). Season IV, Episode 1 is unstarted and waits for Creator direction and title. No time skip, recovery, romance, arrest or remedial licensing result is assumed.",
     "openThreads": [
-      "Haruki and Junichi are still friends; trust repair is ongoing.",
-      "PATCHKIT is preliminary and faces accessibility, compatibility and manufacturing questions.",
-      "Umiko and Suiya’s prospective arrangement remains unsettled.",
-      "The Quirk-loss and historic financial investigations remain unresolved.",
-      "Alternative licensing and General Studies transfer routes continue."
+      "Reversal is detained; Undertow, Deadzone and Miharu remain at large and affiliated with the Opposition.",
+      "Mayu's underground purpose remains unresolved.",
+      "Investigators have no final finding on Harinomiya liability.",
+      "Aaliyah survived and was reunited with Ririka, but neither her recovery nor PATCHKIT is complete.",
+      "Suiya remains an injured civilian artist; Umiko keeps authority over her relationships and no marriage is settled.",
+      "Recovery, housing, care and access remain live concerns in the reconstruction district.",
+      "The remedial licensing routes for Koharu, Naoya and others continue."
     ]
   }
 }

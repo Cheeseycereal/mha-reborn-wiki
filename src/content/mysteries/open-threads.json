@@ -93,5 +93,93 @@
         "source": "src-continuity-index"
       }
     ]
+  },
+  {
+    "id": "myst-water-phenomenon",
+    "title": "Source of the water phenomenon",
+    "status": "open",
+    "question": "What caused the suspended water in the reconstruction district to rise, fall and move?",
+    "introducedIn": "S3E21",
+    "clues": [
+      {
+        "text": "Several disturbances predate Reversal and cannot be explained by his Quirk.",
+        "episode": "S3E21"
+      },
+      {
+        "text": "Equilibrium explains the water's behavior in S3E23, but no proof is established that Undertow alone caused the original event.",
+        "episode": "S3E23"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-continuity-index-s3e23"
+      }
+    ]
+  },
+  {
+    "id": "myst-harinomiya-liability",
+    "title": "Harinomiya liability",
+    "status": "open",
+    "question": "What is the full extent of Harinomiya Group liability for the earlier negligence and the reconstruction district failures?",
+    "introducedIn": "S3E20",
+    "clues": [
+      {
+        "text": "Gōsui's negligence is established, but the wider institutional failures are not.",
+        "episode": "S3E20"
+      },
+      {
+        "text": "Reversal's former workplace connects to Gōsui's scandal.",
+        "episode": "S3E22"
+      },
+      {
+        "text": "Investigators reach no final finding.",
+        "episode": "S3E23"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-continuity-index-s3e23"
+      }
+    ]
+  },
+  {
+    "id": "myst-mayu-purpose",
+    "title": "Mayu's underground purpose",
+    "status": "open",
+    "question": "What was Mayu Orihata attempting to accomplish beneath the Western Transit Terminal?",
+    "introducedIn": "S3E22",
+    "clues": [
+      {
+        "text": "Black filaments, a cocoon and an emerald reflection appear beneath the terminal.",
+        "episode": "S3E22"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-continuity-index-s3e23"
+      }
+    ]
+  },
+  {
+    "id": "myst-miharu-stakes",
+    "title": "Miharu's stakes with wealthy families",
+    "status": "open",
+    "question": "What are Miharu Hayashi's personal stakes involving wealthy families, and how does she respond to Umiko's choice?",
+    "introducedIn": "S3E19",
+    "clues": [
+      {
+        "text": "Closing Miharu alley sting.",
+        "episode": "S3E19"
+      },
+      {
+        "text": "She returns masked and Umiko names her, but her reaction to Umiko's refusal stays open.",
+        "episode": "S3E23"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-continuity-index-s3e23"
+      }
+    ]
   }
 ]

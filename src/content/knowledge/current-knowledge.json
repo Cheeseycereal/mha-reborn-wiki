@@ -98,5 +98,83 @@
         ]
       }
     ]
+  },
+  {
+    "id": "know-ririka-aaliyah-alive",
+    "character": "hoshino-ririka",
+    "topic": "Aaliyah's survival",
+    "learned": {
+      "episode": "S3E23",
+      "from": "aaliyah-moreau",
+      "how": "Aaliyah emerges from the collapsed Hall C"
+    },
+    "knows": [
+      "Aaliyah survived the Hall C collapse."
+    ],
+    "doesNotKnow": [],
+    "hasShared": "unknown",
+    "libraryAudienceKnows": "yes",
+    "sources": [
+      {
+        "source": "src-master-archive-s3e23",
+        "lines": [
+          "978276-978387"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "know-suiya-miharu",
+    "character": "suiya-harinomiya",
+    "topic": "Masked Miharu",
+    "learned": {
+      "episode": "S3E23",
+      "from": "umiko-shimizu",
+      "how": "Umiko speaks Miharu's name"
+    },
+    "knows": [
+      "The masked figure is Miharu, whom Umiko knew as a childhood friend.",
+      "He spoke with Miharu only once, through social connections."
+    ],
+    "doesNotKnow": [
+      "Her complete Opposition affiliation and backstory."
+    ],
+    "hasShared": "no",
+    "libraryAudienceKnows": "yes",
+    "sources": [
+      {
+        "source": "src-master-archive-s3e23",
+        "lines": [
+          "977613-977749",
+          "979606-980533"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "know-umiko-harinomiya-scandal",
+    "character": "umiko-shimizu",
+    "topic": "Gōsui's scandal and her original arrangement",
+    "learned": {
+      "episode": "S3E20",
+      "from": "suiya-harinomiya",
+      "how": "Private conversation"
+    },
+    "knows": [
+      "Gōsui ignored safety warnings and tried to evade accountability.",
+      "She was originally promised to Gōsui.",
+      "Suiya wants to make art and she wants to be an aquatic rescue hero."
+    ],
+    "doesNotKnow": [],
+    "hasShared": "no",
+    "libraryAudienceKnows": "yes",
+    "sources": [
+      {
+        "source": "src-master-archive-s3e23",
+        "lines": [
+          "929271-931943"
+        ]
+      }
+    ]
   }
 ]

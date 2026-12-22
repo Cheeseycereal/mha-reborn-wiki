@@ -1,0 +1,311 @@
+[
+  {
+    "id": "fact-reversal-detained",
+    "statement": "The villain known as Reversal, whose Quirk transfers impacts between surfaces, was restrained during the exhibition emergency and is detained.",
+    "classification": "story-canon",
+    "subjects": [
+      "quirk:reversal"
+    ],
+    "episode": "S3E21",
+    "sources": [
+      {
+        "source": "src-master-archive-s3e23",
+        "episode": "S3E21",
+        "lines": [
+          "958423-958973"
+        ]
+      },
+      {
+        "source": "src-continuity-index-s3e23",
+        "episode": "S3E21"
+      }
+    ]
+  },
+  {
+    "id": "fact-disturbance-precedes-reversal",
+    "statement": "The electrical disturbance began twenty-three minutes before Reversal's attack, so several disturbances cannot be attributed to him.",
+    "classification": "story-canon",
+    "subjects": [
+      "quirk:reversal",
+      "quirk:interference"
+    ],
+    "episode": "S3E22",
+    "sources": [
+      {
+        "source": "src-master-archive-s3e23",
+        "episode": "S3E22",
+        "lines": [
+          "972909-973068"
+        ]
+      },
+      {
+        "source": "src-continuity-index-s3e23",
+        "episode": "S3E22"
+      }
+    ]
+  },
+  {
+    "id": "fact-reversal-workplace-gosui",
+    "statement": "Reversal's former workplace is connected to the facility involved in Gōsui Harinomiya's negligence. There is no proof he caused the water phenomenon.",
+    "classification": "story-canon",
+    "subjects": [
+      "quirk:reversal",
+      "char:gosui-harinomiya"
+    ],
+    "episode": "S3E22",
+    "sources": [
+      {
+        "source": "src-master-archive-s3e23",
+        "episode": "S3E22",
+        "lines": [
+          "970101-970378"
+        ]
+      },
+      {
+        "source": "src-continuity-index-s3e23",
+        "episode": "S3E22"
+      }
+    ]
+  },
+  {
+    "id": "fact-gosui-negligence",
+    "statement": "Gōsui Harinomiya ignored safety warnings as an executive, was linked to an industrial disaster, and tried to evade accountability. He lost his position as successor.",
+    "classification": "story-canon",
+    "subjects": [
+      "char:gosui-harinomiya",
+      "char:suiya-harinomiya"
+    ],
+    "episode": "S3E20",
+    "sources": [
+      {
+        "source": "src-master-archive-s3e23",
+        "episode": "S3E20",
+        "lines": [
+          "929271-929939"
+        ]
+      },
+      {
+        "source": "src-continuity-index-s3e23",
+        "episode": "S3E20"
+      }
+    ]
+  },
+  {
+    "id": "fact-umiko-original-arrangement",
+    "statement": "Umiko was originally promised to Gōsui Harinomiya; her prospective match became Suiya after Mirei negotiated.",
+    "classification": "story-canon",
+    "subjects": [
+      "char:umiko-shimizu",
+      "char:suiya-harinomiya",
+      "char:mirei-shimizu"
+    ],
+    "episode": "S3E20",
+    "sources": [
+      {
+        "source": "src-master-archive-s3e23",
+        "episode": "S3E20",
+        "lines": [
+          "929941-931535"
+        ]
+      },
+      {
+        "source": "src-continuity-index-s3e23",
+        "episode": "S3E20"
+      }
+    ]
+  },
+  {
+    "id": "fact-harinomiya-liability-open",
+    "statement": "Investigators have reached no final finding on Harinomiya liability.",
+    "classification": "story-canon",
+    "subjects": [
+      "char:seiryu-harinomiya",
+      "char:gosui-harinomiya"
+    ],
+    "episode": "S3E23",
+    "sources": [
+      {
+        "source": "src-master-archive-s3e23",
+        "episode": "S3E23"
+      },
+      {
+        "source": "src-continuity-index-s3e23",
+        "episode": "S3E23"
+      }
+    ]
+  },
+  {
+    "id": "fact-aaliyah-survived-hall-c",
+    "statement": "Aaliyah Moreau survived the Hall C collapse inside a Render sphere and emerged in S3E23. The audience saw her alive in S3E22 before the search teams or Ririka did.",
+    "classification": "story-canon",
+    "subjects": [
+      "char:aaliyah-moreau",
+      "quirk:render"
+    ],
+    "episode": "S3E23",
+    "sources": [
+      {
+        "source": "src-master-archive-s3e23",
+        "episode": "S3E23",
+        "lines": [
+          "972248-972634",
+          "978276-978387"
+        ]
+      },
+      {
+        "source": "src-continuity-index-s3e23",
+        "episode": "S3E23"
+      }
+    ]
+  },
+  {
+    "id": "fact-equilibrium-mechanism",
+    "statement": "Equilibrium assigns water its own direction of down. Solids still fall normally and momentum persists.",
+    "classification": "story-canon",
+    "subjects": [
+      "quirk:equilibrium",
+      "char:nagisa-minazuki"
+    ],
+    "episode": "S3E23",
+    "sources": [
+      {
+        "source": "src-master-archive-s3e23",
+        "episode": "S3E23",
+        "lines": [
+          "979452-979601"
+        ]
+      },
+      {
+        "source": "src-continuity-index-s3e23",
+        "episode": "S3E23"
+      }
+    ]
+  },
+  {
+    "id": "fact-opposition-escapes",
+    "statement": "Undertow (Nagisa Minazuki) and Deadzone (Denpa Konran) escape, and Miharu Hayashi escapes. All three remain affiliated with the Opposition.",
+    "classification": "story-canon",
+    "subjects": [
+      "char:nagisa-minazuki",
+      "char:denpa-konran",
+      "char:miharu-hayashi"
+    ],
+    "episode": "S3E23",
+    "sources": [
+      {
+        "source": "src-master-archive-s3e23",
+        "episode": "S3E23"
+      },
+      {
+        "source": "src-continuity-index-s3e23",
+        "episode": "S3E23"
+      }
+    ]
+  },
+  {
+    "id": "fact-nagisa-surname-hint",
+    "statement": "Nagisa Minazuki makes a remark about a family surname that is only a hint. No family relation to the Shimizu or Harinomiya families is confirmed.",
+    "classification": "unconfirmed",
+    "subjects": [
+      "char:nagisa-minazuki"
+    ],
+    "episode": "S3E23",
+    "sources": [
+      {
+        "source": "src-master-archive-s3e23",
+        "episode": "S3E23",
+        "lines": [
+          "981734-981803"
+        ]
+      },
+      {
+        "source": "src-continuity-index-s3e23",
+        "episode": "S3E23"
+      }
+    ]
+  },
+  {
+    "id": "fact-patchkit-transport-frame",
+    "statement": "Ririka's team built a working transport frame from compatible older mechanical components and professionals tested and approved it after a failure and a clearance correction. It reached Junichi's department. It is not a finished PATCHKIT.",
+    "classification": "story-canon",
+    "subjects": [
+      "char:hoshino-ririka"
+    ],
+    "episode": "S3E23",
+    "sources": [
+      {
+        "source": "src-master-archive-s3e23",
+        "episode": "S3E23",
+        "lines": [
+          "983148-983301"
+        ]
+      },
+      {
+        "source": "src-continuity-index-s3e23",
+        "episode": "S3E23"
+      }
+    ]
+  },
+  {
+    "id": "fact-umiko-chose-rescue",
+    "statement": "Umiko refuses to let others decide her future, including a friend trying to free her, and chooses rescue. No marriage is settled.",
+    "classification": "story-canon",
+    "subjects": [
+      "char:umiko-shimizu",
+      "char:suiya-harinomiya",
+      "char:miharu-hayashi"
+    ],
+    "episode": "S3E23",
+    "sources": [
+      {
+        "source": "src-master-archive-s3e23",
+        "episode": "S3E23",
+        "lines": [
+          "980338-980533"
+        ]
+      },
+      {
+        "source": "src-continuity-index-s3e23",
+        "episode": "S3E23"
+      }
+    ]
+  },
+  {
+    "id": "fact-suiya-arm-broken",
+    "statement": "Suiya Harinomiya's arm is still broken at the end of S3E23, and he remains an injured civilian artist.",
+    "classification": "story-canon",
+    "subjects": [
+      "char:suiya-harinomiya"
+    ],
+    "episode": "S3E23",
+    "sources": [
+      {
+        "source": "src-master-archive-s3e23",
+        "episode": "S3E23",
+        "lines": [
+          "984628-984749"
+        ]
+      },
+      {
+        "source": "src-continuity-index-s3e23",
+        "episode": "S3E23"
+      }
+    ]
+  },
+  {
+    "id": "fact-s3-title-status",
+    "statement": "The S3E01 and S3E09 titles remain working titles and S3E03 is confirmed. Both S3E05 and S3E06 are preserved as episodes.",
+    "classification": "creator-confirmed",
+    "subjects": [],
+    "episode": "S3E23",
+    "sources": [
+      {
+        "source": "src-continuity-index-s3e23",
+        "episode": "S3E23"
+      },
+      {
+        "source": "src-savepoint-s3e23"
+      }
+    ]
+  }
+]
