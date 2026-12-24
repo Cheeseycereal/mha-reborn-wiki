@@ -72,5 +72,16 @@
       "organizations:harinomiya-conglomerate",
       "characters:nekozawa-miharu"
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "type": "content",
+    "title": "Genga and Kohane updates",
+    "summary": "Listed Genga Hanabusa as a member of the Opposition and added Kohane Morisawa's identity as a trans girl.",
+    "affected": [
+      "characters:genga-hanabusa",
+      "characters:kohane-morisawa",
+      "organizations:the-opposition"
+    ]
   }
 ]

@@ -5,13 +5,13 @@ nicknames: []
 roles: ["hero-student"]
 generation: "reborn"
 birthday: "04-18"
-summary: "Soft-spoken Class 1-A student who values her classmates and enjoys shared humor with Shō."
+summary: "Soft-spoken Class 1-A student and Sonic fan with deer traits and a pastel style. She is a trans girl."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 10, "internship": "Vine", "licenseStatus": "Passed — confirmed", "practicum": "Community Outreach and Civilian Welfare", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "Mebuki", "quirks": ["verdant-crown"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 11"}, {"source": "src-roster-development-branch", "lines": ["1373-4456"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}], "appearance": "Deer-like facial features and antlers with a distinctive facial crest."}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 11"}, {"source": "src-roster-development-branch", "lines": ["1373-4456"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}]
-updated: "2026-12-22"
+sources: [{"source": "src-master-archive", "lines": ["532662-532821", "534214-535483"], "episode": "S2E24"}, {"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 11"}, {"source": "src-roster-development-branch", "lines": ["1373-4456"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}]
+updated: "2026-12-23"
 ---
 
-Soft-spoken Class 1-A student who values her classmates and enjoys shared humor with Shō.
+Soft-spoken Class 1-A student and Sonic fan with deer traits and a pastel style. She is a trans girl.
 
 ## Education and placements
 
@@ -34,6 +34,10 @@ Soft-spoken, considerate and people-pleasing; also very online and playful, enjo
 Lotus-inspired pink and ivory outfit with sage ribbons, floral ornamentation and flowing sleeves.
 
 Artwork is supplied separately by the Creator.
+
+## Identity
+
+Kohane is a trans girl. She tells her classmates in S2E24, while they are trapped in Arbiter's rigged game and she is afraid she does not count as a real magical girl. Koharu, Ranka, Ririka, Rei, Kinuha, Haon and Heart☆Punch all stand by her, and Hinata apologizes for her earlier comments about Kohane's voice. Heart☆Punch reminds her that Blooming♡Fawn is still a magical girl.
 
 ## Personality and habits
 
