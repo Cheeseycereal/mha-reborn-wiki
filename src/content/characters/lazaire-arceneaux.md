@@ -7,8 +7,8 @@ generation: "reborn"
 birthday: "10-21"
 summary: "Lazaire is one of the Arceneaux twins, a first-year General Studies student with transfer ambitions."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "general-studies", "class": "ua-general-studies", "schoolYear": 1, "licenseStatus": "Separate departmental pathway", "practicum": "Hero Course transfer preparation and consideration", "examStatus": "Transfer under consideration; not transferred"}, "quirks": ["vampire-bloodshift"], "sources": [{"source": "src-character-roster", "note": "General Studies, row 6"}]}]
-sources: [{"source": "src-character-roster", "note": "General Studies, row 6"}]
-updated: "2026-12-22"
+sources: [{"source": "src-character-roster", "note": "General Studies, row 6"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
+updated: "2026-12-24"
 ---
 
 Lazaire is one of the Arceneaux twins, a first-year General Studies student with transfer ambitions.
@@ -18,7 +18,6 @@ Lazaire is one of the Arceneaux twins, a first-year General Studies student with
 - **Licensing:** Separate departmental pathway
 - **Practicum pathway:** Hero Course transfer preparation and consideration
 - **Current placement status:** Transfer under consideration; not transferred
-
 
 ## Quirk
 
@@ -35,3 +34,21 @@ Deep brown skin, loose jet-black coily curls, crimson eyes, pointed ears, subtle
 ## Friends and story role
 
 Zélienne's twin brother; nephew of Star Odelle Arceneaux. From the Southern United States; relocated to Japan to join Star. Vlad King is fond of the twins. Inspired by Mio to pursue a Hero Course transfer after the Sports Festival.
+
+## Season II and III
+
+- Watches Mio, a General Studies student, do well at the Sports Festival and decides to try for the Hero Course.
+- **I BITE (S3E12–S3E14):** Develops an enormous crush on Naoya and cooks him breakfast. They are involved without ever defining it, and it is not always good for him.
+
+## Season IV
+
+- **S4E8:** Texts Naoya throughout his classmates' interrogation.
+- **S4E10:** Carries two trays and three conversations across the courtyard, smiling. Taiga asks to take one of the trays. In the finale, he closes Naoya's window.
+- **My Moon My Man:** Shades a small moon in his planner every night to record how warm Naoya was. He asks where he stands, and asks Naoya to be a little nice about it. When the answer is cruel, he sets Naoya's head down on the bench, says goodnight and leaves. He does not make a scene. He just stops: no breakfast, no moons. When Naoya finally says something honest, Lazaire tells him it does not fix what he said. He shades half.
+
+## Relationships in depth
+
+- **Naoya:** Someone he likes a great deal and is learning not to orbit.
+- **Zélienne:** His twin and loudest defender.
+- **Star:** Their aunt, who took them in.
+- **Minato and Taiga:** Friends who notice when he is carrying too much.

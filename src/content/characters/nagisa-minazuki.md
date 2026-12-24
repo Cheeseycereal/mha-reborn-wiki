@@ -9,8 +9,9 @@ generation: "reborn"
 summary: "Masked Opposition member introduced in S3E23 as Undertow. His Quirk, Equilibrium, assigns water a different direction of down."
 firstAppearance: "S3E23"
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": ["org:the-opposition"], "villainName": "Undertow", "quirks": ["equilibrium"], "sources": [{"source": "src-master-archive-s3e23", "lines": ["978950-982760"], "episode": "S3E23"}, {"source": "src-continuity-index-s3e23", "episode": "S3E23"}]}]
-sources: [{"source": "src-master-archive-s3e23", "lines": ["978950-982760"], "episode": "S3E23"}, {"source": "src-continuity-index-s3e23", "episode": "S3E23"}, {"source": "src-character-roster", "note": "roster and S3E22–S3E23 screen appearances"}]
-updated: "2026-12-22"
+sources: [{"source": "src-master-archive-s3e23", "lines": ["978950-982760"], "episode": "S3E23"}, {"source": "src-continuity-index-s3e23", "episode": "S3E23"}, {"source": "src-character-roster", "note": "roster and S3E22–S3E23 screen appearances"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
+updated: "2026-12-24"
+latestAppearance: "S4E11"
 ---
 
 Masked Opposition member introduced in S3E23 as Undertow. His Quirk, Equilibrium, assigns water a different direction of down.
@@ -30,3 +31,7 @@ A teenage boy in an almost immaculate translucent raincoat that catches blue and
 ## Personality
 
 Soft-spoken, polite and detached. He is fascinated by unusual Quirks and by people who understand his.
+
+## Season IV
+
+**S4E11** visits the Opposition's lab, which has become a home with a big rug, slippers under the coffee table and drawings stuck to the equipment. Nagisa has sat through twenty minutes of the same six-second clip with great politeness. Later he picks up the laundry basket Kurage is sleeping in and moves it out of the way of the dinner stampede.

@@ -8,6 +8,7 @@ summary: "Professional hero associated with Ranri’s internship."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "heroName": "Chargebolt", "quirks": ["electrification"], "sources": [{"source": "src-continuity-index"}]}]
 sources: [{"source": "src-continuity-index"}, {"source": "src-mha-epilogue"}]
 updated: "2026-12-22"
+latestAppearance: "S4E11"
 ---
 
 Professional hero associated with Ranri’s internship.

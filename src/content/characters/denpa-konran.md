@@ -8,8 +8,9 @@ generation: "reborn"
 summary: "Masked Opposition member introduced in S3E22 as Deadzone. Her Quirk, Interference, disrupts electronic equipment."
 firstAppearance: "S3E22"
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": ["org:the-opposition"], "villainName": "Deadzone", "quirks": ["interference"], "sources": [{"source": "src-master-archive-s3e23", "lines": ["974504-974847", "978388-981311"], "episode": "S3E22"}, {"source": "src-continuity-index-s3e23", "episode": "S3E22"}]}]
-sources: [{"source": "src-master-archive-s3e23", "lines": ["974504-974847", "978388-981311"], "episode": "S3E22"}, {"source": "src-continuity-index-s3e23", "episode": "S3E22"}, {"source": "src-character-roster", "note": "roster and S3E22–S3E23 screen appearances"}]
-updated: "2026-12-22"
+sources: [{"source": "src-master-archive-s3e23", "lines": ["974504-974847", "978388-981311"], "episode": "S3E22"}, {"source": "src-continuity-index-s3e23", "episode": "S3E22"}, {"source": "src-character-roster", "note": "roster and S3E22–S3E23 screen appearances"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
+updated: "2026-12-24"
+latestAppearance: "S4E11"
 ---
 
 Masked Opposition member introduced in S3E22 as Deadzone. Her Quirk, Interference, disrupts electronic equipment.
@@ -28,3 +29,7 @@ Enormous vanilla-blonde ponytails tied at uneven heights, streaked with raspberr
 ## Personality
 
 Excitable, irreverent, easily distracted and disturbingly indifferent to consequences. She treats the disaster like entertainment.
+
+## Season IV
+
+**S4E11** visits the Opposition's lab, which has become a home with a big rug, slippers under the coffee table and drawings stuck to the equipment. Denpa rewinds the same six seconds of a news broadcast over and over until Nagisa begs her to stop.

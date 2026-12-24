@@ -222,5 +222,141 @@
         "source": "src-continuity-index"
       }
     ]
+  },
+  {
+    "id": "tl-s4-exhibition-disaster",
+    "title": "The reconstruction district emergency",
+    "description": "The Opposition strikes the exhibition. Hall C collapses and Aaliyah is reunited with Ririka.",
+    "order": 140,
+    "when": {
+      "episode": "S3E22",
+      "label": "The Opposition strikes the exhibition. Hall C collapses and Aaliyah is reunited with Ririka.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S3E22",
+    "sources": [
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "tl-s4-aki",
+    "title": "Aki returns",
+    "description": "Aaliyah recognizes the man beside Ririka.",
+    "order": 150,
+    "when": {
+      "episode": "S4E1",
+      "label": "Aaliyah recognizes the man beside Ririka.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E1",
+    "sources": [
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "tl-s4-reina",
+    "title": "Reina earns her license",
+    "description": "Two classes celebrate.",
+    "order": 160,
+    "when": {
+      "episode": "S4E2",
+      "label": "Two classes celebrate.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E2",
+    "sources": [
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "tl-s4-pink-triangle",
+    "title": "Pink Triangle",
+    "description": "Haruki and Ririka go out for the day. Junichi and Hinata share a secret.",
+    "order": 170,
+    "when": {
+      "episode": "S4E5",
+      "label": "Haruki and Ririka go out for the day. Junichi and Hinata share a secret.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E5",
+    "sources": [
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "tl-s4-health",
+    "title": "Health class",
+    "description": "U.A. answers its students' questions.",
+    "order": 180,
+    "when": {
+      "episode": "S4E8",
+      "label": "U.A. answers its students' questions.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E8",
+    "sources": [
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "tl-s4-grits",
+    "title": "The park and the kitchen",
+    "description": "Umiko fights Miharu, and Mirei fights back.",
+    "order": 190,
+    "when": {
+      "episode": "S4E9",
+      "label": "Umiko fights Miharu, and Mirei fights back.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E9",
+    "sources": [
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "tl-s4-invitation",
+    "title": "The invitation",
+    "description": "Liora asks Haruki to her dance. Haruki manifests Blackwhip.",
+    "order": 200,
+    "when": {
+      "episode": "S4E11",
+      "label": "Liora asks Haruki to her dance. Haruki manifests Blackwhip.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E11",
+    "sources": [
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "tl-s4-hospital",
+    "title": "The hospital",
+    "description": "Junichi examines the injured student.",
+    "order": 210,
+    "when": {
+      "episode": "S4E12",
+      "label": "Junichi examines the injured student.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E12",
+    "sources": [
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
   }
 ]

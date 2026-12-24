@@ -7,8 +7,8 @@ generation: "reborn"
 birthday: "01-25"
 summary: "Class 1-B Hero Course student with the Quirk Dormant State. Energetic when awake; competent athlete and rescue student."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "heroName": "Hibernation", "canon": {"classification": "unconfirmed"}, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-b", "schoolYear": 1, "licenseStatus": "Individual final result not published", "practicum": "Emergency Management and Institutional Preparedness", "examStatus": "Approved placement; practicum ongoing"}, "quirks": ["dormant-state"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-B (20 Seats), row 21"}]}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-B (20 Seats), row 21"}]
-updated: "2026-12-22"
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-B (20 Seats), row 21"}, {"source": "src-continuity-index-s4e12"}]
+updated: "2026-12-24"
 ---
 
 Class 1-B Hero Course student with the Quirk Dormant State. Energetic when awake; competent athlete and rescue student.
@@ -41,3 +41,10 @@ Tousled dark auburn hair, warm amber-brown eyes, easy smile and alert expression
 Dark forest-green insulated rescue jacket, orange visibility panels, off-white padded collar, reinforced trousers, gloves and boots. Modular ordinary emergency supplies, identification patches and biometric telemetry allow teammates to monitor dormancy. Protective outer layers adjust for comfort and access; no self-sealing confinement. Rescue-oriented silhouette emphasizes reliability rather than sleep imagery.
 
 *Parts of this profile are still working drafts and may change.*
+
+## Competition record
+
+| Event | Result |
+| --- | --- |
+| Sports Festival, round one | 35th of the 42 who advanced |
+| Sports Festival, round two | 12th of 14 teams with Genta Koshimizu and Aoyagi Minato (4,400 points) |

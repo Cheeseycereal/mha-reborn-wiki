@@ -1,0 +1,23 @@
+---
+spoilerFrom: "S4E5"
+canon: {"classification": "story-canon"}
+title: "PINK TRIANGLE"
+kind: "episode"
+season: 4
+episode: 5
+status: "complete"
+arc: "little-girls"
+summary: "Haruki and Ririka try to work out whether they like each other. By the end, the audience learns that Hinata is the one in love."
+sources: [{"source": "src-master-archive-s4e12", "lines": ["1024899-1038413"], "episode": "S4E5"}, {"source": "src-continuity-index-s4e12"}]
+stub: false
+scenes: [{"title": "1–6 — How did you know?", "summary": "At the Amajiki house, Haruki asks Tamaki how he knew he liked Aaliyah. Tamaki tells him about meeting her on the Route 47 bus and catching her laptop, and admits she confessed first because he was afraid of being turned down."}, {"title": "7–13 — So, Hypothetically…", "summary": "Haruki never got this talk from his father. Tamaki, extremely flustered, explains that there is no single way to know, that admiring someone is not the same as wanting to be them, and that he used to wish he were more like Mirio."}, {"title": "14–17 — A Special Guest", "summary": "A flashback shows Aaliyah on a men's podcast, asked whether she would submit to her husband. She asks whether there is an application process, eats the free biscuits and leaves the hosts speechless."}, {"title": "18–20 — Becoming Somebody", "summary": "Tamaki explains the difference between growing and becoming someone else to please people. Leftovers follow."}, {"title": "21–24 — Maybe", "summary": "Haruki tells the boys he might like Ririka, or might only think so because everyone keeps asking. Raiku reveals the plan to set up Hinata and Junichi."}, {"title": "25–40 — Meanwhile, in Class 1-H", "summary": "Hinata asks Ririka about romance. Ririka says Haruki is her best friend and describes a future agency where everyone works together. She has never had time to think about it, because someone at home always needed something."}, {"title": "41–47 — Professor Midoriya", "summary": "Haruki asks Midoriya the same questions and gets nearly the same advice, right down to the embarrassed hand on the neck."}, {"title": "48–55 — Pretty Quirks", "summary": "Ririka worries that she is loud, messy and plain, and wonders whether anyone would like someone like her."}, {"title": "56–63 — Two separate arrangements", "summary": "Two outings are set for Saturday: Haruki with Ririka and Junichi with Hinata. Hinata corners Haruki and demands to know his intentions."}, {"title": "64–82 — Saturday", "summary": "Junichi and Hinata have a pleasant day that neither reads as romance. Haruki and Ririka lose their minds over a desk lamp. When Ririka calls herself plain, Haruki spends five minutes telling her why she is wrong, and both admit they feel behind everyone else."}, {"title": "83–93 — A Mutual Understanding", "summary": "On the way home, Hinata and Junichi each guess the truth about the other. Junichi is gay. Hinata likes girls. They compare types and laugh the whole way back."}, {"title": "96–110 — The Actual Title Card", "summary": "Ririka mentions wanting to reunite Asagiri with his old friends. Haruki tries to ask her out on the wall outside the dorm while half of 1-A watches through the window. Hinata runs in with matching rings for her and Ririka and takes her away. Haruki sees how Hinata looks at Ririka, and the title changes from BANG BANG to PINK TRIANGLE."}, {"title": "111–115 — My Condolences", "summary": "1-A gives Haruki a blanket and a glass of water. He is not heartbroken. Then Liora calls, and he shows her the giant pink Fuggler he bought her."}, {"title": "Post-credits — Ask her about Aki", "summary": "Asagiri runs into Haruki, claims Aaliyah hugged him, and tells him to ask her about Aki."}]
+featuredCharacters: ["haruki-sobu", "hoshino-ririka", "tachibana-hinata", "junichi-ishikawa", "tamaki-amajiki", "aaliyah-moreau", "izuku-midoriya", "raiku-kumonari", "kota-izumi", "koki-terumoto", "ranri-hoden", "taiga-tatsumi", "shindo-reina", "megurihoshi-ritsu", "megurine-fukuto", "liora-izumi", "asagiri"]
+libraryNotes: "Library audience reactions sit outside the story. They do not add screen events or give story characters new knowledge."
+updated: "2026-12-24"
+---
+
+Haruki and Ririka try to work out whether they like each other. By the end, the audience learns that Hinata is the one in love.
+
+The episode was announced under the title BANG BANG, which turned out to be a decoy. Scenes 83 and 84 were revised so that Junichi and Hinata ride the same train back to U.A.
+
+Haruki and Ririka never become a couple. In the story, Junichi and Hinata keep what they told each other private, and Ririka does not know how Hinata feels.

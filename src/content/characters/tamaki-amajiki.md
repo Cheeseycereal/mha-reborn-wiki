@@ -6,8 +6,9 @@ roles: ["pro-hero"]
 generation: "original"
 summary: "Professional hero employed by Fat Gum and spouse of Aaliyah Moreau."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": ["agency:fat-gum-agency"], "heroName": "Suneater", "quirks": ["manifest"], "sources": [{"source": "src-continuity-index"}]}]
-sources: [{"source": "src-continuity-index"}, {"source": "src-mha-original-character-guide"}, {"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff"}]
-updated: "2026-12-22"
+sources: [{"source": "src-continuity-index"}, {"source": "src-mha-original-character-guide"}, {"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
+updated: "2026-12-24"
+latestAppearance: "S4E11"
 ---
 
 Professional hero employed by Fat Gum and spouse of Aaliyah Moreau.
@@ -27,3 +28,17 @@ Reserved, perceptive, compassionate, exceptionally skilled.
 ## Interns and connections
 
 Koki Terumoto. Fat Gum remains owner; Tamaki mentors Koki while Fat Gum mentors Akane.
+
+## Family
+
+Tamaki met Aaliyah on the Route 47 bus, when he caught the laptop she was about to drop. She confessed first, because he was afraid she would say no. They have a daughter, Nami, who is four.
+
+## In REBORN
+
+- **City of Tomorrow:** Fights through Mathilda's guardian Chimera and reaches the captured heroes.
+- **S4E1:** Notices that his wife is not all right and gives her the room she asks for.
+- **S4E5:** Haruki asks him how he knew he was in love, and then asks several worse questions. Tamaki answers all of them, bright red. He tells Haruki that growing is different from becoming someone else to please people, and that he spent years wishing he were more like Mirio.
+- **S4E6:** Hosts the dinner where Haruki asks about Aki.
+- **S4E11:** Attends the briefing about the Opposition.
+
+He does not know that Aki is alive.

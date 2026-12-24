@@ -1,19 +1,21 @@
 {
   "$comment": "Series status shown on the homepage and save-point page. Everything else (latest completed episode, counts, recent articles) is derived from content files.",
-  "currentSeason": 3,
-  "currentArc": "give-me-strength",
+  "currentSeason": 4,
+  "currentArc": "madcap-mirage",
   "featuredCharacter": "haruki-sobu",
   "featuredArtwork": null,
   "savePoint": {
-    "note": "S3E23 — ZERO GRAVITY is complete and ends Season III (23 of 23). Season IV, Episode 1 is unstarted and waits for Creator direction and title. No time skip, recovery, romance, arrest or remedial licensing result is assumed.",
+    "note": "S4E12 — SOMETHING TO GRAB. is in progress and stops after Scene 25. LITTLE GIRLS (S4E1 to S4E10) and its four extras are complete.",
     "openThreads": [
-      "Reversal is detained; Undertow, Deadzone and Miharu remain at large and affiliated with the Opposition.",
-      "Mayu's underground purpose remains unresolved.",
-      "Investigators have no final finding on Harinomiya liability.",
-      "Aaliyah survived and was reunited with Ririka, but neither her recovery nor PATCHKIT is complete.",
-      "Suiya remains an injured civilian artist; Umiko keeps authority over her relationships and no marriage is settled.",
-      "Recovery, housing, care and access remain live concerns in the reconstruction district.",
-      "The remedial licensing routes for Koharu, Naoya and others continue."
+      "Liora's dance has not happened, and the gummy is still in the tin in her schoolbag.",
+      "Haruki's hospital test results are not known, and Blackwhip has appeared only once.",
+      "The injured examinee's original Quirk is still present, but there is no cure.",
+      "Ririka has given Asagiri the finished device and does not know what it is for.",
+      "Aaliyah has told nobody that Aki is alive.",
+      "Mirei and Genjirō are in separate rooms and calling it an accident.",
+      "Kaname has made no settlement with the Harinomiyas.",
+      "Miharu remains with the Opposition.",
+      "Eri has not been asked to use Rewind."
     ]
   }
 }

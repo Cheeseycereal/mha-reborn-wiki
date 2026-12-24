@@ -8,6 +8,7 @@ summary: "Professional hero and Shō Hakuen’s internship mentor."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "heroName": "Nejire Chan", "quirks": ["wave-motion"], "sources": [{"source": "src-continuity-index"}]}]
 sources: [{"source": "src-continuity-index"}, {"source": "src-mha-original-character-guide"}]
 updated: "2026-12-22"
+latestAppearance: "S4E11"
 ---
 
 Professional hero and Shō Hakuen’s internship mentor.

@@ -176,5 +176,202 @@
         ]
       }
     ]
+  },
+  {
+    "id": "know-aaliyah-asagiri",
+    "character": "aaliyah-moreau",
+    "topic": "Asagiri is Aki",
+    "learned": {
+      "episode": "S4E1",
+      "how": "Recognized him in person"
+    },
+    "knows": [
+      "Asagiri is the man she knew as Aki.",
+      "He works with villains and is close to her students."
+    ],
+    "doesNotKnow": [
+      "He can regenerate, and survived being shot.",
+      "He commissioned the device she helped improve."
+    ],
+    "hasShared": "no",
+    "libraryAudienceKnows": "yes",
+    "spoilerFrom": "S4E1",
+    "sources": [
+      {
+        "source": "src-master-archive-s4e12",
+        "episode": "S4E1"
+      },
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "know-haruki-aki",
+    "character": "haruki-sobu",
+    "topic": "Asking about Aki",
+    "learned": {
+      "episode": "S4E6",
+      "how": "Dinner at the Amajiki house"
+    },
+    "knows": [
+      "Aki hurt Aaliyah and turned people against her.",
+      "Asagiri told him to ask about it."
+    ],
+    "doesNotKnow": [
+      "Asagiri and Aki are the same person."
+    ],
+    "hasShared": "no",
+    "libraryAudienceKnows": "yes",
+    "spoilerFrom": "S4E6",
+    "sources": [
+      {
+        "source": "src-master-archive-s4e12",
+        "episode": "S4E6"
+      },
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "know-ririka-asagiri",
+    "character": "hoshino-ririka",
+    "topic": "Asagiri",
+    "learned": {
+      "episode": "S4E6",
+      "how": "His own account",
+      "from": "asagiri"
+    },
+    "knows": [
+      "He is a scientist who used to know Aaliyah."
+    ],
+    "doesNotKnow": [
+      "He is Aki.",
+      "He works with the Opposition.",
+      "What her device is for."
+    ],
+    "hasShared": "partial",
+    "libraryAudienceKnows": "yes",
+    "spoilerFrom": "S4E6",
+    "sources": [
+      {
+        "source": "src-master-archive-s4e12",
+        "episode": "S4E6"
+      },
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "know-hinata-junichi",
+    "character": "tachibana-hinata",
+    "topic": "Junichi is gay",
+    "learned": {
+      "episode": "S4E5",
+      "how": "Conversation on the way home",
+      "from": "junichi-ishikawa"
+    },
+    "knows": [
+      "Junichi likes boys."
+    ],
+    "doesNotKnow": [],
+    "hasShared": "no",
+    "libraryAudienceKnows": "yes",
+    "spoilerFrom": "S4E5",
+    "sources": [
+      {
+        "source": "src-master-archive-s4e12",
+        "episode": "S4E5"
+      },
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "know-junichi-hinata",
+    "character": "junichi-ishikawa",
+    "topic": "Hinata likes girls",
+    "learned": {
+      "episode": "S4E5",
+      "how": "Conversation on the way home",
+      "from": "tachibana-hinata"
+    },
+    "knows": [
+      "Hinata likes girls."
+    ],
+    "doesNotKnow": [],
+    "hasShared": "no",
+    "libraryAudienceKnows": "yes",
+    "spoilerFrom": "S4E5",
+    "sources": [
+      {
+        "source": "src-master-archive-s4e12",
+        "episode": "S4E5"
+      },
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "know-heroes-shiori",
+    "character": "hawks",
+    "topic": "Shiori's Quirk",
+    "learned": {
+      "episode": "S4E11",
+      "how": "Investigation briefing"
+    },
+    "knows": [
+      "Shiori is thirteen.",
+      "She has a working artificial All For One.",
+      "An unidentified man has been photographed with the group."
+    ],
+    "doesNotKnow": [
+      "Aaliyah knows who the man is."
+    ],
+    "hasShared": "partial",
+    "libraryAudienceKnows": "yes",
+    "spoilerFrom": "S4E11",
+    "sources": [
+      {
+        "source": "src-master-archive-s4e12",
+        "episode": "S4E11"
+      },
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "know-junichi-examinee",
+    "character": "junichi-ishikawa",
+    "topic": "The injured examinee's Quirk",
+    "learned": {
+      "episode": "S4E12",
+      "how": "Touched his hand with permission"
+    },
+    "knows": [
+      "The original Quirk is still there.",
+      "Something that does not belong is mixed into it."
+    ],
+    "doesNotKnow": [
+      "What was used on him.",
+      "How to undo it."
+    ],
+    "hasShared": "partial",
+    "libraryAudienceKnows": "yes",
+    "spoilerFrom": "S4E12",
+    "sources": [
+      {
+        "source": "src-master-archive-s4e12",
+        "episode": "S4E12"
+      },
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
   }
 ]

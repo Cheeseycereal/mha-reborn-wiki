@@ -7,8 +7,9 @@ generation: "reborn"
 birthday: "06-21"
 summary: "Vibration-based mobility and rescue specialist; close friend of Kinuha."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 11, "internship": "Earphone Jack", "licenseStatus": "Individual final result not published", "practicum": "Media Communications and Public Information", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "BOP!", "quirks": ["pulse-pop"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 12"}, {"source": "src-roster-development-branch", "lines": ["5204-5362"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}], "appearance": "Deep-brown skin, amber-orange eyes, freckles, textured black space buns with face-framing braids."}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 12"}, {"source": "src-roster-development-branch", "lines": ["5204-5362"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}]
-updated: "2026-12-22"
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 12"}, {"source": "src-roster-development-branch", "lines": ["5204-5362"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
+updated: "2026-12-24"
+firstAppearance: "S2E1"
 ---
 
 Vibration-based mobility and rescue specialist; close friend of Kinuha.
@@ -19,7 +20,6 @@ Vibration-based mobility and rescue specialist; close friend of Kinuha.
 - **Practicum pathway:** Media Communications and Public Information
 - **Current placement status:** Approved placement; practicum ongoing
 - **Internship:** Earphone Jack
-
 
 ## Quirk
 
@@ -46,3 +46,22 @@ Youthful Black girl with rich deep-brown skin, warm amber-orange eyes, small fre
 ## Costume details
 
 The oversized cropped black biker jacket with exaggerated balloon sleeves, silver studs, angular lapels, orange and neon-yellow ribbon accents and translucent iridescent sleeve overlays. Asymmetrical white top with scalloped orange trim; black studded choker; high-waisted black shorts with silver studs, orange stitching and chunky belt with translucent spherical charms; opaque burnt-orange tights; mid-calf black boots with silver buttons and orange platform soles. Long orange and neon-yellow ribbons alongside rainbow-reflective translucent ribbons; rounded petal-like waist panels resembling stylized fairy wings; bubble ornaments, rounded geometric accessories and playful futuristic metallic hardware.
+
+## Season II and III
+
+- **Equipment trials:** Beats Ranri in 3:52 with Tōya's gear.
+- **Internship:** Chooses the hero name **BOP!** and trains with Earphone Jack.
+- **S2E24:** Stands by Kohane in Arbiter's rigged game.
+
+## Season IV
+
+- **S4E6:** Joins the girls' argument about fictional crushes and older men.
+
+## Competition record
+
+| Event | Result |
+| --- | --- |
+| First battle trial (S2E4–S2E5) | Lost with Kinuha Kagenui against Hinako Hakoniwa and Hayato Homura |
+| Sports Festival, round one | 18th of the 42 who advanced |
+| Sports Festival, round two | 9th of 14 teams with Taiga Tatsumi and Ranka Kurogane (6,800 points) |
+| Equipment trial (S2E18–S2E19) | Beat Ranri Hōden in 3:52 |

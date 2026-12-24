@@ -7,8 +7,10 @@ generation: "reborn"
 birthday: "08-08"
 summary: "Lively Core Five member with Electro Spider; part of the entrance-examination trio."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 20, "internship": "Cellophane", "licenseStatus": "Passed — confirmed", "practicum": "Neighborhood Outreach and Public Engagement", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "Webolt", "quirks": ["electro-spider"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 21"}, {"source": "src-roster-development-branch", "lines": ["6607-6632"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}]}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 21"}, {"source": "src-roster-development-branch", "lines": ["6607-6632"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}]
-updated: "2026-12-22"
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 21"}, {"source": "src-roster-development-branch", "lines": ["6607-6632"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
+updated: "2026-12-24"
+firstAppearance: "S1E12"
+latestAppearance: "S4E11"
 ---
 
 Lively Core Five member with Electro Spider; part of the entrance-examination trio.
@@ -19,7 +21,6 @@ Lively Core Five member with Electro Spider; part of the entrance-examination tr
 - **Practicum pathway:** Neighborhood Outreach and Public Engagement
 - **Current placement status:** Approved placement; practicum ongoing
 - **Internship:** Cellophane
-
 
 ## Quirk
 
@@ -46,3 +47,35 @@ Youthful androgynous boy with warm deeply tanned skin, sharp features, narrow pa
 ## Costume details
 
 Fitted jet-black bodysuit with thin angular golden spiderweb patterns across torso, arms and legs, reminiscent of arachnid exoskeleton. Oversized black hood with golden lining surrounds completely featureless black mask with two luminous almond-shaped golden-white eyes. Short asymmetrical black mantle with dramatically raised collar concealing lower face, sharp pointed edges, gold embroidery and cross-stitch fastenings; elongated angular back point with large stylized golden spider emblem. Black gloves with golden web/geometric details; tall golden-yellow boots with angular black accents extending above knees. Minimalist striking silhouette contrasts mysterious concealed hero persona with expressive chaotic civilian appearance; gold echoes his electrically charged golden webs.
+
+## Season II and III
+
+- Meets Haruki and Junichi at the entrance exam (S1E12), vouches for Haruki afterward and tries to find out whether he is all right.
+- **Sports Festival:** Fourth in both early rounds. Loses to Koki in the tournament.
+- **Equipment trials:** Beats Shun in 3:46 with Iroha's gear.
+- **Internship:** Chooses the hero name **Webolt** and trains with Cellophane.
+- **City of Tomorrow:** He and Ranri shut down the exchange machine together.
+- **Licensing (S3E10):** Passes.
+
+## Season IV
+
+- **S4E5:** Runs an extraordinarily complicated scheme to get Haruki and Ririka together by sending Junichi and Hinata on a decoy date. It succeeds at everything except its purpose.
+- **S4E10:** Reacts to Taiga pushing a chair into Kohane with "Chivalry killed her."
+- **S4E11:** Takes part in Haruki's dormitory trial with enormous enthusiasm.
+
+## Relationships in depth
+
+- **Junichi:** The other half of every bad idea.
+- **Kota:** They argue as a hobby.
+- **Koharu and Ranri:** Fellow agents of chaos.
+- **Fukuto:** A friend he once had to apologize to properly, and did.
+
+## Competition record
+
+| Event | Result |
+| --- | --- |
+| First battle trial (S2E4–S2E5) | Won with Junichi Ishikawa against Ranka Kurogane and Taiga Tatsumi |
+| Sports Festival, round one | 4th of the 42 who advanced |
+| Sports Festival, round two | 4th of 14 teams with Junichi Ishikawa and Tachibana Hinata (22,050 points) |
+| Tournament, round of 16 | Lost to Koki Terumoto |
+| Equipment trial (S2E18–S2E19) | Beat Shun Ranzō in 3:46 |

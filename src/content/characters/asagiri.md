@@ -1,13 +1,65 @@
 ---
 canon: {"classification": "creator-confirmed"}
-name: "Asagiri"
-nicknames: []
-roles: ["other"]
+name: "Akihito Asagiri"
+nicknames: ["Aki"]
+roles: ["antagonist"]
 generation: "original"
-summary: "A mysterious figure in the wider investigation."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "quirks": [], "sources": [{"source": "src-continuity-index"}]}]
-sources: [{"source": "src-continuity-index"}]
-updated: "2026-12-18"
+summary: "A pleasant man in dark sunglasses who befriends U.A. students and works with the Opposition. He is also Aki, the man who abused Aaliyah when she was a teenager."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Scientist"], "affiliations": ["org:the-opposition"], "quirks": [], "sources": [{"source": "src-continuity-index"}]}]
+sources: [{"source": "src-continuity-index"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
+updated: "2026-12-24"
+aliases: ["Aki", "Asagiri"]
+spoilerFrom: "S4E1"
+firstAppearance: "S1E2"
+latestAppearance: "S4E12"
 ---
 
-A mysterious figure in the wider investigation.
+A pleasant man in dark sunglasses who befriends U.A. students and works with the Opposition. He is also Aki, the man who abused Aaliyah when she was a teenager.
+
+## Overview
+
+To Haruki, Liora and Ririka, Asagiri is the friendly adult who praises a mural, remembers a project and always has time to listen. To the Opposition he is a scientist and something like a caretaker. To Aaliyah he is Aki, an intelligent Nomu she believed was dead.
+
+He rarely lies outright. He takes something true about a person, such as Aaliyah's habit of joking when things get serious, and uses it to make people doubt her.
+
+## Appearance and manner
+
+Ordinary height, immaculate clothes, black hair, dark glasses and a constant smile. In the *Lemons* finale he is the only person on screen who does not look tired.
+
+## Abilities
+
+- **His eyes:** He compares his Quirk to a Gorgon's. It affects people's minds, and he wears sunglasses as a precaution. Aaliyah knew about this one.
+- **Regeneration:** His body can rebuild itself after fatal injuries, slowly. Aaliyah did not know. Where the ability came from has not been explained.
+
+## How he operates
+
+His pattern is the same with each target. He finds out what someone feels they are missing, supplies it, and makes the relationship feel special and private.
+
+- **Aaliyah, as a teenager:** isolated from her friends, who were each told something different.
+- **Ririka:** gets professional respect, a commission and the word "mature".
+- **Liora:** gets an adult who never asks her to use her Quirk.
+- **Haruki:** gets sent to ask the question that will hurt Aaliyah most.
+
+## Season II and III
+
+- Watches the U.A. staff from a distance early in the school year.
+- Becomes friendly with Liora under the overpass and with Ririka and Haruki around the Sports Festival.
+- Helps Shiori recruit the Opposition's young members.
+
+## Season IV
+
+- **S4E1:** Aaliyah recognizes him beside Ririka. He invites Ririka to meet his "siblings".
+- **S4E5–S4E6:** Tells Haruki to ask Aaliyah about Aki, and commissions Ririka.
+- **S4E10:** Encourages Liora to ask Haruki to her dance.
+- **S4E11:** Tells Shiori how Aaliyah shot him in an alley and how he came back. He shows her an experimental gummy with a second effect the audience does not hear, says he has chosen a test subject, and gives a faintly green gummy to Liora for her nerves.
+- **S4E12:** Accepts Ririka's injection device, and is happiest about the part Aaliyah improved.
+
+## Who knows what
+
+| Person | What they know |
+| --- | --- |
+| Aaliyah | That Asagiri is Aki and is alive. She has told no one. |
+| Shiori and the Opposition | That he works with them and that he survived. |
+| Haruki | That mentioning Aki upset Aaliyah and that Asagiri told him to do it. |
+| Ririka and Liora | Nothing. Both trust him. |
+| The heroes | They have a photo of an unidentified man. |

@@ -8,6 +8,7 @@ summary: "Professional hero; the adult relationship with Izuku is complicated an
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "heroName": "Uravity", "quirks": ["zero-gravity"], "sources": [{"source": "src-continuity-index"}]}]
 sources: [{"source": "src-continuity-index"}, {"source": "src-mha-epilogue"}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}]
 updated: "2026-12-22"
+latestAppearance: "S4E11"
 ---
 
 Professional hero; the adult relationship with Izuku is complicated and not a conventional marriage.

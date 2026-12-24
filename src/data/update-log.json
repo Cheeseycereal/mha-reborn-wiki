@@ -83,5 +83,22 @@
       "characters:kohane-morisawa",
       "organizations:the-opposition"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "type": "content",
+    "title": "Season IV added and character pages expanded",
+    "summary": "Added S4E1 to S4E12 (in progress), four extras, the LITTLE GIRLS and MADCAP MIRAGE arcs, fourteen new characters and their Quirks. Rewrote more than fifty character pages with fuller histories, relationships and Season IV sections.",
+    "affected": [
+      "arcs:little-girls",
+      "arcs:madcap-mirage",
+      "characters:aaliyah-moreau",
+      "characters:hoshino-ririka",
+      "characters:liora-izumi",
+      "characters:umiko-shimizu",
+      "characters:mirei-shimizu",
+      "characters:kaname-kirokawa",
+      "characters:asagiri"
+    ]
   }
 ]

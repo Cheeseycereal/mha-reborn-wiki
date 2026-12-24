@@ -7,8 +7,8 @@ generation: "reborn"
 birthday: "05-04"
 summary: "Class 1-H Support Course student with the Quirk Extra Hands. Initially very shy and soft-spoken; becomes expressive and comfortable around friends."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "support-course", "class": "ua-support-1-h", "schoolYear": 1, "studentNumber": 11, "internship": "Kurogane Dynamics", "licenseStatus": "Passed — confirmed", "practicum": "Precision Manufacturing and Mechanical Assembly", "examStatus": "Approved placement; practicum ongoing"}, "quirks": ["extra-hands"], "sources": [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 12"}]}]
-sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 12"}]
-updated: "2026-12-22"
+sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 12"}, {"source": "src-continuity-index-s4e12"}]
+updated: "2026-12-24"
 ---
 
 Class 1-H Support Course student with the Quirk Extra Hands. Initially very shy and soft-spoken; becomes expressive and comfortable around friends.
@@ -39,3 +39,10 @@ Dark green bob, golden eyes, freckles; four arms; shy until comfortable in 1-H. 
 - **Mentor:** Mabuchi Sera (with Kurosawa Genji)
 - **Focus:** Precision manufacturing
 - **Learning goal:** Build confidence presenting independent craftsmanship.
+
+## Competition record
+
+| Event | Result |
+| --- | --- |
+| Sports Festival, round one | 24th of the 42 who advanced |
+| Sports Festival, round two | 10th of 14 teams with Hinako Hakoniwa and Umiko Shimizu (5,950 points) |

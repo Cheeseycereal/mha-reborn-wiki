@@ -288,5 +288,23 @@
     "filename": "REBORN_S3E23_Savepoint.txt",
     "covers": "Season III closing state, handoff and resume instructions as of 22 Dec 2026.",
     "description": "Private savepoint. Only story-state facts already shown in episodes are used on the public site."
+  },
+  {
+    "id": "src-master-archive-s4e12",
+    "title": "REBORN master archive — through S4E12 Scene 25",
+    "kind": "transcript",
+    "filename": "REBORN_S4E12_Master_Archive.txt",
+    "lineCount": 1121284,
+    "covers": "Season IV, S4E1 to S4E12 Scene 25.",
+    "description": "Private archive. Line references are for the maintainer."
+  },
+  {
+    "id": "src-continuity-index-s4e12",
+    "title": "REBORN cumulative continuity index — S4E12 in progress",
+    "kind": "continuity-index",
+    "filename": "REBORN_S4E12_Continuity_Index.txt",
+    "lineCount": 4855,
+    "covers": "Season IV scene locators, corrections and open threads as of 24 Dec 2026.",
+    "description": "The index is a private reference and is not published."
   }
 ]

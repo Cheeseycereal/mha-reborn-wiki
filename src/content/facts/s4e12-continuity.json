@@ -1,0 +1,193 @@
+[
+  {
+    "id": "fact-s4-aki",
+    "statement": "Asagiri is Aki, a regenerating Nomu whom Aaliyah believed was dead.",
+    "classification": "story-canon",
+    "spoilerFrom": "S4E1",
+    "subjects": [
+      "char:asagiri",
+      "char:aaliyah-moreau"
+    ],
+    "episode": "S4E1",
+    "sources": [
+      {
+        "source": "src-master-archive-s4e12",
+        "episode": "S4E1"
+      },
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "fact-s4-reina-licensed",
+    "statement": "Reina Shindō holds a provisional Support license as of S4E2.",
+    "classification": "story-canon",
+    "spoilerFrom": "S4E2",
+    "subjects": [
+      "char:shindo-reina"
+    ],
+    "episode": "S4E2",
+    "sources": [
+      {
+        "source": "src-master-archive-s4e12",
+        "episode": "S4E2"
+      },
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "fact-s4-not-dating",
+    "statement": "Haruki and Ririka are not a couple.",
+    "classification": "story-canon",
+    "spoilerFrom": "S4E5",
+    "subjects": [
+      "char:haruki-sobu",
+      "char:hoshino-ririka"
+    ],
+    "episode": "S4E5",
+    "sources": [
+      {
+        "source": "src-master-archive-s4e12",
+        "episode": "S4E5"
+      },
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "fact-s4-suiya-cast",
+    "statement": "Suiya's cast is off by S4E9.",
+    "classification": "story-canon",
+    "spoilerFrom": "S4E9",
+    "subjects": [
+      "char:suiya-harinomiya"
+    ],
+    "episode": "S4E9",
+    "sources": [
+      {
+        "source": "src-master-archive-s4e12",
+        "episode": "S4E9"
+      },
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "fact-s4-kitchen",
+    "statement": "Genjirō hit Mirei, and she threw hot grits at him. They publicly describe it as an accident.",
+    "classification": "story-canon",
+    "spoilerFrom": "S4E9",
+    "subjects": [
+      "char:mirei-shimizu",
+      "char:genjiro-shimizu"
+    ],
+    "episode": "S4E9",
+    "sources": [
+      {
+        "source": "src-master-archive-s4e12",
+        "episode": "S4E9"
+      },
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "fact-s4-blackwhip",
+    "statement": "Haruki has manifested Blackwhip once, for about a second.",
+    "classification": "story-canon",
+    "spoilerFrom": "S4E11",
+    "subjects": [
+      "char:haruki-sobu",
+      "quirk:saisei"
+    ],
+    "episode": "S4E11",
+    "sources": [
+      {
+        "source": "src-master-archive-s4e12",
+        "episode": "S4E11"
+      },
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "fact-s4-shiori-afo",
+    "statement": "Shiori has a working artificial All For One.",
+    "classification": "story-canon",
+    "spoilerFrom": "S4E11",
+    "subjects": [
+      "char:shiori-kaino"
+    ],
+    "episode": "S4E11",
+    "sources": [
+      {
+        "source": "src-master-archive-s4e12",
+        "episode": "S4E11"
+      },
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "fact-s4-tin",
+    "statement": "Liora has not eaten the gummy Asagiri gave her.",
+    "classification": "story-canon",
+    "spoilerFrom": "S4E11",
+    "subjects": [
+      "char:liora-izumi"
+    ],
+    "episode": "S4E11",
+    "sources": [
+      {
+        "source": "src-master-archive-s4e12",
+        "episode": "S4E11"
+      },
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "fact-s4-erasure",
+    "statement": "Erasure works on the examinee who was believed to have lost his Quirk.",
+    "classification": "story-canon",
+    "spoilerFrom": "S4E12",
+    "subjects": [
+      "quirk:erasure"
+    ],
+    "episode": "S4E12",
+    "sources": [
+      {
+        "source": "src-master-archive-s4e12",
+        "episode": "S4E12"
+      },
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "fact-kaname-child",
+    "statement": "Gōsui Harinomiya is the father of Kaname Kirokawa's child. She was faithful to him.",
+    "classification": "creator-confirmed",
+    "spoilerFrom": "S3E20",
+    "subjects": [
+      "char:kaname-kirokawa",
+      "char:gosui-harinomiya"
+    ],
+    "sources": [
+      {
+        "source": "src-character-roster",
+        "note": "Harinomiya Family & Scandal"
+      }
+    ]
+  }
+]
