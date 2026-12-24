@@ -8,6 +8,7 @@ eras: [{"id": "original-series", "type": "original-series", "label": "Original M
 canon: {"classification": "unconfirmed", "note": "Franchise background only. This does not establish any new AU event, present-day role, ranking, or relationship."}
 sources: [{"source": "src-mha-original-character-guide"}, {"source": "src-mha-epilogue"}, {"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff"}]
 updated: "2026-12-22"
+latestAppearance: "S4E12"
 ---
 
 ## Original My Hero Academia

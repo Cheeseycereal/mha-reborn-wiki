@@ -7,8 +7,8 @@ generation: "reborn"
 birthday: "03-21"
 summary: "Class 1-B Hero Course student with the Quirk Rotation. Loves dancing, music and elaborate entrances."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "heroName": "Turntable", "canon": {"classification": "unconfirmed"}, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-b", "schoolYear": 1, "licenseStatus": "Individual final result not published", "practicum": "Public Events and Community Engagement", "examStatus": "Approved placement; practicum ongoing"}, "quirks": ["rotation"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-B (20 Seats), row 19"}]}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-B (20 Seats), row 19"}]
-updated: "2026-12-22"
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-B (20 Seats), row 19"}, {"source": "src-continuity-index-s4e12"}]
+updated: "2026-12-24"
 ---
 
 Class 1-B Hero Course student with the Quirk Rotation. Loves dancing, music and elaborate entrances.
@@ -41,3 +41,10 @@ Black hair with vivid violet underlayer, sharp dark eyes, broad grin and dancer-
 Asymmetrical black performance jacket, purple and cyan spiral graphics, flexible utility trousers and circular decorative hip panels. Wrist display shows selected surface boundaries and orientation; boots have stable soles and ankle support. Disc motifs are lightweight and nonrotating; bright accents emphasize motion without obstructing visibility.
 
 *Parts of this profile are still working drafts and may change.*
+
+## Competition record
+
+| Event | Result |
+| --- | --- |
+| Sports Festival, round one | 41st of the 42 who advanced |
+| Sports Festival, round two | 14th of 14 teams with Riku Kaneguchi and Shun Ranzō (2,700 points) |

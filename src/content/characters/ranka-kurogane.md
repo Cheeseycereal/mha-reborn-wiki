@@ -7,8 +7,9 @@ generation: "reborn"
 birthday: "09-14"
 summary: "Laid-back, tactical Class 1-A student and Red Riot intern."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 8, "internship": "Red Riot", "licenseStatus": "Passed — confirmed", "practicum": "Public Safety Regulation and Hero Accountability", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "Gōkotsu", "quirks": ["explosive-bones"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 9"}]}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 9"}]
-updated: "2026-12-22"
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 9"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
+updated: "2026-12-24"
+firstAppearance: "S2E1"
 ---
 
 Laid-back, tactical Class 1-A student and Red Riot intern.
@@ -19,7 +20,6 @@ Laid-back, tactical Class 1-A student and Red Riot intern.
 - **Practicum pathway:** Public Safety Regulation and Hero Accountability
 - **Current placement status:** Approved placement; practicum ongoing
 - **Internship:** Red Riot
-
 
 ## Quirk
 
@@ -36,3 +36,24 @@ Masculine/androgynous presentation; sharp angular features, narrow eyes, thick b
 ## Costume details
 
 Charcoal sleeveless athletic top, thick muted gray-brown scarf, dark wrist cuffs, white waist wrap, oversized taupe coat tied at hips with beige fur trim and geometric embroidery; long charcoal panel with crimson zigzags, eye emblem and red tassels; loose patterned black trousers and sturdy black fur-lined boots.
+
+## Season II and III
+
+- **Sports Festival:** Finishes 22nd in the obstacle round and reaches the team round with Haon and Taiga.
+- **Equipment trials:** Loses to Akane in 3:39.
+- **Internship:** Chooses the hero name **Gōkotsu** and trains with Red Riot.
+- **Camp (S3E2):** Part of the squad that wins the Blackout Pack Hunt with 98 points.
+- **Licensing (S3E10):** Passes, and gets a midnight birthday celebration from her friends.
+
+## Season IV
+
+- **S4E4:** Taiga asks her to teach him to be more masculine. She is not sure there is anything to teach.
+
+## Competition record
+
+| Event | Result |
+| --- | --- |
+| First battle trial (S2E4–S2E5) | Lost with Taiga Tatsumi against Raiku Kumonari and Junichi Ishikawa |
+| Sports Festival, round one | 22nd of the 42 who advanced |
+| Sports Festival, round two | 9th of 14 teams with Haon Hibikino and Taiga Tatsumi (6,800 points) |
+| Equipment trial (S2E18–S2E19) | Lost to Akane Chimori in 3:39 |

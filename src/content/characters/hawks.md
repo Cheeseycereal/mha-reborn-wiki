@@ -9,6 +9,7 @@ eras: [{"id": "original-series", "type": "original-series", "label": "Original M
 sources: [{"source": "src-continuity-index"}, {"source": "src-roster-development-branch", "lines": ["21564-21585"], "note": "Creator clarification: no longer active as a Pro Hero."}, {"source": "src-mha-nagant-postwar"}, {"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff"}]
 updated: "2026-12-22"
 aliases: ["Keigo Takami"]
+latestAppearance: "S4E11"
 ---
 
 Former Pro Hero now associated with the Hero Public Safety Commission; investigates unresolved financial connections in S3E17.

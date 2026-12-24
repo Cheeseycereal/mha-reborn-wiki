@@ -5,14 +5,16 @@ nicknames: []
 roles: ["hero-student"]
 generation: "reborn"
 birthday: "01-17"
-summary: "Central protagonist and narrator; earnest Class 1-A student confronting questions of trust, Quirk identity and what heroism means."
+summary: "Narrator and central protagonist of REBORN. An earnest, dorky Class 1-A student and lifelong Deku fan who is still learning how to use a powerful Quirk, and how to grow up."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 1, "internship": "Dynamight", "licenseStatus": "Passed — confirmed", "practicum": "Community Outreach and Civilian Assistance", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "Saisei", "quirks": ["saisei"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 2"}, {"source": "src-roster-development-branch", "lines": ["6228-6435"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}], "appearance": "Tousled pale hair; the resemblance to Yoichi is a Creator-confirmed visual continuity point."}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 2"}, {"source": "src-roster-development-branch", "lines": ["6228-6435"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}]
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 2"}, {"source": "src-roster-development-branch", "lines": ["6228-6435"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
 narrativeRole: "Central protagonist and narrator"
-updated: "2026-12-22"
+updated: "2026-12-24"
+firstAppearance: "S1E1"
+latestAppearance: "S4E12"
 ---
 
-Central protagonist and narrator; earnest Class 1-A student confronting questions of trust, Quirk identity and what heroism means.
+Narrator and central protagonist of REBORN. An earnest, dorky Class 1-A student and lifelong Deku fan who is still learning how to use a powerful Quirk, and how to grow up.
 
 ## Education and placements
 
@@ -20,7 +22,6 @@ Central protagonist and narrator; earnest Class 1-A student confronting question
 - **Practicum pathway:** Community Outreach and Civilian Assistance
 - **Current placement status:** Approved placement; practicum ongoing
 - **Internship:** Dynamight
-
 
 ## Quirk
 
@@ -48,8 +49,78 @@ Fair lightly peach-toned skin, bright green eyes, small freckles on both cheeks,
 
 Designed by Haruki Sobu with assistance from Aaliyah Moreau (Patchwork), who encourages him to establish his own identity rather than copy Midoriya's costume. Fitted charcoal-black bodysuit with segmented chest and abdominal panels, reinforced seams and thin orange accents along torso and legs. Angular white chest armor with intricate golden geometric crystalline centerpiece. Cropped structured white jacket with dramatically raised collar, bright orange lining, luminous cyan detailing, black armored shoulder pads, asymmetrical geometric panels, metallic fastenings and small black star emblem. Fitted gray diamond-patterned sleeves, reinforced white forearm guards, glowing cyan wrist accents and modular interchangeable gauntlets; black tactical gloves with thin orange lines and gold fingertip details. Thick black utility belt with white armored pouches, orange buckles and rectangular accessories. Two elongated angular fabric panels hang from hips, bordered with white armor-like detailing and luminous cyan strips. Fitted black trousers with orange piping, angular white hip guards, reinforced knee armor and segmented shin detailing. Chunky futuristic white armored boots with black straps, orange geometric accents, glowing cyan details and thick black soles.
 
+## Before U.A.
+
+Haruki was born Quirkless into an ordinary, loving family. His parents have the everyday Quirks Cling and Featherweight. He grew up on Deku interviews and notebooks and assumed being a hero was for other people. He came into Saisei before high school, and for a long time he told people that he was simply a late bloomer.
+
+He already knew Kota and Liora before he enrolled. At the entrance exam (S1E12) he met Raiku and Junichi. During it he put himself in danger to help other people, and used his Quirk when he was not supposed to. In the finale (S1E16), Midoriya appears in his acceptance recording and tells him, "Sobu, you saved my life." He had also helped two other applicants, Naoya and Koharu. Raiku and Junichi had vouched for him and tried to get his contact details from the school to check that he was all right. Midoriya adds that Patchwork thought turning him down for breaking the rules would have been perfectly reasonable.
+
+## Season II
+
+Haruki starts at U.A. by making a terrible first impression on Ririka three days running: he spills juice on her, bumps heads with her and then breaks her finished project. He falls in with Raiku and Junichi from the entrance exam, then Kota and Koki, and the five become known as the Core Five. Classmates elect him vice president.
+
+- **USJ (S2E8–S2E10):** He and Ririka are trapped in the Ruins Zone during a villain attack and survive it together.
+- **Sports Festival (S2E12–S2E16):** Finishes 5th in the obstacle round and 3rd in the team round with Kota and Fukuto. In the tournament he beats Fukuto and then Mio Utagawa, partly out of anger at how she treated his friends, and loses the semifinal to Ririka. He leaves with an arm in a cast.
+- **The confession account (S2E11–S2E17):** He is mocked on an anonymous gossip account and pushes to report it even if it costs him friendships.
+- **Equipment trials (S2E18–S2E19):** Ririka designs his first support gear. After weeks of misunderstanding, they apologize to each other and become friends for real.
+- **Internship (S2E20–S2E25):** Chooses the hero name **Saisei**, meaning rebirth, and interns with Dynamight alongside Koharu. The week ends in the vigilante hideout, where Shiori appears in person and declares war.
+
+## City of Tomorrow
+
+On a class trip to Veridia, Haruki and Ririka test LIFELINE, a set of sleeves that give him feedback on his body while he uses Saisei. When Dr. Mathilda Grünwald tries to force a citywide Quirk exchange, the two of them climb to the top of the tower and defeat her together. Haruki proudly shows off the undamaged sleeves afterward, and they immediately fall apart.
+
+## Season III (S3E1–S3E17)
+
+- **Summer camp (S3E1–S3E3):** Reunites with Liora, who shows him a hidden spot by the water and tells him about her Quirk. He earns a commendation for interpersonal awareness in the Blackout Pack Hunt.
+- **The kidnapping (S3E3–S3E5):** He is one of twenty-six students taken from the camp. Shiori calls him her "other half", which he refuses to accept. He is the last student rescued.
+- **Licensing exam (S3E10):** Passes his provisional license with the Core Five and his old schoolmate Yorise.
+- **The truth, or part of it (S3E11–S3E17):** Junichi works out that Haruki has been lying about his Quirk and asks him directly. Haruki finally tells him that he was born Quirkless and got Saisei before U.A.
+
 ## Season III developments (S3E18–S3E23)
 
 - **S3E18–S3E20:** Practicum days two and three; resolves an ordinary problem without a display of Saisei and learns that helping someone does not mean deciding what is best for them.
 - **S3E21–S3E22:** Fights Reversal in his first serious combat in several episodes, learns to consider where a blow lands and prioritizes civilians. He is frustrated at rescuing the same people twice.
 - **S3E23:** Separates the electrical, atmospheric and water effects and works out that Equilibrium tells water which way is down. With Umiko and Kota he helps divert the water and end the immediate crisis; Undertow escapes. Exhausted, he needs leg care. He shows no new Saisei mastery or exposure.
+
+## Season IV
+
+**Little Girls.** Season IV asks Haruki questions he cannot punch. Everyone keeps telling him he likes Ririka, and he is not sure whether he does. He asks Tamaki, then Midoriya, then Class 2-A, then Kohane, Star, Aaliyah and Liora, and takes notes throughout.
+
+- **S4E5:** Spends a day out with Ririka and tells her at length why she is not plain. He tries to ask her out and is interrupted by Hinata. Seeing how Hinata looks at Ririka, he understands something and lets it go. He is not heartbroken.
+- **S4E6:** Asagiri tells him to ask Aaliyah about Aki. He does, in front of a room full of heroes, and is confused by how badly it goes.
+- **S4E8:** Worries that being attracted to people is disrespectful. The answer he keeps getting is that a feeling is not an action.
+- **S4E10:** Becomes so careful around Liora that he sits a full person away from her. She tells him she will say so if something bothers her.
+- **Recess:** Earns 98 on his feminism essay.
+
+**Madcap Mirage.** He says yes to Liora's dance before she finishes asking, survives Kōta's trial and keeps wondering whether it counts as a date.
+
+His dreams are getting clearer. In S4E11 he meets a broken red figure, a man who has turned away and a pale-haired man who touches him with four fingers. The next day, reaching for a falling training dummy, he produces **Blackwhip** for about a second. In S4E12 he is at the hospital for tests. His results have not been shown.
+
+## Training and abilities
+
+- **Saisei** builds up and releases energy. The visible light is not a reliable guide to how much strain he is under.
+- **Fa Jin:** He stores energy through movement and lets it go in one burst.
+- **Break Step (S4E11):** A fast release that carries him across a room. Landing is a work in progress.
+- **Five percent (S4E11):** Midoriya teaches him to hold a low, even output by imagining an egg being heated without cracking. He can do it briefly.
+- **Blackwhip (S4E11):** Manifested once, by reflex. He has not managed it again.
+- **Equipment:** Gauntlets, sleeves and monitoring gear by Ririka, and LIFELINE, which is still in development.
+
+## Relationships in depth
+
+- **Ririka:** They started as a disaster and became best friends. She plans to run the engineering side of their future agency. They have never dated.
+- **Liora:** They text constantly, meet at a bench beneath the overpass and talk about things he cannot say to anyone else. He bought her an enormous, hideous pink Fuggler. They are going to her dance as friends.
+- **The Core Five:** Kota threatens him, Raiku gives him terrible advice, Koki watches quietly and Junichi knows the most about his Quirk.
+- **Aaliyah and Midoriya:** They train him, feed him and have told him to call at any hour.
+- **Asagiri:** Haruki thought he was a friendly adult. Since the Aki dinner, he is uneasy about him and cannot explain why.
+
+## Competition record
+
+| Event | Result |
+| --- | --- |
+| First battle trial (S2E4–S2E5) | Won with Kota Izumi against Nemuri Yumetsuzuri and Shun Ranzō |
+| Sports Festival, round one | 5th of the 42 who advanced |
+| Sports Festival, round two | 3rd of 14 teams with Kota Izumi and Megurine Fukuto (22,725 points) |
+| Tournament, round of 16 | Beat Megurine Fukuto |
+| Tournament, quarterfinal | Beat Mio Utagawa, 5:42, Shifting Ring |
+| Tournament, semifinal | Lost to Hoshino Ririka, 6:51, Clockwork City |
+| Equipment trial (S2E18–S2E19) | Lost to Kota Izumi in 4:48 |

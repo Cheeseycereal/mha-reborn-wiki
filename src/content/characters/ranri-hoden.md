@@ -7,8 +7,9 @@ generation: "reborn"
 birthday: "02-11"
 summary: "Energetic Class 1-A student specializing in violet Quirk energy."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 14, "internship": "Chargebolt", "licenseStatus": "Individual final result not published", "practicum": "Support Corporations and Commercial Technology", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "Violectric", "quirks": ["chaos-blast"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 15"}, {"source": "src-roster-development-branch", "lines": ["6077-6228"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}], "appearance": "Black hair with violet highlights, asymmetrical wolf cut."}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 15"}, {"source": "src-roster-development-branch", "lines": ["6077-6228"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}]
-updated: "2026-12-22"
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 15"}, {"source": "src-roster-development-branch", "lines": ["6077-6228"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
+updated: "2026-12-24"
+firstAppearance: "S2E1"
 ---
 
 Energetic Class 1-A student specializing in violet Quirk energy.
@@ -19,7 +20,6 @@ Energetic Class 1-A student specializing in violet Quirk energy.
 - **Practicum pathway:** Support Corporations and Commercial Technology
 - **Current placement status:** Approved placement; practicum ongoing
 - **Internship:** Chargebolt
-
 
 ## Quirk
 
@@ -46,3 +46,36 @@ Fair skin, sharp narrow eyes and confident mischievous expression. Black hair wi
 ## Costume details
 
 Oversized deep-purple monster-mouth hood with large ivory fabric teeth, visible black stitching, decorative violet cross-stitches, thick worn fabric, prominent seams and handmade patchwork; black and purple hair protrudes beneath hood. Cropped purple jacket with exaggerated balloon sleeves, oversized black cuffs, angular fabric panels, decorative buckles and lavender stitching. Black shoulder scarf, long violet ribbons and ornamental metal fastenings; asymmetrical ivory tunic secured with thick black utility belt. Full-length oversized black cargo trousers with deep-purple panels, decorative straps, patchwork pockets, gathered ankles, embroidered monster motifs and jagged patterns. Chunky monster boots with oversized ivory claw-shaped toe caps, purple straps, metallic buckles and thick black platform soles; black fingerless gloves and small decorative charms. No tail or actual monster appendages; creature appearance entirely from clothing.
+
+## Background
+
+Ranri lives with her older sister, Akari. She loves arcade games, early-web design, purple and her online friends. Childhood scenes in S4E2 show how peer pressure started a habit she now jokes about and cannot shake.
+
+## Season II and III
+
+- **USJ (S2E8–S2E10):** Part of the Nightmare Squad.
+- **Internship:** Chooses the hero name **Violectric** and trains with Chargebolt.
+- **City of Tomorrow:** Works with Raiku to stop the exchange machine.
+- **The kidnapping (S3E3–S3E5):** The Opposition makes her appear in a video. She is rescued with everyone else.
+
+## Season IV
+
+- **S4E2:** *Where's My Juul?* follows her through a normal, noisy day and shows what is underneath it: anxiety, and a dependence on nicotine. She turns the common room upside down looking for something she has lost. Koharu admits that she struggles with the same thing. At Reina's party, she tries to help Reina feel proud and does not quite manage it.
+- **S4E10:** Behind the greenhouse, she tells Reina that she is going to make it and that one day she will be thirty-five, sending Ranri pictures of some stupid little screw she invented. She means every word.
+- **Recess:** Tells Aaliyah that people seem to like her only when she is being funny. Aaliyah tells her that sometimes she will have to say she is being serious, and lets her stay.
+
+## Relationships in depth
+
+- **Reina and Koharu:** The friends who see her when the show is over.
+- **Akane:** Close partners in class who laugh at the same things.
+- **Aaliyah:** Her idol, and an adult who takes her seriously.
+- **Akari:** The sister who looks after her.
+
+## Competition record
+
+| Event | Result |
+| --- | --- |
+| First battle trial (S2E4–S2E5) | Won with Akane Chimori against Koharu Hasumi and Naoya Fujisaki |
+| Sports Festival, round one | 28th of the 42 who advanced |
+| Sports Festival, round two | 11th of 14 teams with Akane Chimori and Nemuri Yumetsuzuri (5,800 points) |
+| Equipment trial (S2E18–S2E19) | Lost to Haon Hibikino in 3:52 |

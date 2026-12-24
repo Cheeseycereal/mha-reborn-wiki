@@ -9,6 +9,18 @@
       {
         "text": "Investigation remains unresolved after the licensing aftermath.",
         "episode": "S3E11"
+      },
+      {
+        "text": "The injured examinee's Quirk does not work, a green discoloration is spreading and he is having seizures.",
+        "episode": "S4E11"
+      },
+      {
+        "text": "Junichi finds the original Quirk still present but scrambled together with something else. It reminds him of Shiori.",
+        "episode": "S4E12"
+      },
+      {
+        "text": "Aizawa's Erasure stops a seizure, which means there was something for it to erase.",
+        "episode": "S4E12"
       }
     ],
     "sources": [
@@ -28,6 +40,12 @@
     "sources": [
       {
         "source": "src-continuity-index"
+      }
+    ],
+    "clues": [
+      {
+        "text": "Footage shows two Gengas on camera for just under a minute. The recovered student is considered genuine, and the other is the leading suspect in the stabbing.",
+        "episode": "S4E11"
       }
     ]
   },
@@ -70,6 +88,14 @@
       {
         "text": "Haruki disclosed that he was born Quirkless and acquired Saisei before U.A.",
         "episode": "S3E17"
+      },
+      {
+        "text": "Haruki dreams of a broken red figure, a man who has turned away and a pale-haired man who touches him with four fingers.",
+        "episode": "S4E11"
+      },
+      {
+        "text": "Blackwhip appears for about one second.",
+        "episode": "S4E11"
       }
     ],
     "sources": [
@@ -134,6 +160,10 @@
       {
         "text": "Investigators reach no final finding.",
         "episode": "S3E23"
+      },
+      {
+        "text": "Kaname still has the original recommendation, the reminders and the meeting minutes.",
+        "episode": "S4E10"
       }
     ],
     "sources": [
@@ -174,11 +204,154 @@
       {
         "text": "She returns masked and Umiko names her, but her reaction to Umiko's refusal stays open.",
         "episode": "S3E23"
+      },
+      {
+        "text": "Miharu tells Umiko that her father is hiding something and that she will need the Opposition one day.",
+        "episode": "S4E9"
       }
     ],
     "sources": [
       {
         "source": "src-continuity-index-s3e23"
+      }
+    ]
+  },
+  {
+    "id": "myst-gummy",
+    "title": "The gummy in the tin",
+    "status": "open",
+    "question": "What does Asagiri's experimental gummy do, and will Liora eat it?",
+    "relatedCharacters": [
+      "asagiri",
+      "liora-izumi",
+      "shiori-kaino"
+    ],
+    "introducedIn": "S4E11",
+    "clues": [
+      {
+        "text": "He whispers a second effect to Shiori. The audience does not hear it.",
+        "episode": "S4E11"
+      },
+      {
+        "text": "He tells Kurokawa that the one on the tray is already spoken for.",
+        "episode": "S4E11"
+      },
+      {
+        "text": "He gives Liora a gummy for her nerves. She puts it in a tin in her schoolbag.",
+        "episode": "S4E11"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "myst-commission",
+    "title": "Ririka's commission",
+    "status": "open",
+    "question": "What does Asagiri want with a painless injection device?",
+    "relatedCharacters": [
+      "asagiri",
+      "hoshino-ririka",
+      "aaliyah-moreau"
+    ],
+    "introducedIn": "S4E6",
+    "clues": [
+      {
+        "text": "He offers her a paid commission.",
+        "episode": "S4E6"
+      },
+      {
+        "text": "Aaliyah improves the design without knowing who it is for.",
+        "episode": "S4E11"
+      },
+      {
+        "text": "Ririka hands it over and asks whether he will want a second version.",
+        "episode": "S4E12"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "myst-red-figure",
+    "title": "The figures in Haruki's dream",
+    "status": "open",
+    "question": "Who are the figures behind the pale-haired man, and why did the notebook move?",
+    "relatedCharacters": [
+      "haruki-sobu",
+      "izuku-midoriya"
+    ],
+    "introducedIn": "S4E11",
+    "clues": [
+      {
+        "text": "The red figure is broken and cannot be understood.",
+        "episode": "S4E11"
+      },
+      {
+        "text": "Another figure faces away.",
+        "episode": "S4E11"
+      },
+      {
+        "text": "Haruki's notebook has moved from his desk to his bed.",
+        "episode": "S4E11"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "myst-asagiri-return",
+    "title": "How Aki came back",
+    "status": "open",
+    "question": "Where did Asagiri's regeneration come from, and when will Aaliyah tell someone he is alive?",
+    "relatedCharacters": [
+      "asagiri",
+      "aaliyah-moreau"
+    ],
+    "introducedIn": "S4E1",
+    "clues": [
+      {
+        "text": "Aaliyah recognizes him beside Ririka.",
+        "episode": "S4E1"
+      },
+      {
+        "text": "He tells Shiori that his body rebuilt itself after Aaliyah shot him.",
+        "episode": "S4E11"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "myst-mirei-notebook",
+    "title": "Mirei's notebook",
+    "status": "open",
+    "question": "What was the plan Mirei wrote down as a girl?",
+    "relatedCharacters": [
+      "mirei-shimizu"
+    ],
+    "introducedIn": "S4E9",
+    "clues": [
+      {
+        "text": "She had worked out what it would cost. Her mother called it a charming thought.",
+        "episode": "S4E9"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-continuity-index-s4e12"
       }
     ]
   }

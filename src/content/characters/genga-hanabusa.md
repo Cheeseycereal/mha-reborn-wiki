@@ -8,10 +8,11 @@ generation: "reborn"
 birthday: "04-15"
 summary: "Seiai Academy Hero Course student and member of the Opposition, recruited by Shiori in S3E2. Her Quirk Phantom Carnival creates cartoonish creatures."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": ["org:the-opposition"], "education": {"academy": "seiai-academy", "licenseStatus": "Failed — overall exam", "practicum": "Alternative Hero Licensing Program", "examStatus": "Proposed interschool remedial; investigation unresolved"}, "age": 16, "quirks": ["phantom-carnival"], "sources": [{"source": "src-master-archive", "lines": ["629117-629145", "650700-650712"], "episode": "S3E2"}, {"source": "src-master-archive", "lines": ["666866-666904"], "episode": "S3E4"}, {"source": "src-character-roster", "note": "Other Hero Schools, row 6"}]}]
-sources: [{"source": "src-master-archive", "lines": ["629117-629145", "650700-650712"], "episode": "S3E2"}, {"source": "src-master-archive", "lines": ["666866-666904"], "episode": "S3E4"}, {"source": "src-character-roster", "note": "Other Hero Schools, row 6"}]
-updated: "2026-12-23"
+sources: [{"source": "src-master-archive", "lines": ["629117-629145", "650700-650712"], "episode": "S3E2"}, {"source": "src-master-archive", "lines": ["666866-666904"], "episode": "S3E4"}, {"source": "src-character-roster", "note": "Other Hero Schools, row 6"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
+updated: "2026-12-24"
 spoilerFrom: "S3E2"
 firstAppearance: "S3E2"
+latestAppearance: "S4E11"
 ---
 
 Seiai Academy Hero Course student and member of the Opposition, recruited by Shiori in S3E2. Her Quirk Phantom Carnival creates cartoonish creatures.
@@ -21,7 +22,6 @@ Seiai Academy Hero Course student and member of the Opposition, recruited by Shi
 - **Licensing:** Failed — overall exam
 - **Practicum pathway:** Alternative Hero Licensing Program
 - **Current placement status:** Proposed interschool remedial; investigation unresolved
-
 
 ## Quirk
 
@@ -43,3 +43,10 @@ Bubbly, theatrical, mischievous, expressive and unpredictable, with cartoonish c
 Young Black girl with rich, deep brown skin and warm undertones; soft rounded cheeks and facial features, full lips, expressive eyebrows and thick dark lashes. Cheerful upward-curved closed-looking eyes (^_^), especially in school scenes. Exceptionally voluminous raspberry-pink Fulani braids with intricate cornrows across the crown, face-framing decorative braids with colorful beads/gold cuffs, styled baby hairs, and enormous densely packed fluffy curls cascading toward the waist. Strawberry/rose/raspberry color variation.
 
 *Parts of this profile are still working drafts and may change.*
+
+## Two Gengas
+
+- **S3E11:** Two Gengas are seen at the provisional licensing exam. One is found unconscious.
+- **S4E11:** Camera footage convinces the heroes that the recovered student is the real Genga and that the other was a copy. The copy is the leading suspect in the stabbing that cost an examinee his Quirk. The heroes do not know that the real Genga is a member of the Opposition.
+
+Who the copy was, and how it was made, has not been shown.

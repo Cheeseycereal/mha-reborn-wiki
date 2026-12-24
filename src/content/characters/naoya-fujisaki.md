@@ -7,8 +7,9 @@ generation: "reborn"
 birthday: "09-28"
 summary: "Class 1-A student with Atmospheric Arching. His complicated connection with Lazaire develops during the autumn mini-arc; he follows alternative licensing."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 17, "internship": "Uravity", "licenseStatus": "Failed — overall exam", "practicum": "Alternative Provisional Hero Licensing Program", "examStatus": "Approved alternative licensing pathway"}, "heroName": "Naoya", "quirks": ["atmospheric-arching"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 18"}, {"source": "src-roster-development-branch", "lines": ["6733-6810"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}], "appearance": "Inherited wolf heteromorphic features; intentionally understated styling."}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 18"}, {"source": "src-roster-development-branch", "lines": ["6733-6810"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}]
-updated: "2026-12-22"
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 18"}, {"source": "src-roster-development-branch", "lines": ["6733-6810"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
+updated: "2026-12-24"
+firstAppearance: "S1E16"
 ---
 
 Class 1-A student with Atmospheric Arching. His complicated connection with Lazaire develops during the autumn mini-arc; he follows alternative licensing.
@@ -19,7 +20,6 @@ Class 1-A student with Atmospheric Arching. His complicated connection with Laza
 - **Practicum pathway:** Alternative Provisional Hero Licensing Program
 - **Current placement status:** Approved alternative licensing pathway
 - **Internship:** Uravity
-
 
 ## Quirk
 
@@ -46,3 +46,31 @@ Understated youthful wolf heteromorph with fair olive-toned skin, muted gray-gre
 ## Costume details
 
 Structured ivory coat with raised collar, angular charcoal-black panels, asymmetrical geometric embroidery and understated rectangular silver ornaments. Fitted atmospheric-gray high-neck garment, reinforced black trousers and lightweight segmented forearm guards. Long divided waist panels with muted sage-green lining and subtle architectural patterns. Translucent geometric shoulder and waist ornaments reference invisible air structures. Coat accommodates tail; ears unobstructed. Black gloves, understated silver fastenings and structured charcoal boots.
+
+## Season II and III
+
+- **Equipment trials:** Faces Koharu and withdraws on purpose.
+- **Internship (S2E22):** With Uravity, he comforts a child whose drawing was ruined, then acts as though he did not.
+- **Licensing (S3E10):** Fails and enters the alternative program.
+- **I BITE (S3E12–S3E14):** Lazaire starts bringing him breakfast. Naoya calls him "little bat". They are seeing each other, and they are not exclusive.
+
+## Season IV
+
+- **S4E8:** Interrogated by his classmates about Lazaire, he denies everything while his phone fills up with messages. Shown the evidence, he blames AI.
+- **S4E10:** In the *Lemons* finale, Lazaire closes his window.
+- **My Moon My Man:** Tells Lazaire that he is useful, which is not what Lazaire asked. The next morning there is no breakfast. Naoya becomes jealous, buys Lazaire's favorite drink twice by accident, opens his planner looking for a joke and finds a record of every day he was kind. He admits that he did not like it when Lazaire was gone. He carries the heavier bag.
+
+## Relationships in depth
+
+- **Lazaire:** Someone he does not want to lose, and has trouble saying so to.
+- **Koharu:** Rival, teammate and the person who finds this funniest.
+
+## Competition record
+
+| Event | Result |
+| --- | --- |
+| First battle trial (S2E4–S2E5) | Lost with Koharu Hasumi against Ranri Hōden and Akane Chimori |
+| Sports Festival, round one | 31st of the 42 who advanced |
+| Sports Festival, round two | 5th of 14 teams with Koharu Hasumi and Arakawa Ibuki (21,600 points) |
+| Tournament, round of 16 | Lost to Junichi Ishikawa |
+| Equipment trial (S2E18–S2E19) | Lost to Koharu Hasumi in 4:27 (withdrew on purpose) |
