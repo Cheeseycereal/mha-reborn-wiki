@@ -3,16 +3,18 @@ canon: {"classification": "creator-confirmed"}
 name: "Genga Hanabusa"
 nameJa: "花房 幻画"
 nicknames: []
-roles: ["hero-student"]
+roles: ["hero-student", "antagonist"]
 generation: "reborn"
 birthday: "04-15"
-summary: "Seiai Academy Hero Course student. Her licensing result and the unresolved impersonator investigation must not be conflated."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "seiai-academy", "licenseStatus": "Failed — overall exam", "practicum": "Alternative Hero Licensing Program", "examStatus": "Proposed interschool remedial; investigation unresolved"}, "age": 16, "quirks": ["phantom-carnival"], "sources": [{"source": "src-character-roster", "note": "Other Hero Schools, row 6"}]}]
-sources: [{"source": "src-character-roster", "note": "Other Hero Schools, row 6"}]
-updated: "2026-12-22"
+summary: "Seiai Academy Hero Course student and member of the Opposition, recruited by Shiori in S3E2. Her Quirk Phantom Carnival creates cartoonish creatures."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": ["org:the-opposition"], "education": {"academy": "seiai-academy", "licenseStatus": "Failed — overall exam", "practicum": "Alternative Hero Licensing Program", "examStatus": "Proposed interschool remedial; investigation unresolved"}, "age": 16, "quirks": ["phantom-carnival"], "sources": [{"source": "src-master-archive", "lines": ["629117-629145", "650700-650712"], "episode": "S3E2"}, {"source": "src-master-archive", "lines": ["666866-666904"], "episode": "S3E4"}, {"source": "src-character-roster", "note": "Other Hero Schools, row 6"}]}]
+sources: [{"source": "src-master-archive", "lines": ["629117-629145", "650700-650712"], "episode": "S3E2"}, {"source": "src-master-archive", "lines": ["666866-666904"], "episode": "S3E4"}, {"source": "src-character-roster", "note": "Other Hero Schools, row 6"}]
+updated: "2026-12-23"
+spoilerFrom: "S3E2"
+firstAppearance: "S3E2"
 ---
 
-Seiai Academy Hero Course student. Her licensing result and the unresolved impersonator investigation must not be conflated.
+Seiai Academy Hero Course student and member of the Opposition, recruited by Shiori in S3E2. Her Quirk Phantom Carnival creates cartoonish creatures.
 
 ## Education and placements
 
@@ -24,6 +26,13 @@ Seiai Academy Hero Course student. Her licensing result and the unresolved imper
 ## Quirk
 
 **Phantom Carnival:** Manifests colorful cartoon-like supernatural creatures.
+
+## The Opposition
+
+Shiori recruits her in S3E2 as the fourth new member. Genga asks whether there is really a mysterious organization with a mysterious leader, calls it hilarious and joins on the spot while one of her creatures applauds.
+
+- **S3E2:** Takes part in the training camp raid, performing for the students while Phantom Carnival fills the clearing with creatures.
+- **S3E4:** Helps record the coerced video of Ranri and treats it like a film project.
 
 ## Personality
 
