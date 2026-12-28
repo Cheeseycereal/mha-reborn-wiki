@@ -7,19 +7,19 @@ roles: ["hero-student", "antagonist"]
 generation: "reborn"
 birthday: "04-15"
 summary: "Seiai Academy Hero Course student and member of the Opposition, recruited by Shiori in S3E2. Her Quirk Phantom Carnival creates cartoonish creatures."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": ["org:the-opposition"], "education": {"academy": "seiai-academy", "licenseStatus": "Failed — overall exam", "practicum": "Alternative Hero Licensing Program", "examStatus": "Proposed interschool remedial; investigation unresolved"}, "age": 16, "quirks": ["phantom-carnival"], "sources": [{"source": "src-master-archive", "lines": ["629117-629145", "650700-650712"], "episode": "S3E2"}, {"source": "src-master-archive", "lines": ["666866-666904"], "episode": "S3E4"}, {"source": "src-character-roster", "note": "Other Hero Schools, row 6"}]}]
-sources: [{"source": "src-master-archive", "lines": ["629117-629145", "650700-650712"], "episode": "S3E2"}, {"source": "src-master-archive", "lines": ["666866-666904"], "episode": "S3E4"}, {"source": "src-character-roster", "note": "Other Hero Schools, row 6"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": ["org:the-opposition"], "education": {"academy": "seiai-academy", "licenseStatus": "Passed — remedial program (S4E22)", "practicum": "Alternative Hero Licensing Program", "examStatus": "Proposed interschool remedial; investigation unresolved"}, "age": 16, "quirks": ["phantom-carnival"], "sources": [{"source": "src-master-archive", "lines": ["629117-629145", "650700-650712"], "episode": "S3E2"}, {"source": "src-master-archive", "lines": ["666866-666904"], "episode": "S3E4"}, {"source": "src-character-roster", "note": "Other Hero Schools, row 6"}]}]
+sources: [{"source": "src-master-archive", "lines": ["629117-629145", "650700-650712"], "episode": "S3E2"}, {"source": "src-master-archive", "lines": ["666866-666904"], "episode": "S3E4"}, {"source": "src-character-roster", "note": "Other Hero Schools, row 6"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
 updated: "2026-12-28"
 spoilerFrom: "S3E2"
 firstAppearance: "S3E2"
-latestAppearance: "S4E18"
+latestAppearance: "S4E22"
 ---
 
 Seiai Academy Hero Course student and member of the Opposition, recruited by Shiori in S3E2. Her Quirk Phantom Carnival creates cartoonish creatures.
 
 ## Education and placements
 
-- **Licensing:** Failed — overall exam
+- **Licensing:** Passed — remedial program (S4E22)
 - **Practicum pathway:** Alternative Hero Licensing Program
 - **Current placement status:** Proposed interschool remedial; investigation unresolved
 
@@ -54,3 +54,7 @@ Who the copy was, and how it was made, has not been shown.
 ## Season IV
 
 She comes to Uravity's remedial training in S4E18 with the other students who failed. A detective sits by the exit. She leads a parade of six-year-olds around the gym, and they love her.
+
+Uravity notices small things about her. She picks out carrots one day and asks for more the next. She claps before a shot is fired. In S4E21 Uravity asks who taught her not to flinch, and Genga opens her eyes and almost answers.
+
+In S4E22 Akane's father watches her cartoon rhinoceros and asks, in tears, whether it can do it twice. He never asks what it could be used for. He tells her that the circus always has room. She earns her license and looks at the smiling photograph on it as if it belonged to somebody else.

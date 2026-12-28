@@ -7,11 +7,11 @@ generation: "reborn"
 birthday: "01-17"
 summary: "Narrator and central protagonist of REBORN. An earnest, dorky Class 1-A student and lifelong Deku fan who is learning how to use a powerful Quirk and how to grow up. He is dating Liora."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 1, "internship": "Dynamight", "licenseStatus": "Passed — confirmed", "practicum": "Community Outreach and Civilian Assistance", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "Saisei", "quirks": ["saisei"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 2"}, {"source": "src-roster-development-branch", "lines": ["6228-6435"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}], "appearance": "Tousled pale hair; the resemblance to Yoichi is a Creator-confirmed visual continuity point."}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 2"}, {"source": "src-roster-development-branch", "lines": ["6228-6435"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 2"}, {"source": "src-roster-development-branch", "lines": ["6228-6435"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
 narrativeRole: "Central protagonist and narrator"
 updated: "2026-12-28"
 firstAppearance: "S1E1"
-latestAppearance: "S4E18"
+latestAppearance: "S4E22"
 ---
 
 Narrator and central protagonist of REBORN. An earnest, dorky Class 1-A student and lifelong Deku fan who is learning how to use a powerful Quirk and how to grow up. He is dating Liora.
@@ -112,6 +112,8 @@ His dreams are getting clearer. In S4E11 he meets a broken red figure, a man who
 **The dance (S4E15–S4E17).** He goes to Liora's dance as a friend and is no longer sure about that by the slow song. When her Quirk tears the school apart, he and her friends Azami, Niya and Koron spend an entire episode searching a library of other worlds for her. He learns that Asagiri gave her the gummy. On the way home she falls from a broken bridge, and he jumps after her. **Blackwhip** catches them both. At the hospital, they become a couple.
 
 **Try Again (S4E18).** He tells Midoriya and Aizawa about Asagiri, but keeps back his suspicion that the man may be Aki. He tells his friends a shorter story, and Kōta an even shorter one. He has eleven missed calls from Ririka.
+
+**Good Luck, Babe! to Hot to Go! (S4E19–S4E22).** He tells Midoriya about Aki. Hawks questions him about Asagiri, and Haruki gives him everything except the name of the person who might know more. He tells Liora that he thinks her sister is lying. On the roof, he sits ten feet away from Ririka and rolls her a juice box, and it helps more than anything he could have said. He is going to be the clown in the festival.
 
 ## Training and abilities
 

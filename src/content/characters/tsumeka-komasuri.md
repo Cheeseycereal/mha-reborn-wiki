@@ -6,19 +6,19 @@ roles: ["support-student"]
 generation: "reborn"
 birthday: "04-06"
 summary: "First-year Support Course student at Kansei Academy of Applied Design with the Quirk Squeak. Sarcastic, witty, fashionable, easily embarrassed; wants to appear sophisticated."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "kansei-academy-of-applied-design", "schoolYear": 1, "licenseStatus": "Failed — Phase II", "practicum": "Alternative Support Licensing Program", "examStatus": "Proposed interschool remedial; not completed"}, "age": 15, "quirks": ["squeak"], "sources": [{"source": "src-character-roster", "note": "Other Support Schools, row 7"}]}]
-sources: [{"source": "src-character-roster", "note": "Other Support Schools, row 7"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "kansei-academy-of-applied-design", "schoolYear": 1, "licenseStatus": "Passed — remedial program (S4E22)", "practicum": "Alternative Support Licensing Program", "examStatus": "Licensed after Uravity's remedial program"}, "age": 15, "quirks": ["squeak"], "sources": [{"source": "src-character-roster", "note": "Other Support Schools, row 7"}]}]
+sources: [{"source": "src-character-roster", "note": "Other Support Schools, row 7"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
 updated: "2026-12-28"
-latestAppearance: "S4E18"
+latestAppearance: "S4E22"
 ---
 
 First-year Support Course student at Kansei Academy of Applied Design with the Quirk Squeak. Sarcastic, witty, fashionable, easily embarrassed; wants to appear sophisticated.
 
 ## Education and placements
 
-- **Licensing:** Failed — Phase II
+- **Licensing:** Passed — remedial program (S4E22)
 - **Practicum pathway:** Alternative Support Licensing Program
-- **Current placement status:** Proposed interschool remedial; not completed
+- **Current placement status:** Licensed after Uravity's remedial program
 
 
 ## Quirk
@@ -42,3 +42,5 @@ Fluffy black hair with pastel peach tips, drooping teal eyes, silver earrings, c
 ## Season IV
 
 Joins Uravity's remedial training in S4E18 and entertains the children by squeaking.
+
+In S4E22 Tsumeka squeaks on purpose in the dark, over and over, so that everybody can follow the sound out of the collapsed tent, and earns a license.

@@ -6,10 +6,10 @@ roles: ["pro-hero", "faculty"]
 generation: "original"
 summary: "Class 1-A homeroom teacher and mentor to Haruki; married to Rody Soul and Shōto Todoroki."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "heroName": "Deku", "quirks": [], "sources": [{"source": "src-continuity-index"}]}]
-sources: [{"source": "src-continuity-index"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
+sources: [{"source": "src-continuity-index"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
 updated: "2026-12-28"
 firstAppearance: "S1E1"
-latestAppearance: "S4E18"
+latestAppearance: "S4E22"
 ---
 
 Class 1-A homeroom teacher and mentor to Haruki; married to Rody Soul and Shōto Todoroki.
@@ -37,3 +37,4 @@ Shiori wants him dead. He still wants to talk to her.
 
 **One Second to Try Again (S4E13–S4E18).** Midoriya tells Haruki about the earlier holders of One For All and shows him Lariat, whose power looks so much like Blackwhip. When Haruki repeats the red figure's word, he is frightened. He waits all night with Aaliyah outside Liora's ruined school. Haruki asks whether he knows somebody named Asagiri. He does not.
 
+**The Name (S4E19–S4E21).** Haruki tells him about Aki, a name that he already knows. He asks Aaliyah, sees that she is lying and picks up her keys for her. He tells her that he will be in his office every evening. He keeps two cups out.

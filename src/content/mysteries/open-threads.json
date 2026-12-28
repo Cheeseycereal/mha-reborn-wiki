@@ -29,6 +29,10 @@
       {
         "text": "The hospital removes the material overnight. He knows his mother again, but his Quirk is badly damaged.",
         "episode": "S4E13"
+      },
+      {
+        "text": "The same person made both substances, and is improving.",
+        "episode": "S4E20"
       }
     ],
     "sources": [
@@ -40,6 +44,12 @@
       },
       {
         "source": "src-continuity-index-s4e18"
+      },
+      {
+        "source": "src-archive-ii-s4e22"
+      },
+      {
+        "source": "src-continuity-index-s4e22"
       }
     ]
   },
@@ -261,6 +271,10 @@
       {
         "text": "The hospital removes the green material from her body.",
         "episode": "S4E17"
+      },
+      {
+        "text": "Hawks reads that it was made to taste like apple and wait. It matches the substance from the licensing exam.",
+        "episode": "S4E20"
       }
     ],
     "sources": [
@@ -272,6 +286,12 @@
       },
       {
         "source": "src-continuity-index-s4e18"
+      },
+      {
+        "source": "src-archive-ii-s4e22"
+      },
+      {
+        "source": "src-continuity-index-s4e22"
       }
     ]
   },
@@ -302,6 +322,10 @@
       {
         "text": "He collects and pays for Version Two.",
         "episode": "S4E18"
+      },
+      {
+        "text": "He has also taught Ririka a hinge that Aaliyah invented as a teenager.",
+        "episode": "S4E20"
       }
     ],
     "sources": [
@@ -313,6 +337,12 @@
       },
       {
         "source": "src-continuity-index-s4e18"
+      },
+      {
+        "source": "src-archive-ii-s4e22"
+      },
+      {
+        "source": "src-continuity-index-s4e22"
       }
     ]
   },
@@ -390,6 +420,18 @@
       {
         "text": "Haruki suspects that Asagiri and Aki are the same man and tells no one.",
         "episode": "S4E18"
+      },
+      {
+        "text": "Midoriya says the name Aki to Aaliyah.",
+        "episode": "S4E19"
+      },
+      {
+        "text": "In a fight, he protects only his forehead.",
+        "episode": "S4E21"
+      },
+      {
+        "text": "Aaliyah tells Liora that he is dead.",
+        "episode": "S4E21"
       }
     ],
     "sources": [
@@ -401,6 +443,12 @@
       },
       {
         "source": "src-continuity-index-s4e18"
+      },
+      {
+        "source": "src-archive-ii-s4e22"
+      },
+      {
+        "source": "src-continuity-index-s4e22"
       }
     ]
   },
@@ -500,6 +548,98 @@
       },
       {
         "source": "src-continuity-index-s4e18"
+      }
+    ]
+  },
+  {
+    "id": "myst-genga-smile",
+    "title": "Genga's smile",
+    "status": "open",
+    "question": "What is Genga hiding, and why do small things about her keep changing?",
+    "relatedCharacters": [
+      "genga-hanabusa",
+      "ochaco-uraraka",
+      "chisane-hakaribe"
+    ],
+    "introducedIn": "S4E18",
+    "clues": [
+      {
+        "text": "She avoids carrots one day and asks for more the next.",
+        "episode": "S4E18"
+      },
+      {
+        "text": "She claps before a shot is fired.",
+        "episode": "S4E19"
+      },
+      {
+        "text": "Chisane's two samples of her do not match.",
+        "episode": "S4E21"
+      },
+      {
+        "text": "She opens her eyes and almost answers Uravity.",
+        "episode": "S4E21"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-archive-ii-s4e22"
+      },
+      {
+        "source": "src-continuity-index-s4e22"
+      }
+    ]
+  },
+  {
+    "id": "myst-flyer",
+    "title": "The missing flyer",
+    "status": "open",
+    "question": "What will Shiori do with a map of U.A.?",
+    "relatedCharacters": [
+      "shiori-kaino",
+      "mio-utagawa"
+    ],
+    "introducedIn": "S4E21",
+    "clues": [
+      {
+        "text": "Mio's flyer disappears after Shiori visits her in a shop.",
+        "episode": "S4E21"
+      },
+      {
+        "text": "A flyer with a crown and purple glitter replaces the wanted posters.",
+        "episode": "S4E22"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-archive-ii-s4e22"
+      },
+      {
+        "source": "src-continuity-index-s4e22"
+      }
+    ]
+  },
+  {
+    "id": "myst-hawks-glasses",
+    "title": "The broken glasses",
+    "status": "open",
+    "question": "What does Hawks know, and when will he ask?",
+    "relatedCharacters": [
+      "hawks",
+      "aaliyah-moreau"
+    ],
+    "introducedIn": "S4E21",
+    "clues": [
+      {
+        "text": "He finds Aaliyah's glasses at the scene and tells the police that it is trash.",
+        "episode": "S4E21"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-archive-ii-s4e22"
+      },
+      {
+        "source": "src-continuity-index-s4e22"
       }
     ]
   }

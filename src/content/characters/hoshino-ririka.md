@@ -7,12 +7,12 @@ generation: "reborn"
 birthday: "04-23"
 summary: "Second central protagonist. A loud, brilliant Class 1-H engineer who builds with Scrapwork, dreams of making equipment anyone can use, and badly wants to be taken seriously."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "support-course", "class": "ua-support-1-h", "schoolYear": 1, "studentNumber": 1, "internship": "Lightly Labs", "licenseStatus": "Passed — confirmed", "practicum": "Affordable Modular Assistive Technology and PATCHKIT Development", "examStatus": "Approved placement; practicum ongoing"}, "quirks": ["scrapwork"], "sources": [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 2"}]}]
-sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 2"}, {"source": "src-roster-development-branch", "lines": ["39784-40125"], "note": "PATCHKIT conception and Creator approvals."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
+sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 2"}, {"source": "src-roster-development-branch", "lines": ["39784-40125"], "note": "PATCHKIT conception and Creator approvals."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
 narrativeRole: "Second central protagonist"
 updated: "2026-12-28"
 related: ["world:patchkit"]
 firstAppearance: "S1E12"
-latestAppearance: "S4E18"
+latestAppearance: "S4E22"
 ---
 
 Second central protagonist. A loud, brilliant Class 1-H engineer who builds with Scrapwork, dreams of making equipment anyone can use, and badly wants to be taken seriously.
@@ -96,6 +96,12 @@ Ririka narrates the opening of the film. She admires Dr. Mathilda Grünwald, the
 Ririka does not know who Asagiri is, what the device is for or that she is being groomed. None of it is her fault.
 
 **Try Again (S4E18).** Ririka finishes Version Two, her first paid commission, and hands it to Asagiri. He asks about Liora's dance and looks for a little too long at a photograph. When Aizawa and Midoriya come to speak to her, he has already gone. She had been calling Haruki. When he finally answers, she reads his messages and turns her phone face down.
+
+**Try Again to The Kids Aren't Alright (S4E18–S4E21).** Ririka tells Midoriya that she has not seen Asagiri for a while. It is not true. When Haruki and Hinata try to warn her, she shuts the door on them, because he had told her that they would come. Aaliyah pulls her away from him at the station and will not explain why. The next day, Ririka takes down her Patchwork poster and hands it back. She messages Asagiri three times and gets no answer.
+
+She also freezes when he touches her head, holds her breath and does not know why.
+
+**Hot to Go! (S4E22).** She builds a steel flower the size of a house. One of Hinata's paper flowers shows her how to do it without hinges, and it opens in eleven seconds. She is laughing with Haruki again. She leaves Aaliyah a front-row ticket with a thumbprint on it. When a message finally lights up her phone, she finishes her rice first.
 
 ## Inventions
 

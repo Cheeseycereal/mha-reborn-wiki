@@ -6,10 +6,10 @@ roles: ["other"]
 generation: "original"
 summary: "Former Pro Hero now associated with the Hero Public Safety Commission; investigates unresolved financial connections in S3E17."
 eras: [{"id": "original-series", "type": "original-series", "label": "Original MHA — historical", "current": false, "status": "active", "heroName": "Hawks", "occupation": ["Pro Hero"], "affiliations": [], "quirks": ["fierce-wings"], "sources": [{"source": "src-mha-nagant-postwar"}]}, {"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "retired", "occupation": ["Hero Public Safety Commission"], "affiliations": [], "heroName": "Hawks", "quirks": [], "sources": [{"source": "src-continuity-index"}]}]
-sources: [{"source": "src-continuity-index"}, {"source": "src-roster-development-branch", "lines": ["21564-21585"], "note": "Creator clarification: no longer active as a Pro Hero."}, {"source": "src-mha-nagant-postwar"}, {"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff"}]
-updated: "2026-12-22"
+sources: [{"source": "src-continuity-index"}, {"source": "src-roster-development-branch", "lines": ["21564-21585"], "note": "Creator clarification: no longer active as a Pro Hero."}, {"source": "src-mha-nagant-postwar"}, {"source": "src-character-roster", "note": "Heroes, Agencies & Support Staff"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
+updated: "2026-12-28"
 aliases: ["Keigo Takami"]
-latestAppearance: "S4E11"
+latestAppearance: "S4E21"
 ---
 
 Former Pro Hero now associated with the Hero Public Safety Commission; investigates unresolved financial connections in S3E17.
@@ -25,3 +25,8 @@ Observant, strategic, perceptive.
 ## Mentoring
 
 Institutional reform and student safety.
+
+## Season IV
+
+- **S4E20:** Matches the substance taken from Liora with the one used on the injured student. He asks Aaliyah about it, and he can tell that she is lying. He gets on very well with Haruki and recognizes a boy who is keeping an adult's secret.
+- **S4E21:** Finds Aaliyah's broken glasses at the scene of an alleged gas leak. He says that it is nothing and takes them back to his desk.

@@ -6,12 +6,12 @@ roles: ["antagonist"]
 generation: "original"
 summary: "A pleasant man in dark sunglasses who befriends U.A. students and works with the Opposition. He is also Aki, the man who abused Aaliyah when she was a teenager."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": ["Scientist"], "affiliations": ["org:the-opposition"], "quirks": [], "sources": [{"source": "src-continuity-index"}]}]
-sources: [{"source": "src-continuity-index"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
+sources: [{"source": "src-continuity-index"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
 updated: "2026-12-28"
 aliases: ["Aki", "Asagiri"]
 spoilerFrom: "S4E1"
 firstAppearance: "S1E2"
-latestAppearance: "S4E18"
+latestAppearance: "S4E21"
 ---
 
 A pleasant man in dark sunglasses who befriends U.A. students and works with the Opposition. He is also Aki, the man who abused Aaliyah when she was a teenager.
@@ -55,6 +55,10 @@ His pattern is the same with each target. He finds out what someone feels they a
 - **S4E12:** Accepts Ririka's injection device, and is happiest about the part Aaliyah improved.
 
 **Practice to Try Again (S4E14–S4E18).** Asagiri tells Liora to save her gummy for the dance and calls it permission to have fun. He watches the disaster from a distance with Shiori, who had made a bet about it. In S4E18 he collects and pays for Version Two of Ririka's device, asks her about the dance and looks for a long moment at an old photograph. For the first time, though, somebody has given the teachers his name.
+
+**He Explains Everything to Baby Hands (S4E18–S4E21).** He admits to Ririka that he gave Liora something, cries and lets her comfort him. He has told her in advance what everybody who cares about her will say, so their warnings sound like proof. Haruki and Hinata work out that he uses the same script on everybody. He teaches Ririka a hinge that a fifteen-year-old Aaliyah once showed only to him.
+
+In S4E21 he fights Aaliyah and lets her hit him anywhere except the middle of his forehead. He escapes when Kurokawa turns up with cake. His hands take days to grow back, and for once he cannot answer his messages. He also forgot Shiori's birthday.
 
 ## Who knows what
 
