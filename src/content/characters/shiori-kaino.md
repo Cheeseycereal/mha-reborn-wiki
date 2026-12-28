@@ -4,14 +4,14 @@ name: "Shiori Kaino"
 nicknames: []
 roles: ["antagonist"]
 generation: "reborn"
-summary: "The thirteen-year-old leader of the Opposition. She has a working artificial All For One, a home full of runaways and a plan to kill Izuku Midoriya."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": ["org:the-opposition"], "quirks": ["rulebook", "artificial-all-for-one"], "sources": [{"source": "src-continuity-index"}], "age": 13}]
+summary: "The fifteen-year-old leader of the Opposition, the same age as Haruki. She has a working artificial All For One, a home full of runaways and a plan to kill Izuku Midoriya."
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": ["org:the-opposition"], "quirks": ["rulebook", "artificial-all-for-one"], "sources": [{"source": "src-continuity-index"}], "age": 15}]
 sources: [{"source": "src-continuity-index"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
-updated: "2026-12-24"
+updated: "2026-12-27"
 latestAppearance: "S4E11"
 ---
 
-The thirteen-year-old leader of the Opposition. She has a working artificial All For One, a home full of runaways and a plan to kill Izuku Midoriya.
+The fifteen-year-old leader of the Opposition, the same age as Haruki. She has a working artificial All For One, a home full of runaways and a plan to kill Izuku Midoriya.
 
 ## Quirk
 
@@ -19,7 +19,11 @@ Shiori has a working **artificial All For One** (S4E11). The roster also lists *
 
 ## Overview
 
-Shiori is thirteen. She finds other lonely, angry or bored young people, offers them somewhere to belong and gives them a story in which they are the heroes. She means it. The slippers by the lab door are real, and so are the people she has hurt.
+Shiori is fifteen, the same age as Haruki. They were both thirteen when he first saw her, and she has grown up alongside him since. She finds other lonely, angry or bored young people, offers them somewhere to belong and gives them a story in which they are the heroes. She means it. The slippers by the lab door are real, and so are the people she has hurt.
+
+## Why the heroes say she is thirteen
+
+Shiori went missing at thirteen, and that is the age on her missing-person file. It is the last confirmed information anyone has about her, so the heroes keep repeating it, Midoriya in Season III and Hawks in S4E11. Nobody has noticed that she kept getting older.
 
 ## Season II and III
 
@@ -30,7 +34,7 @@ Shiori is thirteen. She finds other lonely, angry or bored young people, offers 
 
 ## Season IV
 
-- **S4E11:** Hawks confirms to the other heroes that she is thirteen, wants Midoriya dead and has a **working artificial All For One**. At the lab, Asagiri tells her how he survived being shot, shows her an experimental gummy and whispers what else it does.
+- **S4E11:** Hawks briefs the other heroes that she wants Midoriya dead and has a **working artificial All For One**. At the lab, Asagiri tells her how he survived being shot, shows her an experimental gummy and whispers what else it does.
 
 ## Relationships in depth
 

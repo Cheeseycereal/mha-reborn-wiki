@@ -20,4 +20,4 @@ The Opposition has moved into a second laboratory and turned it into a home. The
 
 At his desk in the corner, Akihito Asagiri works on an experimental gummy. He moves his chair out of the way when the kids go past.
 
-Hawks tells the other heroes that the war has effectively restarted. They know that Shiori is thirteen and has a working artificial All For One. They have a photograph of Asagiri and do not know who he is.
+Hawks tells the other heroes that the war has effectively restarted. Their file still lists Shiori as thirteen, the age she went missing, and they know she has a working artificial All For One. They have a photograph of Asagiri and do not know who he is.
