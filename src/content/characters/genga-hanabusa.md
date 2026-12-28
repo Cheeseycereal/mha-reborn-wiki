@@ -8,11 +8,11 @@ generation: "reborn"
 birthday: "04-15"
 summary: "Seiai Academy Hero Course student and member of the Opposition, recruited by Shiori in S3E2. Her Quirk Phantom Carnival creates cartoonish creatures."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": ["org:the-opposition"], "education": {"academy": "seiai-academy", "licenseStatus": "Failed — overall exam", "practicum": "Alternative Hero Licensing Program", "examStatus": "Proposed interschool remedial; investigation unresolved"}, "age": 16, "quirks": ["phantom-carnival"], "sources": [{"source": "src-master-archive", "lines": ["629117-629145", "650700-650712"], "episode": "S3E2"}, {"source": "src-master-archive", "lines": ["666866-666904"], "episode": "S3E4"}, {"source": "src-character-roster", "note": "Other Hero Schools, row 6"}]}]
-sources: [{"source": "src-master-archive", "lines": ["629117-629145", "650700-650712"], "episode": "S3E2"}, {"source": "src-master-archive", "lines": ["666866-666904"], "episode": "S3E4"}, {"source": "src-character-roster", "note": "Other Hero Schools, row 6"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
-updated: "2026-12-24"
+sources: [{"source": "src-master-archive", "lines": ["629117-629145", "650700-650712"], "episode": "S3E2"}, {"source": "src-master-archive", "lines": ["666866-666904"], "episode": "S3E4"}, {"source": "src-character-roster", "note": "Other Hero Schools, row 6"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
+updated: "2026-12-28"
 spoilerFrom: "S3E2"
 firstAppearance: "S3E2"
-latestAppearance: "S4E11"
+latestAppearance: "S4E18"
 ---
 
 Seiai Academy Hero Course student and member of the Opposition, recruited by Shiori in S3E2. Her Quirk Phantom Carnival creates cartoonish creatures.
@@ -50,3 +50,7 @@ Young Black girl with rich, deep brown skin and warm undertones; soft rounded ch
 - **S4E11:** Camera footage convinces the heroes that the recovered student is the real Genga and that the other was a copy. The copy is the leading suspect in the stabbing that cost an examinee his Quirk. The heroes do not know that the real Genga is a member of the Opposition.
 
 Who the copy was, and how it was made, has not been shown.
+
+## Season IV
+
+She comes to Uravity's remedial training in S4E18 with the other students who failed. A detective sits by the exit. She leads a parade of six-year-olds around the gym, and they love her.

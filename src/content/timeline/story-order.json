@@ -358,5 +358,125 @@
         "source": "src-continuity-index-s4e12"
       }
     ]
+  },
+  {
+    "id": "tl-s4-one-second",
+    "title": "One inch",
+    "description": "Eri tries to help the injured student, and the green material erupts.",
+    "order": 220,
+    "when": {
+      "episode": "S4E13",
+      "label": "Eri tries to help the injured student, and the green material erupts.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E13",
+    "sources": [
+      {
+        "source": "src-restored-archive-ii"
+      },
+      {
+        "source": "src-continuity-index-s4e18"
+      }
+    ]
+  },
+  {
+    "id": "tl-s4-practice",
+    "title": "The yellow bead",
+    "description": "Liora's visits to her birth mother are revealed.",
+    "order": 230,
+    "when": {
+      "episode": "S4E14",
+      "label": "Liora's visits to her birth mother are revealed.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E14",
+    "sources": [
+      {
+        "source": "src-restored-archive-ii"
+      },
+      {
+        "source": "src-continuity-index-s4e18"
+      }
+    ]
+  },
+  {
+    "id": "tl-s4-dance",
+    "title": "The dance",
+    "description": "Liora eats the gummy, and her school is torn open.",
+    "order": 240,
+    "when": {
+      "episode": "S4E15",
+      "label": "Liora eats the gummy, and her school is torn open.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E15",
+    "sources": [
+      {
+        "source": "src-restored-archive-ii"
+      },
+      {
+        "source": "src-continuity-index-s4e18"
+      }
+    ]
+  },
+  {
+    "id": "tl-s4-library",
+    "title": "Lost in the Library",
+    "description": "Haruki, Azami, Niya and Koron search other worlds for Liora.",
+    "order": 250,
+    "when": {
+      "episode": "S4E16",
+      "label": "Haruki, Azami, Niya and Koron search other worlds for Liora.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E16",
+    "sources": [
+      {
+        "source": "src-restored-archive-ii"
+      },
+      {
+        "source": "src-continuity-index-s4e18"
+      }
+    ]
+  },
+  {
+    "id": "tl-s4-home",
+    "title": "Home",
+    "description": "Mandalay's voice leads them back. Haruki and Liora become a couple.",
+    "order": 260,
+    "when": {
+      "episode": "S4E17",
+      "label": "Mandalay's voice leads them back. Haruki and Liora become a couple.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E17",
+    "sources": [
+      {
+        "source": "src-restored-archive-ii"
+      },
+      {
+        "source": "src-continuity-index-s4e18"
+      }
+    ]
+  },
+  {
+    "id": "tl-s4-remedial",
+    "title": "Remedial training",
+    "description": "Uravity takes on the seven students who failed their licensing exams.",
+    "order": 270,
+    "when": {
+      "episode": "S4E18",
+      "label": "Uravity takes on the seven students who failed their licensing exams.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E18",
+    "sources": [
+      {
+        "source": "src-restored-archive-ii"
+      },
+      {
+        "source": "src-continuity-index-s4e18"
+      }
+    ]
   }
 ]

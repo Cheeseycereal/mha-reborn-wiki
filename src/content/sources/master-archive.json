@@ -306,5 +306,31 @@
     "lineCount": 4855,
     "covers": "Season IV scene locators, corrections and open threads as of 24 Dec 2026.",
     "description": "The index is a private reference and is not published."
+  },
+  {
+    "id": "src-restored-archive",
+    "title": "REBORN master archive, Volume I (restored)",
+    "kind": "transcript",
+    "filename": "REBORN_Master_Archive_Vol_1_RESTORED.txt",
+    "lineCount": 1121284,
+    "covers": "Seasons I to IV, S1E1 to S4E12, with specials. S1E13 to S1E15 are not included.",
+    "description": "Private archive, rebuilt line for line from the Creator's original exports on 28 Dec 2026."
+  },
+  {
+    "id": "src-restored-archive-ii",
+    "title": "REBORN master archive, Volume II (restored)",
+    "kind": "transcript",
+    "filename": "REBORN_Master_Archive_Vol_2_RESTORED.txt",
+    "lineCount": 92192,
+    "covers": "S4E11 to S4E18 Scene 20.",
+    "description": "Private archive. Continues from Volume I."
+  },
+  {
+    "id": "src-continuity-index-s4e18",
+    "title": "REBORN cumulative continuity index, S4E18 in progress",
+    "kind": "continuity-index",
+    "filename": "REBORN_II_S4E18_Continuity_Index.txt",
+    "covers": "Scene locators and corrections for the whole series as of S4E18 Scene 20.",
+    "description": "The index is a private reference and is not published."
   }
 ]

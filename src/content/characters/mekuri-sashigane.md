@@ -7,8 +7,9 @@ generation: "reborn"
 birthday: "05-11"
 summary: "First-year Support Course student at Kigumi Technical High School with the Quirk Graduated Scale. Competitive, smug, organized; childish when outperformed; loves correcting mistakes."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "kigumi-technical-high-school", "schoolYear": 1, "licenseStatus": "Failed — Phase III", "practicum": "Alternative Support Licensing Program", "examStatus": "Proposed interschool remedial; not completed"}, "age": 15, "quirks": ["graduated-scale"], "sources": [{"source": "src-character-roster", "note": "Other Support Schools, row 3"}]}]
-sources: [{"source": "src-character-roster", "note": "Other Support Schools, row 3"}]
-updated: "2026-12-22"
+sources: [{"source": "src-character-roster", "note": "Other Support Schools, row 3"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
+updated: "2026-12-28"
+latestAppearance: "S4E18"
 ---
 
 First-year Support Course student at Kigumi Technical High School with the Quirk Graduated Scale. Competitive, smug, organized; childish when outperformed; loves correcting mistakes.
@@ -37,3 +38,7 @@ Quality assurance and precision fabrication. Kigumi prioritizes reliability, rep
 Short mustard-yellow hair, black measurement markings on hands and cheeks, sharp orange eyes, triangular clip.
 
 *Parts of this profile are still working drafts and may change.*
+
+## Season IV
+
+Joins Uravity's remedial training in S4E18. When the children arrive, Mekuri measures how tall every one of them is.

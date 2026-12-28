@@ -7,9 +7,10 @@ generation: "reborn"
 birthday: "02-11"
 summary: "Energetic Class 1-A student specializing in violet Quirk energy."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 14, "internship": "Chargebolt", "licenseStatus": "Individual final result not published", "practicum": "Support Corporations and Commercial Technology", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "Violectric", "quirks": ["chaos-blast"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 15"}, {"source": "src-roster-development-branch", "lines": ["6077-6228"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}], "appearance": "Black hair with violet highlights, asymmetrical wolf cut."}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 15"}, {"source": "src-roster-development-branch", "lines": ["6077-6228"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
-updated: "2026-12-24"
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 15"}, {"source": "src-roster-development-branch", "lines": ["6077-6228"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
+updated: "2026-12-28"
 firstAppearance: "S2E1"
+latestAppearance: "S4E17"
 ---
 
 Energetic Class 1-A student specializing in violet Quirk energy.
@@ -38,6 +39,14 @@ Artwork is supplied separately by the Creator.
 ## Personality and habits
 
 An eccentric, competitive and mischievous engineering nerd who loves arcade games, customizing her clothes and tinkering with support gear, which must be purple. She is a longtime Patchwork fangirl, and her handmade patchwork style is a tribute to Aaliyah, who sees a younger version of herself in Ranri and jokes about recruiting her to the Support Course. She gives groups ridiculous nicknames and makes people feel included.
+
+## Style
+
+Ranri is 2010s internet down to the glitter. Her look mixes scene, emo and pastel goth, inspired by iHasCupquake and the YouTuber luvstarkei. She types in XD, XP and >_<, and loves big hair, dinosaurs, acrylic charms and anything purple. She and Liora share a taste for 2010s pastel goth, and both of them owe a lot of it to Patchwork.
+
+Her personal website is a glittering early-web page under the name **xX_R4NR1_Xx**. It has a cursor that leaves stars, a wall of blinkies that includes PATCHWORK FANCLUB, POWERED BY MUSIC and RAWR XD, two spinning skulls and a separate section called **MY HERO SHRINE**. The shrine is mostly Patchwork.
+
+She plays a great deal of Minecraft, usually with Kohane, and is usually twenty minutes late logging on.
 
 ## Physical appearance
 

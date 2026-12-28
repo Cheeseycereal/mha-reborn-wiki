@@ -5,15 +5,15 @@ nicknames: []
 roles: ["hero-student"]
 generation: "reborn"
 birthday: "12-12"
-summary: "Class 1-A student, Liora’s brother and a longtime friend of Haruki. A grounded member of the Core Five."
+summary: "Class 1-A student and Liora and Eri's brother. The grounded member of the Core Five, unless somebody is standing too close to his sister."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 2, "internship": "Froppy (Uravity collaboration)", "licenseStatus": "Passed — confirmed", "practicum": "Emergency Services and Rescue Coordination", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "Waterline", "quirks": ["water-gun"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 3"}, {"source": "src-roster-development-branch", "lines": ["10708-10898"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}]}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 3"}, {"source": "src-roster-development-branch", "lines": ["10708-10898"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
-updated: "2026-12-24"
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 3"}, {"source": "src-roster-development-branch", "lines": ["10708-10898"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
+updated: "2026-12-28"
 firstAppearance: "S1E10"
-latestAppearance: "S4E12"
+latestAppearance: "S4E18"
 ---
 
-Class 1-A student, Liora’s brother and a longtime friend of Haruki. A grounded member of the Core Five.
+Class 1-A student and Liora and Eri's brother. The grounded member of the Core Five, unless somebody is standing too close to his sister.
 
 ## Education and placements
 
@@ -53,7 +53,7 @@ Kōta lost his parents, the rescue duo Water Hose, when he was small and was rai
 - **Sports Festival:** Third in the team round with Haruki and Fukuto. Loses to Kagerō in the tournament.
 - **Equipment trials:** Beats Haruki in the longest match of the day, at 4:48. Works with Terumi.
 - **Internship:** Chooses the hero name **Waterline** and trains with Froppy and Uravity.
-- **Camp and kidnapping (S3E1–S3E5):** Goes back to the place where he met Midoriya, this time as a student, and is one of the twenty-six taken.
+- **Camp and kidnapping (S3E1–S3E5):** Goes back to the place where he met Midoriya, this time as a student. He fights in the night raid and is one of the fourteen students who are not taken. He comes back without Haruki, and Liora is there to see it.
 - **Licensing (S3E10):** Passes.
 
 ## Season III developments (S3E18–S3E23)
@@ -68,10 +68,14 @@ Kōta lost his parents, the rescue duo Water Hose, when he was small and was rai
 - **S4E11:** Overhears Liora invite Haruki from inside a bush, eats his dinner in silence and then tackles Haruki. He serves as prosecutor in the trial that follows.
 - **S4E12:** Is told that Haruki has gone to the hospital.
 
+- **S4E14:** Helps Liora practice slow dancing with a chair.
+- **S4E15:** Gives Haruki strict instructions for the dance and accidentally tells him that he looks nice.
+- **S4E18:** Hears a very short version of what happened. Raiku notices whose glitter is on Haruki and makes sure that Kōta does not.
+
 ## Relationships in depth
 
 - **Liora:** His little sister. He can sense from another building that someone is being weird near her.
-- **Haruki:** An old friend and, at the moment, a suspect.
+- **Haruki:** A close friend and, at the moment, a suspect. Nobody has told him that Haruki and Liora are together.
 - **Midoriya:** His hero. He will not say so out loud.
 - **Raiku:** Professionally annoying.
 

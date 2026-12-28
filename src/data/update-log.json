@@ -100,5 +100,21 @@
       "characters:kaname-kirokawa",
       "characters:asagiri"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "type": "content",
+    "title": "The whole archive, from the first episode",
+    "summary": "Rewrote the episode pages for Seasons I to III from the restored archive, with scene guides and cast lists. Added S4E13 to S4E18, the end of MADCAP MIRAGE and the start of TRY AGAIN. Named the episodes that aired without titles. Expanded the adults' pages, added new characters, and updated Haruki, Liora and their relationship.",
+    "affected": [
+      "arcs:madcap-mirage",
+      "arcs:try-again",
+      "characters:liora-izumi",
+      "characters:haruki-sobu",
+      "characters:ranri-hoden",
+      "characters:dr-kaino",
+      "characters:liora-689",
+      "relationships:haruki-liora"
+    ]
   }
 ]

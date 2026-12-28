@@ -1,21 +1,22 @@
 {
   "$comment": "Series status shown on the homepage and save-point page. Everything else (latest completed episode, counts, recent articles) is derived from content files.",
   "currentSeason": 4,
-  "currentArc": "madcap-mirage",
+  "currentArc": "try-again",
   "featuredCharacter": "haruki-sobu",
   "featuredArtwork": null,
   "savePoint": {
-    "note": "S4E12 — SOMETHING TO GRAB. is in progress and stops after Scene 25. LITTLE GIRLS (S4E1 to S4E10) and its four extras are complete.",
+    "note": "S4E18 — TRY AGAIN is in progress and stops after Scene 20. MADCAP MIRAGE (S4E11 to S4E17) is complete.",
     "openThreads": [
-      "Liora's dance has not happened, and the gummy is still in the tin in her schoolbag.",
-      "Haruki's hospital test results are not known, and Blackwhip has appeared only once.",
-      "The injured examinee's original Quirk is still present, but there is no cure.",
-      "Ririka has given Asagiri the finished device and does not know what it is for.",
-      "Aaliyah has told nobody that Aki is alive.",
+      "Haruki knows what the red figure said, and so does Midoriya. Nobody else does.",
+      "Haruki suspects that Asagiri is Aki and has not told anybody.",
+      "Aaliyah has not told anybody that Aki is alive.",
+      "Ririka is not answering Haruki, and Asagiri has Version Two of her device.",
+      "Shiori has a video that she has not released.",
+      "The injured student's Quirk may not recover.",
+      "Koharu, Naoya, Genga and four others still need to earn their licenses.",
+      "Kōta does not know that Haruki and Liora are together.",
       "Mirei and Genjirō are in separate rooms and calling it an accident.",
-      "Kaname has made no settlement with the Harinomiyas.",
-      "Miharu remains with the Opposition.",
-      "Eri has not been asked to use Rewind."
+      "Miharu remains with the Opposition."
     ]
   }
 }

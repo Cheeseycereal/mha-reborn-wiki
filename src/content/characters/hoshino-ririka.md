@@ -7,12 +7,12 @@ generation: "reborn"
 birthday: "04-23"
 summary: "Second central protagonist. A loud, brilliant Class 1-H engineer who builds with Scrapwork, dreams of making equipment anyone can use, and badly wants to be taken seriously."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "support-course", "class": "ua-support-1-h", "schoolYear": 1, "studentNumber": 1, "internship": "Lightly Labs", "licenseStatus": "Passed — confirmed", "practicum": "Affordable Modular Assistive Technology and PATCHKIT Development", "examStatus": "Approved placement; practicum ongoing"}, "quirks": ["scrapwork"], "sources": [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 2"}]}]
-sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 2"}, {"source": "src-roster-development-branch", "lines": ["39784-40125"], "note": "PATCHKIT conception and Creator approvals."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
+sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 2"}, {"source": "src-roster-development-branch", "lines": ["39784-40125"], "note": "PATCHKIT conception and Creator approvals."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
 narrativeRole: "Second central protagonist"
-updated: "2026-12-24"
+updated: "2026-12-28"
 related: ["world:patchkit"]
 firstAppearance: "S1E12"
-latestAppearance: "S4E12"
+latestAppearance: "S4E18"
 ---
 
 Second central protagonist. A loud, brilliant Class 1-H engineer who builds with Scrapwork, dreams of making equipment anyone can use, and badly wants to be taken seriously.
@@ -94,6 +94,8 @@ Ririka narrates the opening of the film. She admires Dr. Mathilda Grünwald, the
 - **S4E11–S4E12:** Finishes a needle device she believes is for people who are frightened of injections, with an improvement suggested by Aaliyah, and hands it to him in a restaurant. She asks if he wants a second version.
 
 Ririka does not know who Asagiri is, what the device is for or that she is being groomed. None of it is her fault.
+
+**Try Again (S4E18).** Ririka finishes Version Two, her first paid commission, and hands it to Asagiri. He asks about Liora's dance and looks for a little too long at a photograph. When Aizawa and Midoriya come to speak to her, he has already gone. She had been calling Haruki. When he finally answers, she reads his messages and turns her phone face down.
 
 ## Inventions
 

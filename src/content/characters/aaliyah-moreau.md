@@ -6,11 +6,11 @@ roles: ["pro-hero", "faculty"]
 generation: "original"
 summary: "Patchwork, the No. 6 Pro Hero: engineer, sociologist, Class 1-H teacher, wife and mother. In Season IV, the man who abused her as a teenager comes back, and she tells no one."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "heroName": "Patchwork", "quirks": ["render"], "sources": [{"source": "src-continuity-index"}]}]
-sources: [{"source": "src-continuity-index"}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
+sources: [{"source": "src-continuity-index"}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
 aliases: ["Aaliyah Moreau-Amajiki"]
-updated: "2026-12-24"
+updated: "2026-12-28"
 firstAppearance: "S1E1"
-latestAppearance: "S4E11"
+latestAppearance: "S4E17"
 ---
 
 Patchwork, the No. 6 Pro Hero: engineer, sociologist, Class 1-H teacher, wife and mother. In Season IV, the man who abused her as a teenager comes back, and she tells no one.
@@ -58,6 +58,8 @@ During those years a charming man called **Aki** worked his way into her life, t
 - **S4E11:** Recognizes him in a photo at the heroes' briefing and hides it. She unknowingly improves the device he commissioned.
 
 She has not told Tamaki, Midoriya or Ririka that Aki is alive.
+
+**One Second to Turn Back Time! (S4E13–S4E17).** Aaliyah proposes using a small piece of Eri's horn to heal the injured student, and her friends push back. In the car she nearly tells Tamaki that Aki is alive, then asks about milk. She drives Liora to the dance and says goodbye through a megaphone. When the school is torn open, she waits through the night in her AEGIS suit and admits that she only wants her sister home.
 
 ## Relationships in depth
 
