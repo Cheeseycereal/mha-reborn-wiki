@@ -2,7 +2,7 @@
   {
     "id": "myst-quirk-loss",
     "title": "Quirk-loss investigation",
-    "status": "open",
+    "status": "partially-resolved",
     "question": "What explains the unresolved loss-of-Quirk case?",
     "introducedIn": "S3E11",
     "clues": [
@@ -21,11 +21,25 @@
       {
         "text": "Aizawa's Erasure stops a seizure, which means there was something for it to erase.",
         "episode": "S4E12"
+      },
+      {
+        "text": "Eri is one inch from his hand when the green material erupts. She never gets to use Rewind.",
+        "episode": "S4E13"
+      },
+      {
+        "text": "The hospital removes the material overnight. He knows his mother again, but his Quirk is badly damaged.",
+        "episode": "S4E13"
       }
     ],
     "sources": [
       {
         "source": "src-continuity-index"
+      },
+      {
+        "source": "src-restored-archive-ii"
+      },
+      {
+        "source": "src-continuity-index-s4e18"
       }
     ]
   },
@@ -219,8 +233,8 @@
   {
     "id": "myst-gummy",
     "title": "The gummy in the tin",
-    "status": "open",
-    "question": "What does Asagiri's experimental gummy do, and will Liora eat it?",
+    "status": "partially-resolved",
+    "question": "What was in the gummy that Asagiri gave Liora?",
     "relatedCharacters": [
       "asagiri",
       "liora-izumi",
@@ -239,11 +253,25 @@
       {
         "text": "He gives Liora a gummy for her nerves. She puts it in a tin in her schoolbag.",
         "episode": "S4E11"
+      },
+      {
+        "text": "Liora eats it at the dance. It makes her confident, then ill, and then her Quirk goes out of control.",
+        "episode": "S4E15"
+      },
+      {
+        "text": "The hospital removes the green material from her body.",
+        "episode": "S4E17"
       }
     ],
     "sources": [
       {
         "source": "src-continuity-index-s4e12"
+      },
+      {
+        "source": "src-restored-archive-ii"
+      },
+      {
+        "source": "src-continuity-index-s4e18"
       }
     ]
   },
@@ -270,11 +298,21 @@
       {
         "text": "Ririka hands it over and asks whether he will want a second version.",
         "episode": "S4E12"
+      },
+      {
+        "text": "He collects and pays for Version Two.",
+        "episode": "S4E18"
       }
     ],
     "sources": [
       {
         "source": "src-continuity-index-s4e12"
+      },
+      {
+        "source": "src-restored-archive-ii"
+      },
+      {
+        "source": "src-continuity-index-s4e18"
       }
     ]
   },
@@ -300,11 +338,25 @@
       {
         "text": "Haruki's notebook has moved from his desk to his bed.",
         "episode": "S4E11"
+      },
+      {
+        "text": "The red figure says one word. The audience cannot hear it.",
+        "episode": "S4E13"
+      },
+      {
+        "text": "When Haruki repeats the word to Midoriya, Midoriya is frightened.",
+        "episode": "S4E13"
       }
     ],
     "sources": [
       {
         "source": "src-continuity-index-s4e12"
+      },
+      {
+        "source": "src-restored-archive-ii"
+      },
+      {
+        "source": "src-continuity-index-s4e18"
       }
     ]
   },
@@ -326,11 +378,29 @@
       {
         "text": "He tells Shiori that his body rebuilt itself after Aaliyah shot him.",
         "episode": "S4E11"
+      },
+      {
+        "text": "Aaliyah nearly tells Tamaki and asks about milk instead.",
+        "episode": "S4E13"
+      },
+      {
+        "text": "Haruki gives Midoriya the name Asagiri. Midoriya does not recognize it.",
+        "episode": "S4E17"
+      },
+      {
+        "text": "Haruki suspects that Asagiri and Aki are the same man and tells no one.",
+        "episode": "S4E18"
       }
     ],
     "sources": [
       {
         "source": "src-continuity-index-s4e12"
+      },
+      {
+        "source": "src-restored-archive-ii"
+      },
+      {
+        "source": "src-continuity-index-s4e18"
       }
     ]
   },
@@ -352,6 +422,84 @@
     "sources": [
       {
         "source": "src-continuity-index-s4e12"
+      }
+    ]
+  },
+  {
+    "id": "myst-the-word",
+    "title": "The word",
+    "status": "open",
+    "question": "What did the red figure say to Haruki inside the scanner?",
+    "relatedCharacters": [
+      "haruki-sobu",
+      "izuku-midoriya"
+    ],
+    "introducedIn": "S4E13",
+    "clues": [
+      {
+        "text": "Haruki lies about hearing it, then tells Midoriya.",
+        "episode": "S4E13"
+      },
+      {
+        "text": "The camera stays outside the room.",
+        "episode": "S4E13"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-restored-archive-ii"
+      },
+      {
+        "source": "src-continuity-index-s4e18"
+      }
+    ]
+  },
+  {
+    "id": "myst-shiori-video",
+    "title": "Shiori's unsent video",
+    "status": "open",
+    "question": "When will Shiori release the recording in which she takes credit for Liora's school?",
+    "relatedCharacters": [
+      "shiori-kaino"
+    ],
+    "introducedIn": "S4E17",
+    "clues": [
+      {
+        "text": "She records it from a distance on the night of the blast and saves it.",
+        "episode": "S4E17"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-restored-archive-ii"
+      },
+      {
+        "source": "src-continuity-index-s4e18"
+      }
+    ]
+  },
+  {
+    "id": "myst-koharu-arm",
+    "title": "The injured arm",
+    "status": "open",
+    "question": "Why did Koharu keep quiet when she saw that the trapped woman was hurt?",
+    "relatedCharacters": [
+      "koharu-hasumi",
+      "ochaco-uraraka"
+    ],
+    "introducedIn": "S4E18",
+    "clues": [
+      {
+        "text": "She is the only student who noticed. She tells Uravity privately and is interrupted before she can explain.",
+        "episode": "S4E18"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-restored-archive-ii"
+      },
+      {
+        "source": "src-continuity-index-s4e18"
       }
     ]
   }

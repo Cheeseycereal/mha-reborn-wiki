@@ -7,9 +7,10 @@ generation: "reborn"
 birthday: "09-28"
 summary: "Class 1-A student with Atmospheric Arching. His complicated connection with Lazaire develops during the autumn mini-arc; he follows alternative licensing."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 17, "internship": "Uravity", "licenseStatus": "Failed — overall exam", "practicum": "Alternative Provisional Hero Licensing Program", "examStatus": "Approved alternative licensing pathway"}, "heroName": "Naoya", "quirks": ["atmospheric-arching"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 18"}, {"source": "src-roster-development-branch", "lines": ["6733-6810"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}], "appearance": "Inherited wolf heteromorphic features; intentionally understated styling."}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 18"}, {"source": "src-roster-development-branch", "lines": ["6733-6810"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
-updated: "2026-12-24"
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 18"}, {"source": "src-roster-development-branch", "lines": ["6733-6810"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
+updated: "2026-12-28"
 firstAppearance: "S1E16"
+latestAppearance: "S4E18"
 ---
 
 Class 1-A student with Atmospheric Arching. His complicated connection with Lazaire develops during the autumn mini-arc; he follows alternative licensing.
@@ -59,6 +60,8 @@ Structured ivory coat with raised collar, angular charcoal-black panels, asymmet
 - **S4E8:** Interrogated by his classmates about Lazaire, he denies everything while his phone fills up with messages. Shown the evidence, he blames AI.
 - **S4E10:** In the *Lemons* finale, Lazaire closes his window.
 - **My Moon My Man:** Tells Lazaire that he is useful, which is not what Lazaire asked. The next morning there is no breakfast. Naoya becomes jealous, buys Lazaire's favorite drink twice by accident, opens his planner looking for a joke and finds a record of every day he was kind. He admits that he did not like it when Lazaire was gone. He carries the heavier bag.
+
+**Try Again (S4E18).** Naoya goes to remedial training under Uravity, who remembers him from his internship. He builds the visiting children stairs, a railing and a slide. When a little girl falls asleep on his tail, he stays exactly where he is. He also has a message on his phone that he has not opened.
 
 ## Relationships in depth
 

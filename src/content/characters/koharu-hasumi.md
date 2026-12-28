@@ -7,9 +7,10 @@ generation: "reborn"
 birthday: "03-27"
 summary: "Outspoken, independently minded Class 1-A student. She did not obtain a provisional license and is following the alternative pathway."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 7, "internship": "Dynamight", "licenseStatus": "Failed — overall exam", "practicum": "Alternative Provisional Hero Licensing Program", "examStatus": "Approved alternative licensing pathway"}, "heroName": "Buchigiri", "quirks": ["scissorhands"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 8"}, {"source": "src-roster-development-branch", "lines": ["4281-4349"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}], "appearance": "Straight blonde hair and sharp golden eyes."}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 8"}, {"source": "src-roster-development-branch", "lines": ["4281-4349"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
-updated: "2026-12-24"
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 8"}, {"source": "src-roster-development-branch", "lines": ["4281-4349"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
+updated: "2026-12-28"
 firstAppearance: "S1E16"
+latestAppearance: "S4E18"
 ---
 
 Outspoken, independently minded Class 1-A student. She did not obtain a provisional license and is following the alternative pathway.
@@ -59,6 +60,8 @@ Fitted black domino mask; black tactical bodysuit with metallic gray panels and 
 
 - **S4E2:** On movie night, she tells Ranri that she struggles with the same nicotine habit.
 - **S4E10:** Lies in the grass behind the greenhouse under an enormous black coat. She says little about herself, listens to Reina and offers dry commentary on compensation. When the conversation turns to a Minecraft court case about a horse that was never dead, she laughs as hard as anyone.
+
+**Try Again (S4E18).** Koharu starts remedial training eleven minutes late. She is the only student who notices that the trapped woman is hiding an injured arm, and she says nothing until later. When a class of six-year-olds arrives, she is given the whistle. She finds a girl named Suzu under the bleachers, hiding the thorns that have started to grow from her hands. Koharu shows her own blades, offers to be her bus buddy and holds her hand even though it hurts.
 
 ## Relationships in depth
 

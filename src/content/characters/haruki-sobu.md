@@ -5,16 +5,16 @@ nicknames: []
 roles: ["hero-student"]
 generation: "reborn"
 birthday: "01-17"
-summary: "Narrator and central protagonist of REBORN. An earnest, dorky Class 1-A student and lifelong Deku fan who is still learning how to use a powerful Quirk, and how to grow up."
+summary: "Narrator and central protagonist of REBORN. An earnest, dorky Class 1-A student and lifelong Deku fan who is learning how to use a powerful Quirk and how to grow up. He is dating Liora."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 1, "internship": "Dynamight", "licenseStatus": "Passed — confirmed", "practicum": "Community Outreach and Civilian Assistance", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "Saisei", "quirks": ["saisei"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 2"}, {"source": "src-roster-development-branch", "lines": ["6228-6435"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}], "appearance": "Tousled pale hair; the resemblance to Yoichi is a Creator-confirmed visual continuity point."}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 2"}, {"source": "src-roster-development-branch", "lines": ["6228-6435"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 2"}, {"source": "src-roster-development-branch", "lines": ["6228-6435"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
 narrativeRole: "Central protagonist and narrator"
-updated: "2026-12-24"
+updated: "2026-12-28"
 firstAppearance: "S1E1"
-latestAppearance: "S4E12"
+latestAppearance: "S4E18"
 ---
 
-Narrator and central protagonist of REBORN. An earnest, dorky Class 1-A student and lifelong Deku fan who is still learning how to use a powerful Quirk, and how to grow up.
+Narrator and central protagonist of REBORN. An earnest, dorky Class 1-A student and lifelong Deku fan who is learning how to use a powerful Quirk and how to grow up. He is dating Liora.
 
 ## Education and placements
 
@@ -51,9 +51,20 @@ Designed by Haruki Sobu with assistance from Aaliyah Moreau (Patchwork), who enc
 
 ## Before U.A.
 
-Haruki was born Quirkless into an ordinary, loving family. His parents have the everyday Quirks Cling and Featherweight. He grew up on Deku interviews and notebooks and assumed being a hero was for other people. He came into Saisei before high school, and for a long time he told people that he was simply a late bloomer.
+Haruki was born Quirkless into an ordinary, loving family. His parents have the everyday Quirks Cling and Featherweight. He grew up on Deku interviews and notebooks and assumed being a hero was for other people. He came into Saisei before high school, when Dr. Kaino gave it to him, and for a long time he told people that he was simply a late bloomer.
 
 He already knew Kota and Liora before he enrolled. At the entrance exam (S1E12) he met Raiku and Junichi. During it he put himself in danger to help other people, and used his Quirk when he was not supposed to. In the finale (S1E16), Midoriya appears in his acceptance recording and tells him, "Sobu, you saved my life." He had also helped two other applicants, Naoya and Koharu. Raiku and Junichi had vouched for him and tried to get his contact details from the school to check that he was all right. Midoriya adds that Patchwork thought turning him down for breaking the rules would have been perfectly reasonable.
+
+## Season I
+
+- **S1E1:** Haruki delivers packages on his scooter and gets Deku's autograph. Dr. Kaino, a doctor on his route, offers to give him a Quirk and asks him to keep it a secret.
+- **S1E2–S1E3:** Heroes raid the laboratory. He wakes up in hospital with a Quirk and uses it for the first time.
+- **S1E5–S1E6:** Begins training beneath Aaliyah's house. She tells him to punch her.
+- **S1E7–S1E8:** Tests show that Midoriya's DNA is inside his Quirk.
+- **S1E9:** Midoriya realizes that Haruki looks almost exactly like Yoichi Shigaraki, the first holder of One For All.
+- **S1E10–S1E11:** Meets Liora, and saves her from a kidnapper with his first full-strength punch. In hospital he asks Midoriya whether he dislikes him. Midoriya tells him that he is glad they met.
+- **S1E12:** Finishes ten months of training and takes U.A.'s entrance exam.
+- **S1E16:** Gets in.
 
 ## Season II
 
@@ -94,7 +105,13 @@ On a class trip to Veridia, Haruki and Ririka test LIFELINE, a set of sleeves th
 
 **Madcap Mirage.** He says yes to Liora's dance before she finishes asking, survives Kōta's trial and keeps wondering whether it counts as a date.
 
-His dreams are getting clearer. In S4E11 he meets a broken red figure, a man who has turned away and a pale-haired man who touches him with four fingers. The next day, reaching for a falling training dummy, he produces **Blackwhip** for about a second. In S4E12 he is at the hospital for tests. His results have not been shown.
+His dreams are getting clearer. In S4E11 he meets a broken red figure, a man who has turned away and a pale-haired man who touches him with four fingers. The next day, reaching for a falling training dummy, he produces **Blackwhip** for about a second. In S4E12 he goes to the hospital for tests.
+
+**One Second (S4E13).** Inside a scanner, the red figure finally manages to say a word. Haruki lies about it, then tells Midoriya the truth. The audience does not hear the word.
+
+**The dance (S4E15–S4E17).** He goes to Liora's dance as a friend and is no longer sure about that by the slow song. When her Quirk tears the school apart, he and her friends Azami, Niya and Koron spend an entire episode searching a library of other worlds for her. He learns that Asagiri gave her the gummy. On the way home she falls from a broken bridge, and he jumps after her. **Blackwhip** catches them both. At the hospital, they become a couple.
+
+**Try Again (S4E18).** He tells Midoriya and Aizawa about Asagiri, but keeps back his suspicion that the man may be Aki. He tells his friends a shorter story, and Kōta an even shorter one. He has eleven missed calls from Ririka.
 
 ## Training and abilities
 
@@ -102,16 +119,16 @@ His dreams are getting clearer. In S4E11 he meets a broken red figure, a man who
 - **Fa Jin:** He stores energy through movement and lets it go in one burst.
 - **Break Step (S4E11):** A fast release that carries him across a room. Landing is a work in progress.
 - **Five percent (S4E11):** Midoriya teaches him to hold a low, even output by imagining an egg being heated without cracking. He can do it briefly.
-- **Blackwhip (S4E11):** Manifested once, by reflex. He has not managed it again.
+- **Blackwhip:** Appeared for a second in S4E11, when he reached for a falling training dummy. In S4E17 it held long enough to save Liora. Both times, he was trying to catch somebody.
 - **Equipment:** Gauntlets, sleeves and monitoring gear by Ririka, and LIFELINE, which is still in development.
 
 ## Relationships in depth
 
 - **Ririka:** They started as a disaster and became best friends. She plans to run the engineering side of their future agency. They have never dated.
-- **Liora:** They text constantly, meet at a bench beneath the overpass and talk about things he cannot say to anyone else. He bought her an enormous, hideous pink Fuggler. They are going to her dance as friends.
+- **Liora:** His girlfriend as of S4E17. They met in Season I, own matching fish keychains and tell each other things that they cannot say to anyone else. He bought her an enormous, hideous pink Fuggler.
 - **The Core Five:** Kota threatens him, Raiku gives him terrible advice, Koki watches quietly and Junichi knows the most about his Quirk.
 - **Aaliyah and Midoriya:** They train him, feed him and have told him to call at any hour.
-- **Asagiri:** Haruki thought he was a friendly adult. Since the Aki dinner, he is uneasy about him and cannot explain why.
+- **Asagiri:** Haruki thought he was a friendly adult. He now knows that Asagiri drugged Liora, suspects that he is Aki, and is afraid for Ririka.
 
 ## Competition record
 

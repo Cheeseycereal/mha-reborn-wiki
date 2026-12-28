@@ -1,17 +1,19 @@
 ---
-spoilerFrom: "S2E18"
+spoilerFrom: "S4E17"
 canon: {"classification": "story-canon"}
 title: "Haruki & Liora"
-type: "friendship"
+type: "romantic"
 status: "current"
 era: "reborn"
 participants: [{"character": "haruki-sobu"}, {"character": "liora-izumi"}]
-summary: "Close friends who tell each other things they do not tell anyone else. He is going to her school dance with her, as friends."
-sources: [{"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
-history: [{"episode": "S2E18", "text": "Liora invites him to see her mural."}, {"episode": "S3E1", "text": "They reconnect at the training camp, and she tells him about her Quirk."}, {"episode": "S4E5", "text": "He buys her an enormous pink Fuggler."}, {"episode": "S4E8", "text": "He asks her about growing up, because she is easy to talk to."}, {"episode": "S4E10", "text": "She tells him to stop sitting so far away."}, {"episode": "S4E11", "text": "She asks him to the dance as friends and he says yes."}]
-updated: "2026-12-24"
+summary: "They met at a street concert, spent three seasons telling each other everything and became a couple the night he caught her."
+sources: [{"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive-ii"}, {"source": "src-continuity-index-s4e18"}]
+history: [{"episode": "S1E10", "text": "They meet at Eri's street concert and buy matching keychains. He protects her from a kidnapper."}, {"episode": "S2E18", "text": "Liora invites him to see her mural."}, {"episode": "S3E1", "text": "They reconnect at the training camp, and she tells him about her Quirk."}, {"episode": "S4E5", "text": "He buys her an enormous pink Fuggler."}, {"episode": "S4E8", "text": "He asks her about growing up, because she is easy to talk to."}, {"episode": "S4E10", "text": "She tells him to stop sitting so far away."}, {"episode": "S4E11", "text": "She asks him to the dance as friends and he says yes."}, {"episode": "S4E15", "text": "He takes her to the dance. By the slow song, neither of them is sure that they are only friends."}, {"episode": "S4E16", "text": "He searches a library of other worlds until he finds the right Liora."}, {"episode": "S4E17", "text": "He catches her when she falls, and they become a couple at the hospital."}]
+updated: "2026-12-28"
 ---
 
-Close friends who tell each other things they do not tell anyone else. He is going to her school dance with her, as friends.
+They met at a street concert, spent three seasons telling each other everything and became a couple the night he caught her.
 
-Both of them have wondered what the dance means. Neither has said so to the other, and the story has not made them a couple.
+They bought matching fish keychains on the day they met in S1E10. He was hurt protecting her that same night, and they have looked out for each other ever since.
+
+They have talked about being afraid of not being enough, and decided to go on a real date. Raiku has probably worked it out. Kōta does not know, and everybody who does know is being very careful.

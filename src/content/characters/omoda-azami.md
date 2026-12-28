@@ -8,8 +8,9 @@ generation: "reborn"
 summary: "Liora's very tall school friend with taped knuckles."
 firstAppearance: "S4E10"
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "quirks": [], "sources": [{"source": "src-continuity-index-s4e12"}]}]
-sources: [{"source": "src-character-roster"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12", "episode": "S4E10"}]
-updated: "2026-12-24"
+sources: [{"source": "src-character-roster"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12", "episode": "S4E10"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
+updated: "2026-12-28"
+latestAppearance: "S4E17"
 ---
 
 Liora's very tall school friend with taped knuckles.
@@ -25,3 +26,7 @@ Two taps from her make an object extremely heavy for a while. The Quirk has not 
 ## Season IV
 
 In S4E10 she is at the tea party when Hayase backs out of the dance, and takes Liora's side immediately.
+
+## Madcap Mirage
+
+Azami goes to the dance, falls out of the world with Haruki, Niya and Koron and helps him search for Liora. In the candy palace she uses her Quirk to turn the queen's crown upside down, which is how they all get out. She had only ever seen hints of what Liora can do.

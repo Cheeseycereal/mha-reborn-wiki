@@ -7,10 +7,10 @@ generation: "reborn"
 birthday: "04-01"
 summary: "Jouno, the Core Five's cheerful science nerd. He can edit Quirk genes, notices things other people miss, and may be the first person to understand what the Opposition is making."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 4, "internship": "Phantom Thief", "licenseStatus": "Passed — confirmed", "practicum": "Quirk Research and Medical Sciences", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "Jouno", "quirks": ["synthesis"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 5"}, {"source": "src-roster-development-branch", "lines": ["4603-4703"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}], "appearance": "Fluffy copper-orange hair, tied face-framing strands, beauty marks and braces."}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 5"}, {"source": "src-roster-development-branch", "lines": ["4603-4703"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
-updated: "2026-12-24"
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 5"}, {"source": "src-roster-development-branch", "lines": ["4603-4703"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
+updated: "2026-12-28"
 firstAppearance: "S1E12"
-latestAppearance: "S4E12"
+latestAppearance: "S4E18"
 ---
 
 Jouno, the Core Five's cheerful science nerd. He can edit Quirk genes, notices things other people miss, and may be the first person to understand what the Opposition is making.
@@ -72,6 +72,8 @@ Traditional white kimono with black inner collar, overlapping lapels and wide fl
 - **S4E12:** Visits the hospital with his father to look at the student who lost his Quirk. He gets permission from both families and asks before touching the boy's hand. He finds the original Quirk still there, scrambled together with something that does not belong. It feels like Shiori. When Aizawa's Erasure stops the boy's seizure, Junichi sees why that matters: if there were nothing left, Erasure would have had nothing to grab.
 
 He is careful to say what he can and cannot prove.
+
+**Something to Grab and after (S4E12–S4E18).** Aizawa sees something in Junichi and offers to train him at six in the morning. In S4E13 he examines the injured student again. The foreign material is gone, and the boy's own Quirk is still badly damaged.
 
 ## Relationships in depth
 

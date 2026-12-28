@@ -8,8 +8,9 @@ generation: "reborn"
 summary: "A round-spectacled prankster at Liora's school whose sentences can arrive late."
 firstAppearance: "S4E10"
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "quirks": [], "sources": [{"source": "src-continuity-index-s4e12"}]}]
-sources: [{"source": "src-character-roster"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12", "episode": "S4E10"}]
-updated: "2026-12-24"
+sources: [{"source": "src-character-roster"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12", "episode": "S4E10"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
+updated: "2026-12-28"
+latestAppearance: "S4E17"
 ---
 
 A round-spectacled prankster at Liora's school whose sentences can arrive late.
@@ -25,3 +26,7 @@ He can delay the sound of his own sentences by up to ten seconds, and mostly use
 ## Season IV
 
 Appears at the tea party in S4E10.
+
+## Madcap Mirage
+
+Niya searches the Library for Liora with Haruki, Azami and Koron. He keeps asking to open the marmalade jar in the storybook and is the one who saves Haruki's notebook.
