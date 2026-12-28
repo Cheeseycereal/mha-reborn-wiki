@@ -7,10 +7,10 @@ generation: "reborn"
 birthday: "08-03"
 summary: "Class 1-H's paper engineer and resident ball of sunshine. She is Ririka's closest friend at school, and she is in love with her."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "support-course", "class": "ua-support-1-h", "schoolYear": 1, "studentNumber": 3, "internship": "Atelier FORM", "licenseStatus": "Passed — confirmed", "practicum": "Lightweight Materials and Rapid Prototyping", "examStatus": "Approved placement; practicum ongoing"}, "quirks": ["paper-engineering"], "sources": [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 4"}]}]
-sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 4"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
-updated: "2026-12-24"
+sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 4"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
+updated: "2026-12-28"
 firstAppearance: "S2E1"
-latestAppearance: "S4E11"
+latestAppearance: "S4E22"
 ---
 
 Class 1-H's paper engineer and resident ball of sunshine. She is Ririka's closest friend at school, and she is in love with her.
@@ -55,6 +55,11 @@ Orange/teal twin buns, triangle clips; bright smile, origami crane.
 - **S4E10:** Brings Ririka the lunch she forgot, sees her smiling at her phone and is told it is just a friend. She looks for a suspicious boy at school. It does not occur to her to look for a grown man.
 
 Junichi knows that she likes girls. Haruki sees how she looks at Ririka and understands. She has not told Ririka.
+
+- **S4E18:** Sees Asagiri put a hand on Ririka's head and sends Haruki a paper crane with everything she saw written inside.
+- **S4E19:** She and Haruki discover that Asagiri uses the same lines on everybody. Their warning goes badly. She asks Uravity what you do when you love somebody who will not let you in, and leaves a crane beneath the workshop door.
+- **S4E21:** Tells Ririka that she has been scared of him for weeks. Ririka hears only that everybody has been talking about her.
+- **S4E22:** Folds a paper flower that opens by itself, and holds the flashlight all night while Ririka rebuilds hers.
 
 ## Relationships in depth
 

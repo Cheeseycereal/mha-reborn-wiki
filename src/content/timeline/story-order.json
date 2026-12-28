@@ -478,5 +478,85 @@
         "source": "src-continuity-index-s4e18"
       }
     ]
+  },
+  {
+    "id": "tl-s4-warning",
+    "title": "The warning",
+    "description": "Haruki and Hinata try to warn Ririka. Midoriya says Aki's name.",
+    "order": 280,
+    "when": {
+      "episode": "S4E19",
+      "label": "Haruki and Hinata try to warn Ririka. Midoriya says Aki's name.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E19",
+    "sources": [
+      {
+        "source": "src-archive-ii-s4e22"
+      },
+      {
+        "source": "src-continuity-index-s4e22"
+      }
+    ]
+  },
+  {
+    "id": "tl-s4-hinge",
+    "title": "The hinge",
+    "description": "Aaliyah recognizes her own design and goes looking for Asagiri.",
+    "order": 290,
+    "when": {
+      "episode": "S4E20",
+      "label": "Aaliyah recognizes her own design and goes looking for Asagiri.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E20",
+    "sources": [
+      {
+        "source": "src-archive-ii-s4e22"
+      },
+      {
+        "source": "src-continuity-index-s4e22"
+      }
+    ]
+  },
+  {
+    "id": "tl-s4-station-fight",
+    "title": "The fight at the station",
+    "description": "Aaliyah fights Asagiri alone. Forty students ask for a festival.",
+    "order": 300,
+    "when": {
+      "episode": "S4E21",
+      "label": "Aaliyah fights Asagiri alone. Forty students ask for a festival.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E21",
+    "sources": [
+      {
+        "source": "src-archive-ii-s4e22"
+      },
+      {
+        "source": "src-continuity-index-s4e22"
+      }
+    ]
+  },
+  {
+    "id": "tl-s4-rehearsal",
+    "title": "Dress rehearsal",
+    "description": "The remedial class is licensed, and the steel flower opens.",
+    "order": 310,
+    "when": {
+      "episode": "S4E22",
+      "label": "The remedial class is licensed, and the steel flower opens.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E22",
+    "sources": [
+      {
+        "source": "src-archive-ii-s4e22"
+      },
+      {
+        "source": "src-continuity-index-s4e22"
+      }
+    ]
   }
 ]

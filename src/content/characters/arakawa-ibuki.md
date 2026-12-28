@@ -7,8 +7,9 @@ generation: "reborn"
 birthday: "10-06"
 summary: "Class 1-H Support Course student with the Quirk Faultline. Competitive, blunt and obsessed with durability testing."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "support-course", "class": "ua-support-1-h", "schoolYear": 1, "studentNumber": 16, "internship": "TESSERA Research Institute", "licenseStatus": "Passed — confirmed", "practicum": "Structural Inspection and Engineering Safety", "examStatus": "Approved placement; practicum ongoing"}, "quirks": ["faultline"], "sources": [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 17"}]}]
-sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 17"}, {"source": "src-continuity-index-s4e12"}]
-updated: "2026-12-24"
+sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 17"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
+updated: "2026-12-28"
+latestAppearance: "S4E21"
 ---
 
 Class 1-H Support Course student with the Quirk Faultline. Competitive, blunt and obsessed with durability testing.
@@ -39,6 +40,10 @@ Crimson asymmetrical bob, teal eyes; industrial style.
 - **Mentor:** Dōmoto Gaku (with Tōzaki Setsuri)
 - **Focus:** Structural integrity and durability
 - **Learning goal:** Practice respectful, evidence-based durability critique.
+
+## Season IV
+
+- **S4E21:** Touches the brace on Aaliyah's leg and learns how badly it has been hit. Ibuki is the bluntest person in the building. She looks at Aaliyah and says that the stairs must have been pretty tall.
 
 ## Competition record
 

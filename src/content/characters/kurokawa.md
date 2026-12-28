@@ -8,9 +8,9 @@ roles: ["antagonist"]
 generation: "reborn"
 summary: "A quiet young Nomu girl who accompanies Shiori Kaino and transports the Opposition through black liquid."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": ["org:the-opposition"], "quirks": ["abyssal-warp"], "sources": [{"source": "src-master-archive", "lines": ["628904-629268"], "episode": "S3E2"}]}]
-sources: [{"source": "src-master-archive", "lines": ["628904-629268"], "episode": "S3E2"}, {"source": "src-character-roster", "note": "Roster profile"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
-updated: "2026-12-24"
-latestAppearance: "S4E11"
+sources: [{"source": "src-master-archive", "lines": ["628904-629268"], "episode": "S3E2"}, {"source": "src-character-roster", "note": "Roster profile"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
+updated: "2026-12-28"
+latestAppearance: "S4E21"
 ---
 
 A quiet young Nomu girl who accompanies Shiori Kaino and transports the Opposition through black liquid.
@@ -30,3 +30,5 @@ In S3E3, Liora finds a lost little girl at the edge of the training camp and tri
 ## Season IV
 
 In S4E11 she reaches for one of Asagiri's experimental gummies. He stops her, and the household goes on with dinner.
+
+She helps Shiori collect Mio in S4E20 and draws her a birthday picture in which she is standing on Symbol of Hope's head. In S4E21 she takes cake to Asagiri in the middle of a fight, sees Aaliyah covered in blood and is terrified. Aaliyah stops the moment that she sees her.

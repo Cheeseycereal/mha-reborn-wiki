@@ -7,8 +7,9 @@ generation: "reborn"
 birthday: "10-21"
 summary: "Lazaire is one of the Arceneaux twins, a first-year General Studies student with transfer ambitions."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "general-studies", "class": "ua-general-studies", "schoolYear": 1, "licenseStatus": "Separate departmental pathway", "practicum": "Hero Course transfer preparation and consideration", "examStatus": "Transfer under consideration; not transferred"}, "quirks": ["vampire-bloodshift"], "sources": [{"source": "src-character-roster", "note": "General Studies, row 6"}]}]
-sources: [{"source": "src-character-roster", "note": "General Studies, row 6"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
-updated: "2026-12-24"
+sources: [{"source": "src-character-roster", "note": "General Studies, row 6"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
+updated: "2026-12-28"
+latestAppearance: "S4E22"
 ---
 
 Lazaire is one of the Arceneaux twins, a first-year General Studies student with transfer ambitions.
@@ -45,6 +46,9 @@ Zélienne's twin brother; nephew of Star Odelle Arceneaux. From the Southern Uni
 - **S4E8:** Texts Naoya throughout his classmates' interrogation.
 - **S4E10:** Carries two trays and three conversations across the courtyard, smiling. Taiga asks to take one of the trays. In the finale, he closes Naoya's window.
 - **My Moon My Man:** Shades a small moon in his planner every night to record how warm Naoya was. He asks where he stands, and asks Naoya to be a little nice about it. When the answer is cruel, he sets Naoya's head down on the bench, says goodnight and leaves. He does not make a scene. He just stops: no breakfast, no moons. When Naoya finally says something honest, Lazaire tells him it does not fix what he said. He shades half.
+
+- **S4E18:** Waits for Naoya in the rain with a towel and is called convenient for it the next day. He takes back the lunch that he made. When Naoya turns up that night and cannot say sorry, Lazaire lets him rest his head in his lap. He leaves that day's moon empty.
+- **S4E22:** Tucks Naoya's new license back into his pocket and lets him fall asleep on his shoulder.
 
 ## Relationships in depth
 

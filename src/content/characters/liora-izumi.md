@@ -6,10 +6,10 @@ roles: ["other"]
 generation: "reborn"
 summary: "An artist at a private arts school, and Kōta and Eri's sister. She has the reality-bending Quirk Madcap Mirage and a past she tried many times to change. She is dating Haruki."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "quirks": ["madcap-mirage"], "sources": [{"source": "src-continuity-index"}]}]
-sources: [{"source": "src-continuity-index"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
+sources: [{"source": "src-continuity-index"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
 updated: "2026-12-28"
 firstAppearance: "S1E10"
-latestAppearance: "S4E17"
+latestAppearance: "S4E22"
 ---
 
 An artist at a private arts school, and Kōta and Eri's sister. She has the reality-bending Quirk Madcap Mirage and a past she tried many times to change. She is dating Haruki.
@@ -62,6 +62,10 @@ Her unfinished mural is a cosmic self-portrait cradling a sun. She keeps getting
 - **S4E15:** The dance is perfect until she loses her nerve and eats the gummy. It makes her feel fearless, then ill. Then her Quirk tears the evening open.
 - **S4E16:** Lost inside her own Library, she keeps trying to put the night back together. Haruki finds her, and she tells him who gave her the gummy. Another Liora, called 689, gives up her last minutes to send her home.
 - **S4E17:** Offered one more chance to start over, she sits on her mother's step, eats a sour pear and chooses to go home. She falls from a broken bridge, and Haruki catches her. The hospital removes the material from her body. She and Haruki become a couple that night.
+
+- **S4E20:** Haruki tells her that he thinks Aaliyah is lying about Aki. She is angry, and then she realizes that Aaliyah has never actually said that he is dead.
+- **S4E21:** She asks her in person. Aaliyah says yes, and Liora knows from that one word that it is not true.
+- **S4E22:** Paints a stage backdrop for the U.A. festival, argues with Suiya about watercolors and is asked for a great many extra stars.
 
 ## Relationships in depth
 

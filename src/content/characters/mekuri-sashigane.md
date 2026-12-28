@@ -6,19 +6,19 @@ roles: ["support-student"]
 generation: "reborn"
 birthday: "05-11"
 summary: "First-year Support Course student at Kigumi Technical High School with the Quirk Graduated Scale. Competitive, smug, organized; childish when outperformed; loves correcting mistakes."
-eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "kigumi-technical-high-school", "schoolYear": 1, "licenseStatus": "Failed — Phase III", "practicum": "Alternative Support Licensing Program", "examStatus": "Proposed interschool remedial; not completed"}, "age": 15, "quirks": ["graduated-scale"], "sources": [{"source": "src-character-roster", "note": "Other Support Schools, row 3"}]}]
-sources: [{"source": "src-character-roster", "note": "Other Support Schools, row 3"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
+eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "kigumi-technical-high-school", "schoolYear": 1, "licenseStatus": "Passed — remedial program (S4E22)", "practicum": "Alternative Support Licensing Program", "examStatus": "Licensed after Uravity's remedial program"}, "age": 15, "quirks": ["graduated-scale"], "sources": [{"source": "src-character-roster", "note": "Other Support Schools, row 3"}]}]
+sources: [{"source": "src-character-roster", "note": "Other Support Schools, row 3"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
 updated: "2026-12-28"
-latestAppearance: "S4E18"
+latestAppearance: "S4E22"
 ---
 
 First-year Support Course student at Kigumi Technical High School with the Quirk Graduated Scale. Competitive, smug, organized; childish when outperformed; loves correcting mistakes.
 
 ## Education and placements
 
-- **Licensing:** Failed — Phase III
+- **Licensing:** Passed — remedial program (S4E22)
 - **Practicum pathway:** Alternative Support Licensing Program
-- **Current placement status:** Proposed interschool remedial; not completed
+- **Current placement status:** Licensed after Uravity's remedial program
 
 
 ## Quirk
@@ -42,3 +42,5 @@ Short mustard-yellow hair, black measurement markings on hands and cheeks, sharp
 ## Season IV
 
 Joins Uravity's remedial training in S4E18. When the children arrive, Mekuri measures how tall every one of them is.
+
+In S4E21 Mekuri is stuck to Tsumeka for an obstacle course and laughs too hard to read the time. In S4E22 Mekuri measures the way out of a collapsed tent, and then the license. It is a perfect rectangle.

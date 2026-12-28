@@ -4,14 +4,14 @@ name: "Ochaco Uraraka"
 nicknames: []
 roles: ["pro-hero"]
 generation: "original"
-summary: "Professional hero; the adult relationship with Izuku is complicated and not a conventional marriage."
+summary: "Professional hero; she runs the remedial licensing program and is a close friend, and ex, of Izuku Midoriya."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "heroName": "Uravity", "quirks": ["zero-gravity"], "sources": [{"source": "src-continuity-index"}]}]
-sources: [{"source": "src-continuity-index"}, {"source": "src-mha-epilogue"}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
+sources: [{"source": "src-continuity-index"}, {"source": "src-mha-epilogue"}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
 updated: "2026-12-28"
-latestAppearance: "S4E18"
+latestAppearance: "S4E22"
 ---
 
-Professional hero; the adult relationship with Izuku is complicated and not a conventional marriage.
+Professional hero; she runs the remedial licensing program and is a close friend, and ex, of Izuku Midoriya.
 
 ## Quirk
 
@@ -28,3 +28,9 @@ The original epilogue depicts Uravity working on child-oriented Quirk counseling
 ## Try Again (S4E18)
 
 Uravity takes over remedial training for the seven students who failed their licensing exams. She plays a trapped civilian, watches them rescue her in under two minutes and fails all of them, because nobody asked her name. When four of them argue, she settles it in nineteen seconds. The next day she brings in twenty-three six-year-olds and lets them do the teaching. She still thinks about an unnamed girl from the war whom she could not save.
+
+## Good Luck, Babe! (S4E19–S4E22)
+
+In S4E19 Ochaco admits, first to herself and then to Aaliyah, that she loved **Himiko Toga**. For years she let people assume that her sadness was about Izuku. The two of them were briefly together when they were young and are good friends now. She gives Hinata the advice that she wishes somebody had given her: being locked out is not the same as being too late.
+
+She sees that Genga is hiding something and asks her about it gently. In S4E21 she tells Aaliyah over the phone that she is not going to make her leave. In S4E22 she gives all seven of her students their licenses and pretends that there is something in her eye.

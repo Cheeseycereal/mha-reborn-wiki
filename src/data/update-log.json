@@ -116,5 +116,23 @@
       "characters:liora-689",
       "relationships:haruki-liora"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "type": "content",
+    "title": "All the way to HOT TO GO!",
+    "summary": "Finished S4E18 and added S4E19 to S4E22, the After Hours Christmas special, the 1-H Shorts and three Haruki and Liora intermissions. Updated the remedial class, who are all licensed now, and everybody caught up in the Asagiri story.",
+    "affected": [
+      "arcs:try-again",
+      "episodes:s04e19-good-luck-babe",
+      "episodes:s04e20-little-girl-gone",
+      "episodes:s04e21-the-kids-arent-alright",
+      "episodes:s04e22-hot-to-go",
+      "characters:ochaco-uraraka",
+      "characters:naoya-fujisaki",
+      "characters:koharu-hasumi",
+      "characters:mio-utagawa",
+      "relationships:mio-shiori"
+    ]
   }
 ]

@@ -7,9 +7,10 @@ generation: "reborn"
 birthday: "06-21"
 summary: "Vibration-based mobility and rescue specialist; close friend of Kinuha."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 11, "internship": "Earphone Jack", "licenseStatus": "Individual final result not published", "practicum": "Media Communications and Public Information", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "BOP!", "quirks": ["pulse-pop"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 12"}, {"source": "src-roster-development-branch", "lines": ["5204-5362"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}], "appearance": "Deep-brown skin, amber-orange eyes, freckles, textured black space buns with face-framing braids."}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 12"}, {"source": "src-roster-development-branch", "lines": ["5204-5362"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
-updated: "2026-12-24"
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 12"}, {"source": "src-roster-development-branch", "lines": ["5204-5362"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
+updated: "2026-12-28"
 firstAppearance: "S2E1"
+latestAppearance: "S4E22"
 ---
 
 Vibration-based mobility and rescue specialist; close friend of Kinuha.
@@ -56,6 +57,8 @@ The oversized cropped black biker jacket with exaggerated balloon sleeves, silve
 ## Season IV
 
 - **S4E6:** Joins the girls' argument about fictional crushes and older men.
+
+- **S4E22:** Is in charge of sound for the festival. After Mio's performance everybody tells her to beat it, which does not help. She sits down, sings *Girl* and stops worrying.
 
 ## Competition record
 
