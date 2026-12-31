@@ -6,11 +6,11 @@ roles: ["pro-hero", "faculty"]
 generation: "original"
 summary: "Patchwork, the No. 6 Pro Hero: engineer, sociologist, Class 1-H teacher, wife and mother. In Season IV, the man who abused her as a teenager comes back, and she tells no one."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "heroName": "Patchwork", "quirks": ["render"], "sources": [{"source": "src-continuity-index"}]}]
-sources: [{"source": "src-continuity-index"}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
+sources: [{"source": "src-continuity-index"}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
 aliases: ["Aaliyah Moreau-Amajiki"]
-updated: "2026-12-28"
+updated: "2026-12-30"
 firstAppearance: "S1E1"
-latestAppearance: "S4E22"
+latestAppearance: "S4E25"
 ---
 
 Patchwork, the No. 6 Pro Hero: engineer, sociologist, Class 1-H teacher, wife and mother. In Season IV, the man who abused her as a teenager comes back, and she tells no one.
@@ -64,6 +64,10 @@ She has not told Tamaki, Midoriya or Ririka that Aki is alive.
 **The Name to Front Row (S4E19–S4E22).** Midoriya says Aki's name to her, and she lies to him for the first time in her life. She lies to Tamaki, to Hawks and to Ochaco. In S4E20 she recognizes her own unpublished design in Ririka's hands and goes looking for him. In S4E21 she fights him alone, after shielding every window on the street, and learns that he will do anything to protect his forehead. She tells her students that she fell down the stairs. She apologizes to Ririka but will not say who he is, and Ririka gives back her poster. When Liora asks whether Aki is dead, she says yes.
 
 In S4E22 she finds a front-row ticket on her desk with a greasy thumbprint on the corner.
+
+**The festival and the finale (S4E23–S4E25).** She nearly watches the show from the back. She comes down the aisle without hiding her limp and sees the flower open from the best seat in the house. For nine minutes she is happy. Then she finds the hinge in her lap and understands who has been standing in front of her.
+
+Komori built her a wheelchair for bad days. Somebody else added purple flames and a spoiler. She fights in it, and she is not giving it back.
 
 ## Relationships in depth
 

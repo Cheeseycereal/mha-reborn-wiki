@@ -6,8 +6,9 @@ roles: ["pro-hero"]
 generation: "original"
 summary: "The hero Phantom Thief. A proud Class 1-B alumnus and Junichi Ishikawa's internship mentor. He is not a teacher, though he behaves like 1-B's unpaid uncle."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "heroName": "Phantom Thief", "quirks": ["copy"], "sources": [{"source": "src-continuity-index"}]}]
-sources: [{"source": "src-continuity-index"}, {"source": "src-restored-archive"}]
-updated: "2026-12-28"
+sources: [{"source": "src-continuity-index"}, {"source": "src-restored-archive"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
+updated: "2026-12-30"
+latestAppearance: "S4E25"
 ---
 
 The hero Phantom Thief. A proud Class 1-B alumnus and Junichi Ishikawa's internship mentor. He is not a teacher, though he behaves like 1-B's unpaid uncle.
@@ -30,3 +31,7 @@ Theatrical, vain and sharper than people expect. He gives Junichi good advice be
 ## Before REBORN
 
 His fourteen days with Kirishima are the most discussed two weeks in the friend group. He and Shinsō have been on and off ever since. He and Itsuka Kendō dated in high school and stayed friends.
+
+## Season IV
+
+- **Dude... Stfu....:** An After Hours short in which he asks Aaliyah for advice and does not enjoy it.

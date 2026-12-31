@@ -7,9 +7,9 @@ generation: "reborn"
 birthday: "10-21"
 summary: "Lazaire is one of the Arceneaux twins, a first-year General Studies student with transfer ambitions."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "general-studies", "class": "ua-general-studies", "schoolYear": 1, "licenseStatus": "Separate departmental pathway", "practicum": "Hero Course transfer preparation and consideration", "examStatus": "Transfer under consideration; not transferred"}, "quirks": ["vampire-bloodshift"], "sources": [{"source": "src-character-roster", "note": "General Studies, row 6"}]}]
-sources: [{"source": "src-character-roster", "note": "General Studies, row 6"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
-updated: "2026-12-28"
-latestAppearance: "S4E22"
+sources: [{"source": "src-character-roster", "note": "General Studies, row 6"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
+updated: "2026-12-30"
+latestAppearance: "S4E25"
 ---
 
 Lazaire is one of the Arceneaux twins, a first-year General Studies student with transfer ambitions.
@@ -49,6 +49,9 @@ Zélienne's twin brother; nephew of Star Odelle Arceneaux. From the Southern Uni
 
 - **S4E18:** Waits for Naoya in the rain with a towel and is called convenient for it the next day. He takes back the lunch that he made. When Naoya turns up that night and cannot say sorry, Lazaire lets him rest his head in his lap. He leaves that day's moon empty.
 - **S4E22:** Tucks Naoya's new license back into his pocket and lets him fall asleep on his shoulder.
+
+- **Bite:** Tells Naoya that he likes him, is ignored and bites him.
+- **Mean:** Is not nearly as helpless as he looks. He owns six of Naoya's scarves.
 
 ## Relationships in depth
 

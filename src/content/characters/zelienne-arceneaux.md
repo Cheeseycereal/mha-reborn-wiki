@@ -7,8 +7,9 @@ generation: "reborn"
 birthday: "10-21"
 summary: "Zélienne is one of the Arceneaux twins, a first-year General Studies student with transfer ambitions."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "general-studies", "class": "ua-general-studies", "schoolYear": 1, "licenseStatus": "Separate departmental pathway", "practicum": "Hero Course transfer preparation and consideration", "examStatus": "Transfer under consideration; not transferred"}, "quirks": ["vampire-bloodweaver"], "sources": [{"source": "src-character-roster", "note": "General Studies, row 7"}]}]
-sources: [{"source": "src-character-roster", "note": "General Studies, row 7"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
-updated: "2026-12-24"
+sources: [{"source": "src-character-roster", "note": "General Studies, row 7"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
+updated: "2026-12-30"
+latestAppearance: "S4E25"
 ---
 
 Zélienne is one of the Arceneaux twins, a first-year General Studies student with transfer ambitions.
@@ -30,6 +31,10 @@ Confident, expressive, mischievous and determined to transfer to the Hero Course
 ## Physical appearance
 
 Dark brown skin, black locs, crimson eyes, pointed ears, subtle fangs; U.A. uniform.
+
+## Season IV
+
+- **Mean:** Opens her brother's closet and finds out which of the two of them people should be worried about.
 
 ## Friends and story role
 

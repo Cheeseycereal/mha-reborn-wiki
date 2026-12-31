@@ -7,12 +7,12 @@ generation: "reborn"
 birthday: "04-23"
 summary: "Second central protagonist. A loud, brilliant Class 1-H engineer who builds with Scrapwork, dreams of making equipment anyone can use, and badly wants to be taken seriously."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "support-course", "class": "ua-support-1-h", "schoolYear": 1, "studentNumber": 1, "internship": "Lightly Labs", "licenseStatus": "Passed — confirmed", "practicum": "Affordable Modular Assistive Technology and PATCHKIT Development", "examStatus": "Approved placement; practicum ongoing"}, "quirks": ["scrapwork"], "sources": [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 2"}]}]
-sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 2"}, {"source": "src-roster-development-branch", "lines": ["39784-40125"], "note": "PATCHKIT conception and Creator approvals."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
+sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 2"}, {"source": "src-roster-development-branch", "lines": ["39784-40125"], "note": "PATCHKIT conception and Creator approvals."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
 narrativeRole: "Second central protagonist"
-updated: "2026-12-28"
+updated: "2026-12-30"
 related: ["world:patchkit"]
 firstAppearance: "S1E12"
-latestAppearance: "S4E22"
+latestAppearance: "S4E25"
 ---
 
 Second central protagonist. A loud, brilliant Class 1-H engineer who builds with Scrapwork, dreams of making equipment anyone can use, and badly wants to be taken seriously.
@@ -102,6 +102,10 @@ Ririka does not know who Asagiri is, what the device is for or that she is being
 She also freezes when he touches her head, holds her breath and does not know why.
 
 **Hot to Go! (S4E22).** She builds a steel flower the size of a house. One of Hinata's paper flowers shows her how to do it without hinges, and it opens in eleven seconds. She is laughing with Haruki again. She leaves Aaliyah a front-row ticket with a thumbprint on it. When a message finally lights up her phone, she finishes her rice first.
+
+**The festival and the finale (S4E23–S4E25).** The flower opens in eleven seconds with Hinata holding the other lever. When the fog comes in, Ririka uses it as a fan. She sees her own hinge in Aaliyah's hand and Aaliyah's face above it, and sits down beside her. She has thought all this time that her teacher was angry.
+
+In S4E24 she stands on an elephant and arms the entire Hero Course.
 
 ## Inventions
 

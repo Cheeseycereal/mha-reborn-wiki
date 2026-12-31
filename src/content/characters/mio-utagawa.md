@@ -8,9 +8,9 @@ generation: "reborn"
 birthday: "05-13"
 summary: "General Studies student advocating departmental equality; Sports Festival competitor and member of a four-person friend group."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "general-studies", "class": "ua-general-studies", "schoolYear": 1, "licenseStatus": "Separate departmental pathway", "practicum": "Departmental equality, student representation and General Studies advocacy", "examStatus": "Separate educational path; not licensed practicum"}, "quirks": ["siren"], "sources": [{"source": "src-character-roster", "note": "General Studies, row 2"}]}]
-sources: [{"source": "src-character-roster", "note": "General Studies, row 2"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
-updated: "2026-12-28"
-latestAppearance: "S4E22"
+sources: [{"source": "src-character-roster", "note": "General Studies, row 2"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
+updated: "2026-12-30"
+latestAppearance: "S4E24"
 ---
 
 General Studies student advocating departmental equality; Sports Festival competitor and member of a four-person friend group.
@@ -45,6 +45,8 @@ Singing, music, gyaru fashion, hero culture; idol Hitoshi Shinso.
 - **S4E22:** Performs *Tricks Up My Sleeve* at the sound check and intimidates everybody.
 
 She has not told anybody about Shiori.
+
+**The festival and the finale (S4E23–S4E25).** She sings in front of Shinsō at last. The fog takes hold of her voice and will not let her stop, and she cries through the entire song. Afterwards, somebody in the audience calls her a villain. Shinsō sits down with her and tells her that he could hear her trying to stop. She does not know who pulled out the cable.
 
 ## Friends and story role
 

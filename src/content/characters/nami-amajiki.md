@@ -4,15 +4,15 @@ name: "Nami Amajiki"
 nicknames: []
 roles: ["other"]
 generation: "reborn"
-summary: "The four-year-old daughter of Aaliyah Moreau-Amajiki and Tamaki Amajiki. She draws constantly, adores her father and runs the household."
+summary: "The four-year-old daughter of Aaliyah Moreau-Amajiki and Tamaki Amajiki. She draws constantly, adores her father and is possibly the strongest person in Japan."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "age": 4, "quirks": [], "sources": [{"source": "src-continuity-index"}]}]
-sources: [{"source": "src-continuity-index"}, {"source": "src-restored-archive"}]
-updated: "2026-12-28"
-latestAppearance: "S4E1"
+sources: [{"source": "src-continuity-index"}, {"source": "src-restored-archive"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
+updated: "2026-12-30"
+latestAppearance: "S4E25"
 firstAppearance: "S1E1"
 ---
 
-The four-year-old daughter of Aaliyah Moreau-Amajiki and Tamaki Amajiki. She draws constantly, adores her father and runs the household.
+The four-year-old daughter of Aaliyah Moreau-Amajiki and Tamaki Amajiki. She draws constantly, adores her father and is possibly the strongest person in Japan.
 
 ## Personality
 
@@ -30,6 +30,14 @@ Direct, observant and very sure of herself. She likes Strawberry Shortcake, Hell
 ## Privacy
 
 Her parents keep her out of the public eye. In crowds she wears hats, sunglasses and costumes, and her face is not published.
+
+## Season IV
+
+**The festival and the finale (S4E23–S4E25).** She is the only person in the audience whom Mio's song cannot affect. She already had popcorn. She frightens Shiori into giving up a seat, and hits the stage with a foam finger until somebody comes.
+
+Shiori has thousands of Quirks, and Lunch Rush has never lost a fight. Nami has beaten both of them by looking at them.
+
+**Before Hours.** As a teenager she is very tired of being compared to her mother. Everybody who listens to her for five minutes compares her to her mother.
 
 ## Relationships in depth
 

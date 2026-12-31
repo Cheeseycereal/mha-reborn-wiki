@@ -349,5 +349,22 @@
     "filename": "REBORN_II_S4E22_Continuity_Index.txt",
     "covers": "Scene locators and corrections for the whole series as of S4E22.",
     "description": "The index is a private reference and is not published."
+  },
+  {
+    "id": "src-archive-ii-s4e25",
+    "title": "REBORN master archive, Volume II, through S4E25",
+    "kind": "transcript",
+    "filename": "REBORN_II_S4E25_Master_Archive.txt",
+    "lineCount": 240408,
+    "covers": "S4E11 to S4E25, the end of Season IV, the After Hours and Before Hours shorts and the restored bonus episodes.",
+    "description": "Private archive. Checked line for line against the Creator's own export."
+  },
+  {
+    "id": "src-continuity-index-s4e25",
+    "title": "REBORN cumulative continuity index, S4E25 complete",
+    "kind": "continuity-index",
+    "filename": "REBORN_II_S4E25_Continuity_Index.txt",
+    "covers": "Scene locators and corrections for the whole series as of S4E25.",
+    "description": "The index is a private reference and is not published."
   }
 ]

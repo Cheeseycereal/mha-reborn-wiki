@@ -6,9 +6,10 @@ roles: ["pro-hero"]
 generation: "original"
 summary: "The hero NightHide. He runs his own agency and mentors Mio Utagawa, who grew up wanting to be him. He does not teach at U.A."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "quirks": ["brainwashing"], "sources": [{"source": "src-continuity-index"}]}]
-sources: [{"source": "src-continuity-index"}, {"source": "src-restored-archive"}]
-updated: "2026-12-28"
+sources: [{"source": "src-continuity-index"}, {"source": "src-restored-archive"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
+updated: "2026-12-30"
 firstAppearance: "S2E13"
+latestAppearance: "S4E25"
 ---
 
 The hero NightHide. He runs his own agency and mentors Mio Utagawa, who grew up wanting to be him. He does not teach at U.A.
@@ -31,3 +32,7 @@ Dry, tired and fair. He knows what it is like to be treated as a villain because
 ## Before REBORN
 
 He and Neito Monoma have an on-and-off relationship that began in their early twenties, and neither of them will define it.
+
+## Season IV
+
+**The festival and the finale (S4E23–S4E25).** He leaves work to see Mio perform. When the crowd turns on her, he tells her what people used to say to him. In S4E24 he holds Aizawa's eyelid open for four minutes and puts in the drops.

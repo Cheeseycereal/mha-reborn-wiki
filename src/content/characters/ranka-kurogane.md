@@ -7,9 +7,10 @@ generation: "reborn"
 birthday: "09-14"
 summary: "Laid-back, tactical Class 1-A student and Red Riot intern."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 8, "internship": "Red Riot", "licenseStatus": "Passed — confirmed", "practicum": "Public Safety Regulation and Hero Accountability", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "Gōkotsu", "quirks": ["explosive-bones"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 9"}]}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 9"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
-updated: "2026-12-24"
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 9"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
+updated: "2026-12-30"
 firstAppearance: "S2E1"
+latestAppearance: "S4E25"
 ---
 
 Laid-back, tactical Class 1-A student and Red Riot intern.
@@ -48,6 +49,8 @@ Charcoal sleeveless athletic top, thick muted gray-brown scarf, dark wrist cuffs
 ## Season IV
 
 - **S4E4:** Taiga asks her to teach him to be more masculine. She is not sure there is anything to teach.
+
+**The festival and the finale (S4E23–S4E25).** Her bones are about to explode, and Aizawa can only stop them while he is looking at her. When Shiori falls out of the sky on his blind side, Ranka walks slowly across the courtyard and sits down next to her, so that he can see them both. She then moves over to make room for Liora. When it is finished, she announces that she would like to go home now.
 
 ## Competition record
 

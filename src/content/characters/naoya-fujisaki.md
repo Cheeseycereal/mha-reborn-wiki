@@ -7,10 +7,10 @@ generation: "reborn"
 birthday: "09-28"
 summary: "Class 1-A student with Atmospheric Arching. His complicated connection with Lazaire develops during the autumn mini-arc; he earned his provisional license through Uravity's remedial program."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 17, "internship": "Uravity", "licenseStatus": "Passed — remedial program (S4E22)", "practicum": "Alternative Provisional Hero Licensing Program", "examStatus": "Licensed after Uravity's remedial program"}, "heroName": "Naoya", "quirks": ["atmospheric-arching"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 18"}, {"source": "src-roster-development-branch", "lines": ["6733-6810"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}], "appearance": "Inherited wolf heteromorphic features; intentionally understated styling."}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 18"}, {"source": "src-roster-development-branch", "lines": ["6733-6810"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
-updated: "2026-12-28"
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 18"}, {"source": "src-roster-development-branch", "lines": ["6733-6810"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
+updated: "2026-12-30"
 firstAppearance: "S1E16"
-latestAppearance: "S4E22"
+latestAppearance: "S4E25"
 ---
 
 Class 1-A student with Atmospheric Arching. His complicated connection with Lazaire develops during the autumn mini-arc; he earned his provisional license through Uravity's remedial program.
@@ -68,6 +68,10 @@ Structured ivory coat with raised collar, angular charcoal-black panels, asymmet
 **Hot to Go! (S4E22).** He helps the same boy to be brave on a tightrope, holds up a collapsing tent and earns his provisional license. He tells Haon that a school festival is supposed to be fun, which is the best advice anybody gives her.
 
 **Home.** A flashback at the end of S4E22 shows him as a small boy with a mother who shouted, blamed him and put him out in the rain. When he was older he reported her himself. U.A. gave him housing and support, whichever course he got into. He still speaks to himself in her words.
+
+**The festival and the finale (S4E23–S4E25).** He runs the lights and gives every child on the tightrope a spotlight. The boy in the wolf cape gets two. During the cleanup, a janitor's cap falls from a gatepost, and he catches it before he can stop himself.
+
+**Mean.** He walks across campus three times a day to be rude to Lazaire, and he does not know where all of his scarves have gone.
 
 ## Relationships in depth
 
