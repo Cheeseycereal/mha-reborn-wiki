@@ -7,10 +7,10 @@ generation: "reborn"
 birthday: "12-12"
 summary: "Class 1-A student and Liora and Eri's brother. The grounded member of the Core Five, unless somebody is standing too close to his sister."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 2, "internship": "Froppy (Uravity collaboration)", "licenseStatus": "Passed — confirmed", "practicum": "Emergency Services and Rescue Coordination", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "Waterline", "quirks": ["water-gun"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 3"}, {"source": "src-roster-development-branch", "lines": ["10708-10898"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}]}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 3"}, {"source": "src-roster-development-branch", "lines": ["10708-10898"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
-updated: "2026-12-28"
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 3"}, {"source": "src-roster-development-branch", "lines": ["10708-10898"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
+updated: "2026-12-30"
 firstAppearance: "S1E10"
-latestAppearance: "S4E18"
+latestAppearance: "S4E25"
 ---
 
 Class 1-A student and Liora and Eri's brother. The grounded member of the Core Five, unless somebody is standing too close to his sister.
@@ -71,6 +71,8 @@ Kōta lost his parents, the rescue duo Water Hose, when he was small and was rai
 - **S4E14:** Helps Liora practice slow dancing with a chair.
 - **S4E15:** Gives Haruki strict instructions for the dance and accidentally tells him that he looks nice.
 - **S4E18:** Hears a very short version of what happened. Raiku notices whose glitter is on Haruki and makes sure that Kōta does not.
+
+- **S4E23–S4E25:** Is still looking for the podcast. He is the first to notice that Liora is missing after the fog clears.
 
 ## Relationships in depth
 

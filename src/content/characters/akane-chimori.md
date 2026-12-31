@@ -7,10 +7,10 @@ generation: "reborn"
 birthday: "12-06"
 summary: "Class 1-A student with Demon Blood and a strong teamwork connection with Ranri."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 13, "internship": "Fat Gum", "licenseStatus": "Individual final result not published", "practicum": "Medical Services and Physical Rehabilitation", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "Onibi the Pyrouette", "quirks": ["demon-blood"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 14"}]}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 14"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
-updated: "2026-12-28"
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 14"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
+updated: "2026-12-30"
 firstAppearance: "S2E1"
-latestAppearance: "S4E22"
+latestAppearance: "S4E25"
 ---
 
 Class 1-A student with Demon Blood and a strong teamwork connection with Ranri.
@@ -50,6 +50,8 @@ Layered sleeveless burgundy and crimson Eastern fantasy robe with vivid pink fla
 - **S4E8:** Attends health class.
 
 - **S4E22:** Directs the festival circus in her grandmother's top hat. Her family arrives in eleven trucks with an elephant, and she turns out to be a terrifying drill sergeant.
+
+**The festival and the finale (S4E23–S4E25).** Her grandmother's hat fits once there is a sock in it. She is the first person to reach Genga after the spell breaks and tells her that it was not her fault. In S4E25 she is trying very hard not to look excited about her new neighbor.
 
 ## Competition record
 

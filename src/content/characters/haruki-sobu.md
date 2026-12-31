@@ -7,11 +7,11 @@ generation: "reborn"
 birthday: "01-17"
 summary: "Narrator and central protagonist of REBORN. An earnest, dorky Class 1-A student and lifelong Deku fan who is learning how to use a powerful Quirk and how to grow up. He is dating Liora."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 1, "internship": "Dynamight", "licenseStatus": "Passed — confirmed", "practicum": "Community Outreach and Civilian Assistance", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "Saisei", "quirks": ["saisei"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 2"}, {"source": "src-roster-development-branch", "lines": ["6228-6435"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}], "appearance": "Tousled pale hair; the resemblance to Yoichi is a Creator-confirmed visual continuity point."}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 2"}, {"source": "src-roster-development-branch", "lines": ["6228-6435"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 2"}, {"source": "src-roster-development-branch", "lines": ["6228-6435"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
 narrativeRole: "Central protagonist and narrator"
-updated: "2026-12-28"
+updated: "2026-12-30"
 firstAppearance: "S1E1"
-latestAppearance: "S4E22"
+latestAppearance: "S4E25"
 ---
 
 Narrator and central protagonist of REBORN. An earnest, dorky Class 1-A student and lifelong Deku fan who is learning how to use a powerful Quirk and how to grow up. He is dating Liora.
@@ -114,6 +114,12 @@ His dreams are getting clearer. In S4E11 he meets a broken red figure, a man who
 **Try Again (S4E18).** He tells Midoriya and Aizawa about Asagiri, but keeps back his suspicion that the man may be Aki. He tells his friends a shorter story, and Kōta an even shorter one. He has eleven missed calls from Ririka.
 
 **Good Luck, Babe! to Hot to Go! (S4E19–S4E22).** He tells Midoriya about Aki. Hawks questions him about Asagiri, and Haruki gives him everything except the name of the person who might know more. He tells Liora that he thinks her sister is lying. On the roof, he sits ten feet away from Ririka and rolls her a juice box, and it helps more than anything he could have said. He is going to be the clown in the festival.
+
+**The festival and the finale (S4E23–S4E25).** He is the clown. He is terrible at jokes and very good at falling over. When the fog takes his Quirk he goes into the ring without it and finishes the show, so that he will not have to hurt Genga.
+
+He had no Quirk until he was thirteen, so he is the first person in the building who is not afraid. He runs at Gōma and lasts four seconds. When his Quirk returns without him, Midoriya helps him to aim it at the sky, and across the campus Liora sees the stars.
+
+In S4E25 he learns that his file has been stolen and that Midoriya kept it from him. It is their first real argument. He offers Shiori a place at U.A., and she calls him her other half in front of everybody. He pretends not to know what she means. By then he has started to understand it. Afterwards he asks Midoriya to teach him everything, and that night he reads the first line of his file.
 
 ## Training and abilities
 

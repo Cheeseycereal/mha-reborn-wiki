@@ -7,10 +7,10 @@ generation: "reborn"
 birthday: "04-18"
 summary: "Soft-spoken Class 1-A student and Sonic fan with deer traits and a pastel style. She is a trans girl."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 10, "internship": "Vine", "licenseStatus": "Passed — confirmed", "practicum": "Community Outreach and Civilian Welfare", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "Mebuki", "quirks": ["verdant-crown"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 11"}, {"source": "src-roster-development-branch", "lines": ["1373-4456"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}], "appearance": "Deer-like facial features and antlers with a distinctive facial crest."}]
-sources: [{"source": "src-master-archive", "lines": ["532662-532821", "534214-535483"], "episode": "S2E24"}, {"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 11"}, {"source": "src-roster-development-branch", "lines": ["1373-4456"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
-updated: "2026-12-24"
+sources: [{"source": "src-master-archive", "lines": ["532662-532821", "534214-535483"], "episode": "S2E24"}, {"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 11"}, {"source": "src-roster-development-branch", "lines": ["1373-4456"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
+updated: "2026-12-30"
 firstAppearance: "S2E1"
-latestAppearance: "S4E11"
+latestAppearance: "S4E25"
 ---
 
 Soft-spoken Class 1-A student and Sonic fan with deer traits and a pastel style. She is a trans girl.
@@ -65,6 +65,9 @@ Pastel-pink halter-neck bodice with delicate gold detailing, pearl necklace and 
 - **S4E8:** Haruki asks her whether she ever feels embarrassed about liking someone. She tells him she would like someone to bring her flowers, although it would be a little redundant. She worries that a boy might like her in private and be ashamed of it in front of his friends. What helped her was realizing that she has nothing to prove: having a boyfriend would not make her more of a girl, and not having one does not make her less of one.
 - **S4E10:** Survives Taiga's attempt to push in her chair. Watching a couple in the courtyard, she wonders whether a boy who liked her today would still like her tomorrow.
 - **Recess:** Asks Aaliyah the same question.
+
+- **S4E24:** Finds Koharu a pair of oven mitts, and later sits back to back with her while her blades are out.
+- **Little Game:** Wonders whether she has to prove that she is a girl. Rei tells her that she does not.
 
 ## Relationships in depth
 

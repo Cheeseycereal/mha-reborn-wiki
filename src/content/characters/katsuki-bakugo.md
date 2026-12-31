@@ -6,9 +6,9 @@ roles: ["pro-hero"]
 generation: "original"
 summary: "The hero Dynamight. Married to Eijirō Kirishima, father of Ryusei, and the person Haruki and Koharu both interned with. He has grown up a great deal and is still extremely loud."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "heroName": "Dynamight", "quirks": ["explosion"], "sources": [{"source": "src-continuity-index"}]}]
-sources: [{"source": "src-continuity-index"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
-updated: "2026-12-28"
-latestAppearance: "S4E13"
+sources: [{"source": "src-continuity-index"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
+updated: "2026-12-30"
+latestAppearance: "S4E25"
 firstAppearance: "S1E1"
 ---
 
@@ -38,6 +38,10 @@ Blunt, impatient and much more thoughtful than he lets people see. He yells abou
 ## Family
 
 He and Kirishima were friends and roommates for years before they were anything else. He worried that telling him would cost him both his best friend and his home, and he finally said it in the back of a car just after midnight, in the After Hours stories. Their son, Ryusei, is close in age to Nami Amajiki, and the two families babysit for each other.
+
+## Season IV
+
+**The festival and the finale (S4E23–S4E25).** He fights with stage fireworks. He sits on the floor beside Kirishima until he wakes up. In S4E25 he tells him four times that he looks terrible and does not go anywhere else.
 
 ## Relationships in depth
 

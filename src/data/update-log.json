@@ -134,5 +134,24 @@
       "characters:mio-utagawa",
       "relationships:mio-shiori"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "type": "content",
+    "title": "Season IV is complete",
+    "summary": "Added the last three episodes, S4E23 to S4E25, and the shorts that follow them: two After Hours, one Before Hours, four character shorts, an animation meme and three restored Little Girls bonuses. Updated the pages of more than forty characters.",
+    "affected": [
+      "arcs:the-school-festival",
+      "episodes:s04e23-dog-days-are-over",
+      "episodes:s04e24-heads-will-roll",
+      "episodes:s04e25-you-should-see-me-in-a-crown",
+      "episodes:s04-bills-bills-bills",
+      "characters:shiori-kaino",
+      "characters:haruki-sobu",
+      "characters:genga-hanabusa",
+      "characters:lunch-rush",
+      "characters:myakuji-teona",
+      "relationships:haruki-shiori"
+    ]
   }
 ]

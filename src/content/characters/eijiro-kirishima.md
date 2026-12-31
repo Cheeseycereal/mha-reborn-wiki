@@ -6,9 +6,10 @@ roles: ["pro-hero"]
 generation: "original"
 summary: "The hero Red Riot. Husband of Katsuki Bakugō, father of Ryusei and internship mentor to Ranka Kurogane. Everybody's favorite dad."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "heroName": "Red Riot", "quirks": ["hardening"], "sources": [{"source": "src-continuity-index"}]}]
-sources: [{"source": "src-continuity-index"}, {"source": "src-restored-archive"}]
-updated: "2026-12-28"
+sources: [{"source": "src-continuity-index"}, {"source": "src-restored-archive"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
+updated: "2026-12-30"
 firstAppearance: "S1E1"
+latestAppearance: "S4E25"
 ---
 
 The hero Red Riot. Husband of Katsuki Bakugō, father of Ryusei and internship mentor to Ranka Kurogane. Everybody's favorite dad.
@@ -33,3 +34,7 @@ In his early twenties, he had a two-week fling with Neito Monoma that both of th
 ## Family
 
 Married to Bakugō. Ryusei looks so much like him that people laugh. Ryusei's love of sharks started because their teeth reminded him of his father.
+
+## Season IV
+
+**The festival and the finale (S4E23–S4E25).** He steps in front of a first-year, the way he always does, and does not harden. He nearly dies. Teona closes the wound, and he eats nine bowls of rice. The next morning the same student is standing in the same place, and Kirishima steps in again. *Click.*

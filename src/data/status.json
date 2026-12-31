@@ -1,22 +1,22 @@
 {
   "$comment": "Series status shown on the homepage and save-point page. Everything else (latest completed episode, counts, recent articles) is derived from content files.",
   "currentSeason": 4,
-  "currentArc": "try-again",
+  "currentArc": "the-school-festival",
   "featuredCharacter": "haruki-sobu",
   "featuredArtwork": null,
   "savePoint": {
-    "note": "S4E22 — HOT TO GO! is complete. S4E23, the festival, is next.",
+    "note": "Season IV is complete. S4E25 — YOU SHOULD SEE ME IN A CROWN is the finale. Season V is next.",
     "openThreads": [
-      "Shiori has a map of U.A. and would like to come to the festival.",
-      "Ririka has saved Aaliyah a front-row seat and has not forgiven her.",
-      "Aaliyah has told Liora that Aki is dead. Liora does not believe her.",
-      "Asagiri will do anything to protect his forehead, and his hands are nearly back.",
-      "Hawks has Aaliyah's broken glasses in his desk.",
-      "Genga nearly told Uravity something.",
-      "Mio has not told anybody about Shiori.",
-      "Haruki and Midoriya both know what the red figure said.",
-      "Kōta still believes in the frog podcast.",
-      "The injured student's Quirk may not recover."
+      "Japan is at war with the Opposition.",
+      "Haruki has read the first line of his file.",
+      "Asagiri has the original, and he is timing something.",
+      "Shiori has been shown what is inside Genjirō Shimizu's wooden box. The audience has not.",
+      "Genga lives at U.A. now. Nobody there knows who she is.",
+      "Naoya caught the cap. Koharu saw him do it.",
+      "Junichi knows what Haruki and Shiori feel like, and it frightened him.",
+      "Aaliyah has not told anybody whose hinge it is.",
+      "Mio does not know who saved her.",
+      "Kōta is still looking for the podcast."
     ]
   }
 }

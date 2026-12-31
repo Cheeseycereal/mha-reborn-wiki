@@ -6,9 +6,9 @@ roles: ["faculty"]
 generation: "original"
 summary: "Original-generation teacher and returning adult figure."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "heroName": "Eraser Head", "quirks": ["erasure"], "sources": [{"source": "src-continuity-index"}]}]
-sources: [{"source": "src-continuity-index"}, {"source": "src-mha-original-character-guide"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}]
-updated: "2026-12-28"
-latestAppearance: "S4E18"
+sources: [{"source": "src-continuity-index"}, {"source": "src-mha-original-character-guide"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
+updated: "2026-12-30"
+latestAppearance: "S4E25"
 ---
 
 Original-generation teacher and returning adult figure.
@@ -33,3 +33,5 @@ Original MHA establishes Aizawa as Class 1-A's teacher, a school friend and coll
 - **S4E13:** Tries again, and this time it barely holds.
 - **S4E17:** Takes charge when Haruki and the others come home, and hears about Asagiri.
 - **S4E18:** Goes with Midoriya to talk to Ririka.
+
+**The festival and the finale (S4E23–S4E25).** His Quirk goes off by itself, and it is the only one that anybody needs. He keeps three dangerous Quirks switched off for four minutes with one eye. People think that he is crying. It is only dry.

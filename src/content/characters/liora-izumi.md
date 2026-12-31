@@ -6,10 +6,10 @@ roles: ["other"]
 generation: "reborn"
 summary: "An artist at a private arts school, and Kōta and Eri's sister. She has the reality-bending Quirk Madcap Mirage and a past she tried many times to change. She is dating Haruki."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "quirks": ["madcap-mirage"], "sources": [{"source": "src-continuity-index"}]}]
-sources: [{"source": "src-continuity-index"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
-updated: "2026-12-28"
+sources: [{"source": "src-continuity-index"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-restored-archive"}, {"source": "src-restored-archive-ii"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
+updated: "2026-12-30"
 firstAppearance: "S1E10"
-latestAppearance: "S4E22"
+latestAppearance: "S4E25"
 ---
 
 An artist at a private arts school, and Kōta and Eri's sister. She has the reality-bending Quirk Madcap Mirage and a past she tried many times to change. She is dating Haruki.
@@ -66,6 +66,10 @@ Her unfinished mural is a cosmic self-portrait cradling a sun. She keeps getting
 - **S4E20:** Haruki tells her that he thinks Aaliyah is lying about Aki. She is angry, and then she realizes that Aaliyah has never actually said that he is dead.
 - **S4E21:** She asks her in person. Aaliyah says yes, and Liora knows from that one word that it is not true.
 - **S4E22:** Paints a stage backdrop for the U.A. festival, argues with Suiya about watercolors and is asked for a great many extra stars.
+
+**The festival and the finale (S4E23–S4E25).** She recognizes the smell of the fog and runs as far away from everybody as she can. Her Quirk comes loose for the second time. This time she does not fight it. She walks back and sits down with Ranka and Shiori, and tells Shiori about the man who gave her a gummy.
+
+In S4E25 she smells green apple on Midoriya's sleeve. Later she opens one door in midair, on purpose, and holds it. She finishes her mural that night. The orbit is right.
 
 ## Relationships in depth
 

@@ -7,10 +7,10 @@ generation: "reborn"
 birthday: "08-03"
 summary: "Class 1-H's paper engineer and resident ball of sunshine. She is Ririka's closest friend at school, and she is in love with her."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "support-course", "class": "ua-support-1-h", "schoolYear": 1, "studentNumber": 3, "internship": "Atelier FORM", "licenseStatus": "Passed — confirmed", "practicum": "Lightweight Materials and Rapid Prototyping", "examStatus": "Approved placement; practicum ongoing"}, "quirks": ["paper-engineering"], "sources": [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 4"}]}]
-sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 4"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}]
-updated: "2026-12-28"
+sources: [{"source": "src-character-roster", "note": "Aaliyah Support 1-H, row 4"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-archive-ii-s4e22"}, {"source": "src-continuity-index-s4e22"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
+updated: "2026-12-30"
 firstAppearance: "S2E1"
-latestAppearance: "S4E22"
+latestAppearance: "S4E24"
 ---
 
 Class 1-H's paper engineer and resident ball of sunshine. She is Ririka's closest friend at school, and she is in love with her.
@@ -60,6 +60,8 @@ Junichi knows that she likes girls. Haruki sees how she looks at Ririka and unde
 - **S4E19:** She and Haruki discover that Asagiri uses the same lines on everybody. Their warning goes badly. She asks Uravity what you do when you love somebody who will not let you in, and leaves a crane beneath the workshop door.
 - **S4E21:** Tells Ririka that she has been scared of him for weeks. Ririka hears only that everybody has been talking about her.
 - **S4E22:** Folds a paper flower that opens by itself, and holds the flashlight all night while Ririka rebuilds hers.
+
+**The festival and the finale (S4E23–S4E25).** She pulls the lever with Ririka, carries Nami to safety under one arm and understands every word of Ririka's sign language.
 
 ## Relationships in depth
 

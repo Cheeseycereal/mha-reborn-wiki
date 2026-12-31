@@ -558,5 +558,85 @@
         "source": "src-continuity-index-s4e22"
       }
     ]
+  },
+  {
+    "id": "tl-s4-festival",
+    "title": "The school festival",
+    "description": "The flower opens. A fog switches off every Quirk in the building.",
+    "order": 320,
+    "when": {
+      "episode": "S4E23",
+      "label": "The flower opens. A fog switches off every Quirk in the building.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E23",
+    "sources": [
+      {
+        "source": "src-archive-ii-s4e25"
+      },
+      {
+        "source": "src-continuity-index-s4e25"
+      }
+    ]
+  },
+  {
+    "id": "tl-s4-siege",
+    "title": "The attack on U.A.",
+    "description": "The Opposition breaks down the gates. Shiori is captured.",
+    "order": 330,
+    "when": {
+      "episode": "S4E24",
+      "label": "The Opposition breaks down the gates. Shiori is captured.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E24",
+    "sources": [
+      {
+        "source": "src-archive-ii-s4e25"
+      },
+      {
+        "source": "src-continuity-index-s4e25"
+      }
+    ]
+  },
+  {
+    "id": "tl-s4-declaration",
+    "title": "Shiori Shigaraki",
+    "description": "She leaves with Asagiri and gives her name to the whole country. War is declared.",
+    "order": 340,
+    "when": {
+      "episode": "S4E25",
+      "label": "She leaves with Asagiri and gives her name to the whole country. War is declared.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E25",
+    "sources": [
+      {
+        "source": "src-archive-ii-s4e25"
+      },
+      {
+        "source": "src-continuity-index-s4e25"
+      }
+    ]
+  },
+  {
+    "id": "tl-s4-coronation",
+    "title": "The hall of candles",
+    "description": "Shiori kneels.",
+    "order": 350,
+    "when": {
+      "episode": "S4E25",
+      "label": "Shiori kneels.",
+      "era": "reborn"
+    },
+    "spoilerFrom": "S4E25",
+    "sources": [
+      {
+        "source": "src-archive-ii-s4e25"
+      },
+      {
+        "source": "src-continuity-index-s4e25"
+      }
+    ]
   }
 ]

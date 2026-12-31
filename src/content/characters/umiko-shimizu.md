@@ -7,9 +7,10 @@ generation: "reborn"
 birthday: "07-07"
 summary: "Quiet, observant Class 1-A student, aquatic rescue hopeful and heiress to a beverage empire. She is learning that being a good daughter and being herself are not always the same thing."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 5, "internship": "Shoto", "licenseStatus": "Individual final result not published", "practicum": "Aquatic Rescue Administration and Water Infrastructure", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "Suigetsu", "quirks": ["liquid-control"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 6"}, {"source": "src-roster-development-branch", "lines": ["599-943"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}], "appearance": "Long icy blue-white curls, elaborate braids and a high ponytail; gold hair ornaments, pointed ears.", "age": 16}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 6"}, {"source": "src-roster-development-branch", "lines": ["599-943"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
-updated: "2026-12-24"
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 6"}, {"source": "src-roster-development-branch", "lines": ["599-943"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
+updated: "2026-12-30"
 firstAppearance: "S2E1"
+latestAppearance: "S4E25"
 ---
 
 Quiet, observant Class 1-A student, aquatic rescue hopeful and heiress to a beverage empire. She is learning that being a good daughter and being herself are not always the same thing.
@@ -72,6 +73,8 @@ Umiko picks the hero name **Suigetsu** with her family. At the Sports Festival s
 - **S4E10:** Somebody's offhand joke at lunch upsets her more than anyone notices. She writes questions to her mother and deletes them all.
 
 She does not know what happened between her parents in the kitchen, or what Miharu meant about her father.
+
+**The festival and the finale (S4E23–S4E25).** She faces Miharu with no Quirk and an umbrella that has blown inside out, and she holds it over both of them. In the rematch she catches a whole fountain with one hand. When Shiori says the name Shigaraki, Umiko looks for her parents because she is frightened. Her father is not.
 
 ## Relationships in depth
 

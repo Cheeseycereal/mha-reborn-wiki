@@ -6,9 +6,9 @@ roles: ["antagonist"]
 generation: "reborn"
 summary: "Heiress linked to the opposition. The complete legacy-finance investigation remains unresolved."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": ["org:the-opposition"], "quirks": ["anemokinesis"], "sources": [{"source": "src-continuity-index"}]}]
-sources: [{"source": "src-continuity-index"}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-character-roster", "note": "roster and S3E22–S3E23 screen appearances"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
-updated: "2026-12-24"
-latestAppearance: "S4E11"
+sources: [{"source": "src-continuity-index"}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-character-roster", "note": "roster and S3E22–S3E23 screen appearances"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
+updated: "2026-12-30"
+latestAppearance: "S4E25"
 ---
 
 Heiress linked to the opposition. The complete legacy-finance investigation remains unresolved.
@@ -37,6 +37,8 @@ In *Hot Grits*, she finds Umiko by a fountain and asks what she is doing with th
 They fight, wind against water, until Suiya arrives. She studies him, asks if he knows what he is inheriting and leaves in a gust.
 
 At the Opposition's lab in S4E11, she drifts along the couch until she is sitting beside Mayu, insists she does not care what color its bow is, and keeps the stuffed rabbit Mayu made.
+
+**The festival and the finale (S4E23–S4E25).** She walks through the battle without anybody being able to touch her and tells Umiko to go home. Umiko shares a broken umbrella with her. Miharu takes it with her when she leaves, and hangs it beside a photograph of her parents.
 
 ## What she wants
 

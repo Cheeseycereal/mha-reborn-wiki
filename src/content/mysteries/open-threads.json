@@ -56,7 +56,7 @@
   {
     "id": "myst-hanabusa",
     "title": "Hanabusa and the impersonator question",
-    "status": "open",
+    "status": "partially-resolved",
     "question": "What explains the apparent identity discrepancy?",
     "relatedCharacters": [
       "genga-hanabusa"
@@ -64,12 +64,22 @@
     "sources": [
       {
         "source": "src-continuity-index"
+      },
+      {
+        "source": "src-archive-ii-s4e25"
+      },
+      {
+        "source": "src-continuity-index-s4e25"
       }
     ],
     "clues": [
       {
         "text": "Footage shows two Gengas on camera for just under a minute. The recovered student is considered genuine, and the other is the leading suspect in the stabbing.",
         "episode": "S4E11"
+      },
+      {
+        "text": "Asagiri recognizes Shiori behind Genga's face and mentions the exam.",
+        "episode": "S4E23"
       }
     ]
   },
@@ -120,11 +130,25 @@
       {
         "text": "Blackwhip appears for about one second.",
         "episode": "S4E11"
+      },
+      {
+        "text": "Haruki's file is stolen.",
+        "episode": "S4E24"
+      },
+      {
+        "text": "He is given a copy and begins to read it.",
+        "episode": "S4E25"
       }
     ],
     "sources": [
       {
         "source": "src-continuity-index"
+      },
+      {
+        "source": "src-archive-ii-s4e25"
+      },
+      {
+        "source": "src-continuity-index-s4e25"
       }
     ]
   },
@@ -275,6 +299,14 @@
       {
         "text": "Hawks reads that it was made to taste like apple and wait. It matches the substance from the licensing exam.",
         "episode": "S4E20"
+      },
+      {
+        "text": "An airborne version switches off every Quirk in the gym, and then sets them loose.",
+        "episode": "S4E23"
+      },
+      {
+        "text": "One is left in Midoriya's drawer.",
+        "episode": "S4E24"
       }
     ],
     "sources": [
@@ -292,6 +324,12 @@
       },
       {
         "source": "src-continuity-index-s4e22"
+      },
+      {
+        "source": "src-archive-ii-s4e25"
+      },
+      {
+        "source": "src-continuity-index-s4e25"
       }
     ]
   },
@@ -554,7 +592,7 @@
   {
     "id": "myst-genga-smile",
     "title": "Genga's smile",
-    "status": "open",
+    "status": "partially-resolved",
     "question": "What is Genga hiding, and why do small things about her keep changing?",
     "relatedCharacters": [
       "genga-hanabusa",
@@ -578,6 +616,14 @@
       {
         "text": "She opens her eyes and almost answers Uravity.",
         "episode": "S4E21"
+      },
+      {
+        "text": "Shiori has been wearing her face.",
+        "episode": "S4E23"
+      },
+      {
+        "text": "The Opposition has saved her a seat.",
+        "episode": "S4E24"
       }
     ],
     "sources": [
@@ -586,13 +632,19 @@
       },
       {
         "source": "src-continuity-index-s4e22"
+      },
+      {
+        "source": "src-archive-ii-s4e25"
+      },
+      {
+        "source": "src-continuity-index-s4e25"
       }
     ]
   },
   {
     "id": "myst-flyer",
     "title": "The missing flyer",
-    "status": "open",
+    "status": "resolved",
     "question": "What will Shiori do with a map of U.A.?",
     "relatedCharacters": [
       "shiori-kaino",
@@ -607,6 +659,10 @@
       {
         "text": "A flyer with a crown and purple glitter replaces the wanted posters.",
         "episode": "S4E22"
+      },
+      {
+        "text": "She uses it to come to the festival with a speech, a smoke bomb and a second mustache.",
+        "episode": "S4E23"
       }
     ],
     "sources": [
@@ -615,6 +671,12 @@
       },
       {
         "source": "src-continuity-index-s4e22"
+      },
+      {
+        "source": "src-archive-ii-s4e25"
+      },
+      {
+        "source": "src-continuity-index-s4e25"
       }
     ]
   },
@@ -640,6 +702,108 @@
       },
       {
         "source": "src-continuity-index-s4e22"
+      }
+    ]
+  },
+  {
+    "id": "myst-first-line",
+    "title": "The first line",
+    "status": "open",
+    "question": "What does the first line of Haruki's file say?",
+    "relatedCharacters": [
+      "haruki-sobu",
+      "izuku-midoriya"
+    ],
+    "introducedIn": "S4E25",
+    "clues": [
+      {
+        "text": "His face changes when he reads it.",
+        "episode": "S4E25"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-archive-ii-s4e25"
+      },
+      {
+        "source": "src-continuity-index-s4e25"
+      }
+    ]
+  },
+  {
+    "id": "myst-wooden-box",
+    "title": "The wooden box",
+    "status": "open",
+    "question": "What does Genjirō Shimizu show Shiori?",
+    "relatedCharacters": [
+      "genjiro-shimizu",
+      "shiori-kaino"
+    ],
+    "introducedIn": "S4E25",
+    "clues": [
+      {
+        "text": "Light comes out of it. She looks like a child who would like to go home.",
+        "episode": "S4E25"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-archive-ii-s4e25"
+      },
+      {
+        "source": "src-continuity-index-s4e25"
+      }
+    ]
+  },
+  {
+    "id": "myst-wrist",
+    "title": "The wrist",
+    "status": "open",
+    "question": "What is Asagiri timing, and what did he write on his wrist?",
+    "relatedCharacters": [
+      "asagiri",
+      "haruki-sobu",
+      "shiori-kaino"
+    ],
+    "introducedIn": "S4E25",
+    "clues": [
+      {
+        "text": "He timed the fog in S4E24. In S4E25 he timed Haruki and Shiori.",
+        "episode": "S4E25"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-archive-ii-s4e25"
+      },
+      {
+        "source": "src-continuity-index-s4e25"
+      }
+    ]
+  },
+  {
+    "id": "myst-heartbeat",
+    "title": "One heartbeat",
+    "status": "open",
+    "question": "Why do Haruki and Shiori share a heartbeat?",
+    "relatedCharacters": [
+      "haruki-sobu",
+      "shiori-kaino",
+      "junichi-ishikawa"
+    ],
+    "introducedIn": "S4E25",
+    "clues": [
+      {
+        "text": "They bleed from the same side, and Junichi seems to know why.",
+        "episode": "S4E25"
+      }
+    ],
+    "sources": [
+      {
+        "source": "src-archive-ii-s4e25"
+      },
+      {
+        "source": "src-continuity-index-s4e25"
       }
     ]
   }

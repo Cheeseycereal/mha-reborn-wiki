@@ -7,10 +7,10 @@ generation: "reborn"
 birthday: "05-24"
 summary: "Gentle Class 1-A student with dinosaur traits and an athletic connection to Hayato."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "education": {"academy": "ua-high-school", "department": "hero-course", "class": "ua-hero-1-a", "schoolYear": 1, "studentNumber": 6, "internship": "Ryukyu", "licenseStatus": "Passed — confirmed", "practicum": "Disaster Recovery and Reconstruction", "examStatus": "Approved placement; practicum ongoing"}, "heroName": "Rexcue", "quirks": ["dinosaur"], "sources": [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 7"}, {"source": "src-roster-development-branch", "lines": ["4044-4130"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}], "appearance": "Azure-blue tousled hair, blue reptilian scales and fin-like ears."}]
-sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 7"}, {"source": "src-roster-development-branch", "lines": ["4044-4130"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
-updated: "2026-12-24"
+sources: [{"source": "src-character-roster", "note": "Haruki Hero 1-A (20 Seats), row 7"}, {"source": "src-roster-development-branch", "lines": ["4044-4130"], "note": "Creator-provided/approved development profile. Later screen corrections take precedence."}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
+updated: "2026-12-30"
 firstAppearance: "S2E1"
-latestAppearance: "S4E12"
+latestAppearance: "S4E25"
 ---
 
 Gentle Class 1-A student with dinosaur traits and an athletic connection to Hayato.
@@ -65,6 +65,9 @@ Little Taiga adored his mother and carried beetles off the pavement. He would st
 - **S4E4:** Worries that he is not masculine enough. He asks Ranka for lessons, takes up aikido with Junichi, tries an intimidating voice and finds videos online that make him feel worse. He writes to his mother for advice, deletes it and sends something cheerful. Then he opens his window for a moth.
 - **S4E10:** Announces that he is a gentleman, two octaves lower than usual, and nearly crushes Kohane with a chair. Kohane tells him he already was one. He sees Lazaire managing two trays alone and asks to carry one. Everybody gets stuck sometimes, he decides. Everybody is a bug, even Raiku. His ordinary voice comes back without him noticing.
 - **S4E11:** Cooks katsu curry for the whole dorm.
+
+- **S4E24:** Asks Temari what her giant bear is called.
+- **Mean:** Cries at Lazaire's intervention.
 
 ## Relationships in depth
 

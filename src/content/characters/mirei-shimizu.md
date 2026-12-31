@@ -6,8 +6,9 @@ roles: ["civilian"]
 generation: "original"
 summary: "Founder of a cosmetics company, wife of Genjirō Shimizu and mother of Umiko. She was married off at seventeen, and fought to get her daughter something a little better."
 eras: [{"id": "current", "type": "reborn", "label": "REBORN era", "current": true, "status": "active", "occupation": [], "affiliations": [], "quirks": [], "sources": [{"source": "src-continuity-index"}]}]
-sources: [{"source": "src-continuity-index"}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-character-roster", "note": "roster and S3E22–S3E23 screen appearances"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}]
-updated: "2026-12-24"
+sources: [{"source": "src-continuity-index"}, {"source": "src-continuity-index-s3e23", "note": "S3E18–S3E23 developments"}, {"source": "src-character-roster", "note": "roster and S3E22–S3E23 screen appearances"}, {"source": "src-continuity-index-s4e12"}, {"source": "src-master-archive-s4e12"}, {"source": "src-archive-ii-s4e25"}, {"source": "src-continuity-index-s4e25"}]
+updated: "2026-12-30"
+latestAppearance: "S4E25"
 ---
 
 Founder of a cosmetics company, wife of Genjirō Shimizu and mother of Umiko. She was married off at seventeen, and fought to get her daughter something a little better.
@@ -48,6 +49,8 @@ When the Harinomiyas proposed their heir Gōsui, who was twenty-four, Mirei kept
 - **S4E8:** Objects to health class. Aaliyah asks whether anyone ever told her what she could expect from a husband. She lets Umiko attend and starts reading the material herself.
 - **S4E9:** After years of careful answers, she tells Genjirō she would have liked to choose whether to marry him. He hits her. She throws a pan of hot grits at him.
 - **Seeds:** They agree to call it an accident. He sleeps in the guest room. She does not know what she wants to happen next.
+
+- **Wrap Me in Plastic:** A musical sequence shows her as a doll in a pink box who watches a second box being prepared for her daughter.
 
 ## Relationships in depth
 
